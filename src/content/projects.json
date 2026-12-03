@@ -4,9 +4,9 @@
       "id": "bestrate-beatrate",
       "slug": "bestrate-financial-solution",
       "title": {
-        "ar": "BestRate / BeatRate",
-        "en": "BestRate / BeatRate",
-        "tr": "BestRate / BeatRate"
+        "ar": "BestRate",
+        "en": "BestRate ",
+        "tr": "BestRate "
       },
       "subtitle": {
         "ar": "حل برمجي مالي مرتبط بالخدمات المصرفية السورية",
@@ -114,6 +114,13 @@
       },
       "category": "mobile",
       "status": "development",
+      "contributionType": "personal",
+      "companyName": "A4Programming",
+      "myRole": {
+        "ar": "المطوّر الرئيسي — التصميم المعماري والتطوير الكامل للمشروع (End-to-End)",
+        "en": "Lead Software Engineer — End-to-End Architecture & Full Development",
+        "tr": "Baş Yazılım Mühendisi — Uçtan Uca Mimari ve Tam Geliştirme"
+      },
       "statusLabel": {
         "ar": "قيد التطوير",
         "en": "In Development",
@@ -196,6 +203,13 @@
       },
       "category": "mobile",
       "status": "published",
+      "contributionType": "personal",
+      "companyName": "A4Programming",
+      "myRole": {
+        "ar": "المطوّر الرئيسي — التصميم المعماري والتطوير الكامل للمشروع (End-to-End)",
+        "en": "Lead Software Engineer — End-to-End Architecture & Full Development",
+        "tr": "Baş Yazılım Mühendisi — Uçtan Uca Mimari ve Tam Geliştirme"
+      },
       "statusLabel": {
         "ar": "تطبيق هاتف منشور / متاح عبر حساب المطور",
         "en": "Published Mobile Application",
@@ -279,6 +293,13 @@
       },
       "category": "business",
       "status": "published",
+      "contributionType": "personal",
+      "companyName": "A4Programming",
+      "myRole": {
+        "ar": "المطوّر الرئيسي — التصميم المعماري والتطوير الكامل للمشروع (End-to-End)",
+        "en": "Lead Software Engineer — End-to-End Architecture & Full Development",
+        "tr": "Baş Yazılım Mühendisi — Uçtan Uca Mimari ve Tam Geliştirme"
+      },
       "statusLabel": {
         "ar": "تطبيق منشور وفعّال للمستخدمين",
         "en": "Published Application with Active Users",
@@ -363,6 +384,13 @@
       },
       "category": "mobile",
       "status": "published",
+      "contributionType": "personal",
+      "companyName": "A4Programming",
+      "myRole": {
+        "ar": "المطوّر الرئيسي — التصميم المعماري والتطوير الكامل للمشروع (End-to-End)",
+        "en": "Lead Software Engineer — End-to-End Architecture & Full Development",
+        "tr": "Baş Yazılım Mühendisi — Uçtan Uca Mimari ve Tam Geliştirme"
+      },
       "statusLabel": {
         "ar": "تطبيق ومنصة مجتمعية منشورة",
         "en": "Published Community Application",
@@ -445,6 +473,13 @@
       },
       "category": "mobile",
       "status": "published",
+      "contributionType": "personal",
+      "companyName": "A4Programming",
+      "myRole": {
+        "ar": "المطوّر الرئيسي — التصميم المعماري والتطوير الكامل للمشروع (End-to-End)",
+        "en": "Lead Software Engineer — End-to-End Architecture & Full Development",
+        "tr": "Baş Yazılım Mühendisi — Uçtan Uca Mimari ve Tam Geliştirme"
+      },
       "statusLabel": {
         "ar": "تطبيق أدوات مالية (منشور)",
         "en": "Published Utility Application",
@@ -527,6 +562,13 @@
       },
       "category": "mobile",
       "status": "published",
+      "contributionType": "personal",
+      "companyName": "A4Programming",
+      "myRole": {
+        "ar": "المطوّر الرئيسي — التصميم المعماري والتطوير الكامل للمشروع (End-to-End)",
+        "en": "Lead Software Engineer — End-to-End Architecture & Full Development",
+        "tr": "Baş Yazılım Mühendisi — Uçtan Uca Mimari ve Tam Geliştirme"
+      },
       "statusLabel": {
         "ar": "تطبيق تعليمي منشور",
         "en": "Published Educational Application",
