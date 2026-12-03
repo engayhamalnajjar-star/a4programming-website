@@ -1,0 +1,573 @@
+{
+  "items": [
+    {
+      "id": "lamma-app",
+      "slug": "lamma",
+      "name": {
+        "ar": "LAMMA — دعوات المناسبات الرقمية",
+        "en": "LAMMA — Digital Event Invitations",
+        "tr": "LAMMA — Dijital Etkinlik Davetiyeleri"
+      },
+      "shortDescription": {
+        "ar": "تطبيق لإدارة المناسبات، إرسال الدعوات الرقمية للضيوف، وتنظيم الدخول عبر رموز QR باستخدام Flutter وFirebase.",
+        "en": "Digital event invitation application supporting event management, guest invitations, and QR-based entry workflows.",
+        "tr": "Etkinlik yönetimi, davetli organizasyonu ve QR tabanlı giriş süreçlerini destekleyen dijital davetiye uygulaması."
+      },
+      "fullDescription": {
+        "ar": "يتيح تطبيق LAMMA لمنظمي المناسبات إدارة الفعاليات وقوائم المدعوين وإصدار بطاقات دعوة إلكترونية مزودة برمز QR خاص بكل ضيف، مع إمكانية التحقق الفوري عند الدخول عبر المزامنة السحابية.",
+        "en": "LAMMA enables event hosts to organize events, manage guest lists, and issue digital invitations equipped with individual QR codes for streamlined entry verification.",
+        "tr": "LAMMA, etkinlik sahiplerinin organizasyonlarını yönetmesine, davetli listeleri oluşturmasına ve hızlı giriş doğrulaması için özel QR kodlu dijital davetiyeler göndermesine olanak tanır."
+      },
+      "category": {
+        "ar": "إدارة المناسبات والأدوات",
+        "en": "Events & Productivity",
+        "tr": "Etkinlik ve Verimlilik"
+      },
+      "supportedLanguages": {
+        "ar": [
+          "العربية",
+          "الإنجليزية"
+        ],
+        "en": [
+          "Arabic",
+          "English"
+        ],
+        "tr": [
+          "Arapça",
+          "İngilizce"
+        ]
+      },
+      "platforms": [
+        "Mobile Platform (In Development)"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase"
+      ],
+      "features": {
+        "ar": [
+          "إنشاء وإدارة المناسبات وقوائم المدعوين",
+          "توليد ومشاركة بطاقات دعوة رقمية",
+          "مسح رموز QR لتأكيد حضور ودخول الضيوف"
+        ],
+        "en": [
+          "Event creation and guest list administration",
+          "Digital invitation card generation and sharing",
+          "QR code scanning workflow for venue entry"
+        ],
+        "tr": [
+          "Etkinlik oluşturma ve davetli listesi yönetimi",
+          "Dijital davetiye kartı üretimi ve paylaşımı",
+          "Etkinlik girişi için QR kod tarama iş akışı"
+        ]
+      },
+      "isPublished": false,
+      "statusLabel": {
+        "ar": "قيد التطوير",
+        "en": "In Development",
+        "tr": "Geliştirme Aşamasında"
+      },
+      "appStoreStatusLabel": {
+        "ar": "App Store: قيد التطوير",
+        "en": "App Store: In Development",
+        "tr": "App Store: Geliştirme Aşamasında"
+      },
+      "isDirectStoreListing": false,
+      "verificationNote": {
+        "ar": "الحالة الحالية: قيد التطوير (لم يُنشر بعد).",
+        "en": "Current Status: In Development (not yet published).",
+        "tr": "Mevcut Durum: Geliştirme Aşamasında (henüz yayınlanmadı)."
+      },
+      "iconPlaceholder": "LM",
+      "iconAssetPath": "/assets/applications/icons/lamma-icon.svg",
+      "screenshotPlaceholders": {
+        "ar": [
+          "شاشة إدارة المناسبات (عنصر نائب)",
+          "بطاقة الدعوة الرقمية ورمز QR (عنصر نائب)",
+          "شاشة التحقق عند الدخول (عنصر نائب)"
+        ],
+        "en": [
+          "Event Dashboard Screen (Placeholder)",
+          "Digital Invitation & QR Pass (Placeholder)",
+          "Entry Check-In Scanner (Placeholder)"
+        ],
+        "tr": [
+          "Etkinlik Yönetim Ekranı (Yer tutucu)",
+          "Dijital Davetiye ve QR Kartı (Yer tutucu)",
+          "Giriş Doğrulama Tarayıcısı (Yer tutucu)"
+        ]
+      }
+    },
+    {
+      "id": "majma-al-thakireen-app",
+      "slug": "majma-al-thakireen",
+      "name": {
+        "ar": "مجمع الذاكرين (Majma Al-Thakireen)",
+        "en": "Majma Al-Thakireen",
+        "tr": "Majma Al-Thakireen"
+      },
+      "shortDescription": {
+        "ar": "تطبيق إسلامي للأذكار اليومية، عدادات التسبيح الشخصية، وجلسات الذكر التشاركية.",
+        "en": "Community-focused Islamic remembrance app with daily adhkar, personal counters, and collaborative dhikr sessions.",
+        "tr": "Günlük zikirler, kişisel sayaçlar ve ortak zikir oturumları sunan topluluk odaklı İslami zikir uygulaması."
+      },
+      "fullDescription": {
+        "ar": "صُمم تطبيق مجمع الذاكرين ليكون رفيقاً يومياً للذكر والتسبيح، حيث يجمع بين الأذكار اليومية المرتبة، المسبحة الإلكترونية الخاصة، وغرف الذكر الجماعية التي تشجع على المشاركة المجتمعية.",
+        "en": "Majma Al-Thakireen provides a serene environment for daily Islamic remembrance, combining structured adhkar, personal digital counters, and real-time collaborative dhikr sessions.",
+        "tr": "Majma Al-Thakireen; düzenli günlük dualar, kişisel dijital tesbih sayaçları ve eşzamanlı topluluk zikir halkalarını sade bir arayüzde bir araya getirir."
+      },
+      "category": {
+        "ar": "نمط الحياة والمجتمع الإسلامي",
+        "en": "Lifestyle & Community",
+        "tr": "Yaşam Tarzı ve Topluluk"
+      },
+      "supportedLanguages": {
+        "ar": [
+          "العربية"
+        ],
+        "en": [
+          "Arabic"
+        ],
+        "tr": [
+          "Arapça"
+        ]
+      },
+      "platforms": [
+        "Android (Google Play)"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase"
+      ],
+      "features": {
+        "ar": [
+          "الأذكار اليومية مصنفة ومنسقة بخط واضح",
+          "عدادات تسبيح فردية مع حفظ الإحصائيات المحلية",
+          "جلسات ذكر تشاركية للأهداف الجماعية"
+        ],
+        "en": [
+          "Categorized daily adhkar with clear Arabic typography",
+          "Personal counters with saved progress",
+          "Collaborative dhikr sessions for shared goals"
+        ],
+        "tr": [
+          "Net Arapça tipografi ile kategorize edilmiş günlük zikirler",
+          "İlerleme kaydı tutan kişisel sayaçlar",
+          "Ortak hedefler için topluluk zikir oturumları"
+        ]
+      },
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "isPublished": true,
+      "appStoreStatusLabel": {
+        "ar": "App Store: قيد التطوير",
+        "en": "App Store: In Development",
+        "tr": "App Store: Geliştirme Aşamasında"
+      },
+      "isDirectStoreListing": false,
+      "verificationNote": {
+        "ar": "متاح عبر حساب المطور الرسمي Syrian Star على Google Play.",
+        "en": "Available via the official Syrian Star Google Play developer profile.",
+        "tr": "Resmi Syrian Star Google Play geliştirici profili üzerinden erişilebilir."
+      },
+      "iconPlaceholder": "MT",
+      "iconAssetPath": "/assets/applications/icons/majma-icon.svg",
+      "screenshotPlaceholders": {
+        "ar": [
+          "قائمة الأذكار اليومية (عنصر نائب)",
+          "العداد الشخصي للتسبيح (عنصر نائب)",
+          "جلسات الذكر التشاركية (عنصر نائب)"
+        ],
+        "en": [
+          "Daily Adhkar Directory (Placeholder)",
+          "Personal Dhikr Counter (Placeholder)",
+          "Collaborative Session View (Placeholder)"
+        ],
+        "tr": [
+          "Günlük Zikir Listesi (Yer tutucu)",
+          "Kişisel Zikir Sayacı (Yer tutucu)",
+          "Ortak Zikir Oturumu Görünümü (Yer tutucu)"
+        ]
+      }
+    },
+    {
+      "id": "syrian-currency-converter-app",
+      "slug": "syrian-currency-converter",
+      "name": {
+        "ar": "محول العملات السوري (Syrian Currency Converter)",
+        "en": "Syrian Currency Converter",
+        "tr": "Syrian Currency Converter"
+      },
+      "shortDescription": {
+        "ar": "تطبيق عملي لتحويل العملات وإجراء الحسابات المالية الخاصة بالعملة السورية بسرعة ودقة.",
+        "en": "Practical currency conversion application supporting Syrian currency calculations.",
+        "tr": "Suriye para birimi hesaplamalarını destekleyen pratik döviz dönüştürme uygulaması."
+      },
+      "fullDescription": {
+        "ar": "يوفر التطبيق أداة حسابية مخصصة لتسهيل عمليات تحويل العملات وحساب القيم المقابلة بالعملة السورية، مع واجهة واضحة تمنع الأخطاء الشائعة عند التعامل مع الأرقام الكبيرة.",
+        "en": "Engineered for speed and clarity, this utility application simplifies currency conversions and calculations involving Syrian currency denominations.",
+        "tr": "Hız ve netlik için geliştirilen bu yardımcı uygulama, Suriye para birimi hesaplamalarını ve döviz dönüşümlerini kolaylaştırır."
+      },
+      "category": {
+        "ar": "الأدوات والمالية",
+        "en": "Finance & Utilities",
+        "tr": "Finans ve Araçlar"
+      },
+      "supportedLanguages": {
+        "ar": [
+          "العربية",
+          "الإنجليزية"
+        ],
+        "en": [
+          "Arabic",
+          "English"
+        ],
+        "tr": [
+          "Arapça",
+          "İngilizce"
+        ]
+      },
+      "platforms": [
+        "Android (Google Play)"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart"
+      ],
+      "features": {
+        "ar": [
+          "تحويل فوري ودقيق لقيم العملات",
+          "دعم تنسيق الأرقام الكبيرة للعملة السورية",
+          "تصميم بسيط وسريع الاستجابة للاستخدام اليومي"
+        ],
+        "en": [
+          "Instant and accurate currency value conversion",
+          "Large-number formatting suited for Syrian currency",
+          "Clean, distraction-free interface for daily utility"
+        ],
+        "tr": [
+          "Anlık ve doğru döviz değeri dönüştürme",
+          "Suriye para birimine uygun büyük sayı biçimlendirmesi",
+          "Günlük kullanım için sade ve hızlı arayüz"
+        ]
+      },
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "isPublished": true,
+      "appStoreStatusLabel": {
+        "ar": "App Store: قيد التطوير",
+        "en": "App Store: In Development",
+        "tr": "App Store: Geliştirme Aşamasında"
+      },
+      "isDirectStoreListing": false,
+      "verificationNote": {
+        "ar": "متاح عبر حساب المطور الرسمي Syrian Star على Google Play.",
+        "en": "Available via the official Syrian Star Google Play developer profile.",
+        "tr": "Resmi Syrian Star Google Play geliştirici profili üzerinden erişilebilir."
+      },
+      "iconPlaceholder": "SC",
+      "iconAssetPath": "/assets/applications/icons/currency-icon.svg",
+      "screenshotPlaceholders": {
+        "ar": [
+          "حاسبة تحويل العملات (عنصر نائب)",
+          "إعدادات أسعار الصرف (عنصر نائب)",
+          "ملخص الحسابات السريعة (عنصر نائب)"
+        ],
+        "en": [
+          "Currency Conversion Calculator (Placeholder)",
+          "Rate Configuration View (Placeholder)",
+          "Quick Calculation Summary (Placeholder)"
+        ],
+        "tr": [
+          "Döviz Dönüştürme Hesaplayıcısı (Yer tutucu)",
+          "Kur Yapılandırma Görünümü (Yer tutucu)",
+          "Hızlı Hesaplama Özeti (Yer tutucu)"
+        ]
+      }
+    },
+    {
+      "id": "learning-with-mayyar-app",
+      "slug": "learning-with-mayyar",
+      "name": {
+        "ar": "التعلم مع ميّار (Learning With Mayyar)",
+        "en": "Learning With Mayyar",
+        "tr": "Learning With Mayyar"
+      },
+      "shortDescription": {
+        "ar": "تطبيق تعليمي للأطفال يضم محتوى متعدد اللغات وأنشطة تفاعلية شيقة.",
+        "en": "Educational application for children featuring multilingual learning content and interactive activities.",
+        "tr": "Çok dilli öğrenme içerikleri ve etkileşimli aktiviteler sunan çocuklar için eğitim uygulaması."
+      },
+      "fullDescription": {
+        "ar": "يهدف تطبيق التعلم مع ميّار إلى تقديم تجربة تعليمية تفاعلية للأطفال تجمع بين اللغات المتعددة، الأنشطة البصرية والسمعية، والتصميم الملائم للطفل لتعزيز المهارات المعرفية المبكرة.",
+        "en": "Learning With Mayyar introduces children to foundational concepts across multiple languages through interactive visual and audio activities in a safe, engaging interface.",
+        "tr": "Learning With Mayyar, çocuklara güvenli ve ilgi çekici bir arayüzde görsel ve işitsel etkileşimli aktivitelerle çok dilli temel kavramları öğretir."
+      },
+      "category": {
+        "ar": "التعليم والأطفال",
+        "en": "Education & Family",
+        "tr": "Eğitim ve Aile"
+      },
+      "supportedLanguages": {
+        "ar": [
+          "العربية",
+          "الإنجليزية",
+          "متعدد اللغات"
+        ],
+        "en": [
+          "Arabic",
+          "English",
+          "Multilingual"
+        ],
+        "tr": [
+          "Arapça",
+          "İngilizce",
+          "Çok Dilli"
+        ]
+      },
+      "platforms": [
+        "Android (Google Play)"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Interactive Media"
+      ],
+      "features": {
+        "ar": [
+          "وحدات تعليمية متعددة اللغات للأطفال",
+          "أنشطة وتمارين تفاعلية صوتية وبصرية",
+          "واجهة سهلة الاستخدام مصممة خصيصاً للأطفال"
+        ],
+        "en": [
+          "Multilingual learning modules for young learners",
+          "Interactive audio-visual exercises and activities",
+          "Intuitive, child-safe navigation design"
+        ],
+        "tr": [
+          "Küçük öğrenciler için çok dilli eğitim modülleri",
+          "Etkileşimli görsel ve işitsel alıştırmalar",
+          "Çocuk dostu ve güvenli gezinme tasarımı"
+        ]
+      },
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "isPublished": true,
+      "appStoreStatusLabel": {
+        "ar": "App Store: قيد التطوير",
+        "en": "App Store: In Development",
+        "tr": "App Store: Geliştirme Aşamasında"
+      },
+      "isDirectStoreListing": false,
+      "verificationNote": {
+        "ar": "متاح عبر حساب المطور الرسمي Syrian Star على Google Play.",
+        "en": "Available via the official Syrian Star Google Play developer profile.",
+        "tr": "Resmi Syrian Star Google Play geliştirici profili üzerinden erişilebilir."
+      },
+      "iconPlaceholder": "LM",
+      "iconAssetPath": "/assets/applications/icons/mayyar-icon.svg",
+      "screenshotPlaceholders": {
+        "ar": [
+          "الشاشة الرئيسية للأقسام التعليمية (عنصر نائب)",
+          "نشاط تعلم الحروف والكلمات متعدد اللغات (عنصر نائب)",
+          "التمارين التفاعلية للأطفال (عنصر نائب)"
+        ],
+        "en": [
+          "Educational Modules Home Screen (Placeholder)",
+          "Multilingual Vocabulary Activity (Placeholder)",
+          "Interactive Child Exercises (Placeholder)"
+        ],
+        "tr": [
+          "Eğitim Modülleri Ana Ekranı (Yer tutucu)",
+          "Çok Dilli Kelime Aktivitesi (Yer tutucu)",
+          "Etkileşimli Çocuk Alıştırmaları (Yer tutucu)"
+        ]
+      }
+    },
+    {
+      "id": "moqawalaty-app",
+      "slug": "moqawalaty",
+      "name": {
+        "ar": "مقاولاتي (MOQAWALATY)",
+        "en": "MOQAWALATY — Construction Management",
+        "tr": "MOQAWALATY — İnşaat Yönetimi"
+      },
+      "shortDescription": {
+        "ar": "تطبيق منشور لإدارة أعمال المقاولات وتنظيم المشاريع الإنشائية ومتابعة العمليات التشغيلية والمالية للمستخدمين.",
+        "en": "Published construction business management application serving active users to organize projects and contracting operations.",
+        "tr": "Aktif kullanıcılara hizmet veren, inşaat projelerini ve müteahhitlik operasyonlarını organize eden yayınlanmış iş yönetimi uygulaması."
+      },
+      "fullDescription": {
+        "ar": "يقدم تطبيق مقاولاتي (MOQAWALATY) حلاً عملياً منشوراً لشركات وأعمال المقاولات، حيث يتيح للمستخدمين تنظيم المشاريع الإنشائية، متابعة مراحل التنفيذ، وضبط السجلات التشغيلية والمالية ضمن واجهة احترافية واضحة.",
+        "en": "MOQAWALATY is a published construction business management application with active users, providing structured workflows for organizing construction projects, tracking execution phases, and managing daily contracting records.",
+        "tr": "MOQAWALATY; inşaat projelerini organize etmek, uygulama aşamalarını takip etmek ve günlük müteahhitlik kayıtlarını yönetmek için aktif kullanıcılar tarafından kullanılan yayınlanmış bir uygulamadır."
+      },
+      "category": {
+        "ar": "الأعمال وإدارة المقاولات",
+        "en": "Business & Construction",
+        "tr": "İş ve İnşaat Yönetimi"
+      },
+      "supportedLanguages": {
+        "ar": [
+          "العربية"
+        ],
+        "en": [
+          "Arabic"
+        ],
+        "tr": [
+          "Arapça"
+        ]
+      },
+      "platforms": [
+        "Android (Google Play)"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        ".NET",
+        "SQL Server"
+      ],
+      "features": {
+        "ar": [
+          "تنظيم وهيكلة المشاريع الإنشائية ومراحل العمل",
+          "إدارة العمليات اليومية والسجلات المالية للمقاولات",
+          "تطبيق منشور وفعّال يخدم المستخدمين في قطاع المقاولات"
+        ],
+        "en": [
+          "Structured organization of construction projects and phases",
+          "Management of daily contracting and financial records",
+          "Published production app actively used in the contracting sector"
+        ],
+        "tr": [
+          "İnşaat projelerinin ve aşamalarının yapılandırılmış organizasyonu",
+          "Günlük müteahhitlik ve finansal kayıtların yönetimi",
+          "Sektörde aktif olarak kullanılan yayınlanmış üretim uygulaması"
+        ]
+      },
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "isPublished": true,
+      "appStoreStatusLabel": {
+        "ar": "App Store: قيد التطوير",
+        "en": "App Store: In Development",
+        "tr": "App Store: Geliştirme Aşamasında"
+      },
+      "isDirectStoreListing": false,
+      "verificationNote": {
+        "ar": "تطبيق منشور وفعّال للمستخدمين عبر حساب المطور الرسمي Syrian Star على Google Play.",
+        "en": "Published application with active users via the official Syrian Star Google Play developer profile.",
+        "tr": "Resmi Syrian Star Google Play geliştirici profili üzerinden aktif kullanıcılara sunulan yayınlanmış uygulama."
+      },
+      "iconPlaceholder": "MQ",
+      "iconAssetPath": "/assets/applications/icons/moqawalaty-icon.svg",
+      "screenshotPlaceholders": {
+        "ar": [
+          "لوحة إدارة المشاريع الإنشائية (عنصر نائب)",
+          "متابعة مراحل التنفيذ والمصاريف (عنصر نائب)",
+          "التقارير والسجلات التشغيلية (عنصر نائب)"
+        ],
+        "en": [
+          "Construction Projects Dashboard (Placeholder)",
+          "Phase & Expense Tracking View (Placeholder)",
+          "Operational Reports & Records (Placeholder)"
+        ],
+        "tr": [
+          "İnşaat Projeleri Paneli (Yer tutucu)",
+          "Aşama ve Gider Takip Görünümü (Yer tutucu)",
+          "Operasyonel Raporlar ve Kayıtlar (Yer tutucu)"
+        ]
+      }
+    },
+    {
+      "id": "tkkram-app",
+      "slug": "tkkram",
+      "name": {
+        "ar": "تكرم (TKKRAM)",
+        "en": "TKKRAM — Community Assistance Platform",
+        "tr": "TKKRAM — Topluluk Yardımlaşma Platformu"
+      },
+      "shortDescription": {
+        "ar": "تطبيق ومنصة مجتمعية منشورة تربط بين الأشخاص الذين يحتاجون إلى المساعدة ومن يمكنهم تقديمها.",
+        "en": "Published community platform connecting people who need assistance with people who can help.",
+        "tr": "Yardıma ihtiyacı olanlarla destek sağlayabilecek kişileri buluşturan yayınlanmış topluluk uygulaması."
+      },
+      "fullDescription": {
+        "ar": "يوفر تطبيق تكرم (TKKRAM) منصة منشورة وفعّالة للمستخدمين لتسهيل التواصل المنظم والموثوق بين الأفراد الباحثين عن مساعدة والأفراد القادرين على تقديم العون والخدمات المجتمعية.",
+        "en": "TKKRAM is a published community application serving active users by bridging the gap between assistance requests and capable contributors through clear, accessible mobile workflows.",
+        "tr": "TKKRAM, yardım talepleri ile destek sunabilecek katılımcıları anlaşılır ve erişilebilir mobil iş akışları üzerinden bir araya getiren, aktif kullanıcılara sahip yayınlanmış bir uygulamadır."
+      },
+      "category": {
+        "ar": "الخدمات المجتمعية والتواصل",
+        "en": "Community & Social Impact",
+        "tr": "Topluluk ve Sosyal Hizmetler"
+      },
+      "supportedLanguages": {
+        "ar": [
+          "العربية"
+        ],
+        "en": [
+          "Arabic"
+        ],
+        "tr": [
+          "Arapça"
+        ]
+      },
+      "platforms": [
+        "Android (Google Play)"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "REST APIs"
+      ],
+      "features": {
+        "ar": [
+          "ربط مباشر ومنظم بين طالبي المساعدة ومقدميها",
+          "إدارة حالات الطلبات والتواصل السريع للمستخدمين",
+          "واجهات استخدام مبسطة وسهلة الوصول لكافة الفئات"
+        ],
+        "en": [
+          "Direct matching workflow between assistance seekers and providers",
+          "Request status management and streamlined user communication",
+          "Accessible, user-friendly interface serving active community users"
+        ],
+        "tr": [
+          "Yardım arayanlar ve sağlayanlar arasında doğrudan eşleştirme",
+          "Talep durumu yönetimi ve hızlı kullanıcı iletişimi",
+          "Aktif topluluk kullanıcılarına hizmet veren erişilebilir arayüz"
+        ]
+      },
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "isPublished": true,
+      "appStoreStatusLabel": {
+        "ar": "App Store: قيد التطوير",
+        "en": "App Store: In Development",
+        "tr": "App Store: Geliştirme Aşamasında"
+      },
+      "isDirectStoreListing": false,
+      "verificationNote": {
+        "ar": "تطبيق منشور وفعّال للمستخدمين عبر حساب المطور الرسمي Syrian Star على Google Play.",
+        "en": "Published application with active users via the official Syrian Star Google Play developer profile.",
+        "tr": "Resmi Syrian Star Google Play geliştirici profili üzerinden aktif kullanıcılara sunulan yayınlanmış uygulama."
+      },
+      "iconPlaceholder": "TK",
+      "iconAssetPath": "/assets/applications/icons/tkkram-icon.svg",
+      "screenshotPlaceholders": {
+        "ar": [
+          "الشاشة الرئيسية لطلبات ومبادرات المساعدة (عنصر نائب)",
+          "تفاصيل الطلب والتواصل المباشر (عنصر نائب)",
+          "إدارة الملف الشخصي والحالات (عنصر نائب)"
+        ],
+        "en": [
+          "Assistance Requests & Initiatives Feed (Placeholder)",
+          "Request Details & Direct Connection (Placeholder)",
+          "User Profile & Status Management (Placeholder)"
+        ],
+        "tr": [
+          "Yardım Talepleri ve Girişimler Akışı (Yer tutucu)",
+          "Talep Detayları ve Doğrudan İletişim (Yer tutucu)",
+          "Kullanıcı Profili ve Durum Yönetimi (Yer tutucu)"
+        ]
+      }
+    }
+  ]
+}

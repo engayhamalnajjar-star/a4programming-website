@@ -1,0 +1,423 @@
+{
+  "categories": {
+    "flutter": {
+      "ar": "Flutter وتطبيقات الهواتف",
+      "en": "Flutter",
+      "tr": "Flutter"
+    },
+    "dotnet": {
+      "ar": "C# و .NET",
+      "en": "C# and .NET",
+      "tr": "C# ve .NET"
+    },
+    "sql-server": {
+      "ar": "SQL Server وقواعد البيانات",
+      "en": "SQL Server",
+      "tr": "SQL Server"
+    },
+    "architecture": {
+      "ar": "هندسة ومعمارية البرمجيات",
+      "en": "Software Architecture",
+      "tr": "Yazılım Mimarisi"
+    },
+    "ai-tools": {
+      "ar": "أدوات الذكاء الاصطناعي للمطورين",
+      "en": "AI Development Tools",
+      "tr": "Yapay Zeka Geliştirme Araçları"
+    },
+    "programming-tips": {
+      "ar": "نصائح وممارسات برمجية",
+      "en": "Programming Tips",
+      "tr": "Programlama İpuçları"
+    }
+  },
+  "articles": [
+    {
+      "slug": "offline-first-flutter-firebase-architecture",
+      "title": {
+        "ar": "بناء معمارية Offline-First في تطبيقات Flutter مع Firebase",
+        "en": "Engineering Offline-First Flutter Applications with Firebase",
+        "tr": "Flutter ve Firebase ile Offline-First (Çevrimdışı Öncelikli) Mimari Tasarımı"
+      },
+      "excerpt": {
+        "ar": "دليل عملي لتصميم تطبيقات هواتف ذكية تستمر بالعمل بكفاءة عند انقطاع الاتصال بالإنترنت، مع مزامنة آمنة للبيانات فور عودة الشبكة.",
+        "en": "A practical architectural guide to designing resilient mobile applications that remain responsive during network drops and synchronize cleanly upon reconnection.",
+        "tr": "Ağ kesintilerinde bile sorunsuz çalışmaya devam eden ve bağlantı sağlandığında verileri güvenle senkronize eden mobil uygulama mimarisi rehberi."
+      },
+      "category": "flutter",
+      "publishedAt": "2026-10-15",
+      "readingTimeMinutes": 7,
+      "isSampleContent": true,
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Offline-First",
+        "Architecture"
+      ],
+      "seoKeywords": {
+        "ar": [
+          "فلاتر",
+          "تطبيقات بدون إنترنت",
+          "معمارية فلاتر",
+          "فايربيس"
+        ],
+        "en": [
+          "Flutter offline-first",
+          "Firebase sync",
+          "Dart clean architecture",
+          "mobile engineering"
+        ],
+        "tr": [
+          "Flutter çevrimdışı mimari",
+          "Firebase senkronizasyon",
+          "Dart mobil uygulama"
+        ]
+      },
+      "relatedSlugs": [
+        "clean-layered-architecture-csharp-dotnet",
+        "sql-server-transactional-integrity-financial-systems"
+      ],
+      "sections": [
+        {
+          "heading": {
+            "ar": "لماذا لم يعد الاعتماد على الاتصال الدائم كافياً؟",
+            "en": "Why Assuming Constant Connectivity Fails in Real-World Apps",
+            "tr": "Sürekli Bağlantı Varsayımı Gerçek Dünyada Neden Yetersiz Kalır?"
+          },
+          "paragraphs": {
+            "ar": [
+              "في بيئات الاستخدام الواقعية — مثل قاعات المناسبات، مواقع العمل الميدانية، أو المناطق ذات التغطية المتقلبة — لا يمكن للتطبيق أن يتوقف عن الاستجابة لمجرد ضعف الإشارة.",
+              "التصميم المعتمد على العمل دون اتصال أولاً (Offline-First) يجعل طبقة التخزين المحلية هي المصدر الأساسي لقراءة الواجهة، بينما تعمل الشبكة في الخلفية لمزامنة التغييرات دون تجميد تجربة المستخدم."
+            ],
+            "en": [
+              "In real-world operational environments—such as event venues checking QR invitations, construction sites, or regions with fluctuating mobile coverage—an application cannot afford to block the user interface waiting for a network round-trip.",
+              "An offline-first architecture treats local persistence as the primary read source for the UI while coordinating background synchronization whenever connectivity is available."
+            ],
+            "tr": [
+              "Etkinlik girişlerinde QR kod kontrolü yapılan salonlar, şantiye sahaları veya değişken şebeke kapsama alanları gibi gerçek dünya koşullarında bir uygulamanın ağ yanıtını bekleyerek arayüzü kilitlemesi kabul edilemez.",
+              "Çevrimdışı öncelikli (Offline-First) mimari, yerel depolamayı kullanıcı arayüzü için birincil okuma kaynağı olarak konumlandırırken ağ senkronizasyonunu arka planda yönetir."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "ar": "فصل مستودع البيانات (Repository Pattern) وتوحيد مصدر الحقيقة",
+            "en": "Decoupling Data Sources with a Unified Repository Contract",
+            "tr": "Repository Deseni ile Veri Kaynaklarını Ayırma"
+          },
+          "paragraphs": {
+            "ar": [
+              "بدلاً من استدعاء خدمات Firebase مباشرة داخل عناصر الواجهة (Widgets)، يجب وضع واجهة مستودع (Repository) تفصل منطق العرض عن آلية التخزين والمزامنة.",
+              "يوضح المثال التالي كيفية هيكلة مستودع يدمج التخزين المحلي السريع مع طابور مزامنة غير متزامن:"
+            ],
+            "en": [
+              "Instead of coupling Flutter widgets directly to Firebase SDK calls, encapsulate data operations behind a domain repository. This allows immediate local state updates alongside queued remote writes.",
+              "Below is a clean Dart pattern illustrating optimistic local persistence paired with idempotent synchronization:"
+            ],
+            "tr": [
+              "Flutter widget'larını doğrudan Firebase çağrılarına bağlamak yerine, veri işlemlerini bir Repository katmanı arkasına almak hem yerel güncellemeleri hızlandırır hem de test edilebilirliği artırır.",
+              "Aşağıdaki Dart örneği, yerel önbellek ile uzak senkronizasyonun nasıl temiz bir şekilde ayrıldığını göstermektedir:"
+            ]
+          },
+          "codeSnippet": {
+            "language": "dart",
+            "caption": {
+              "ar": "نموذج مستودع بيانات يدعم العمل دون اتصال في Dart / Flutter",
+              "en": "Resilient Repository Pattern in Dart / Flutter",
+              "tr": "Dart / Flutter'da Çevrimdışı Destekli Repository Örneği"
+            },
+            "code": "abstract interface class CheckInRepository {\n  Stream<List<GuestCheckIn>> watchCheckIns(String eventId);\n  Future<void> recordCheckIn(GuestCheckIn checkIn);\n}\n\nfinal class OfflineFirstCheckInRepository implements CheckInRepository {\n  OfflineFirstCheckInRepository({\n    required LocalCheckInStore localStore,\n    required RemoteSyncQueue syncQueue,\n  })  : _localStore = localStore,\n        _syncQueue = syncQueue;\n\n  final LocalCheckInStore _localStore;\n  final RemoteSyncQueue _syncQueue;\n\n  @override\n  Stream<List<GuestCheckIn>> watchCheckIns(String eventId) {\n    // UI always observes the fast local stream\n    return _localStore.watchByEvent(eventId);\n  }\n\n  @override\n  Future<void> recordCheckIn(GuestCheckIn checkIn) async {\n    final pendingRecord = checkIn.copyWith(syncStatus: SyncStatus.pending);\n    await _localStore.upsert(pendingRecord);\n    await _syncQueue.enqueueCheckIn(pendingRecord);\n  }\n}"
+          },
+          "keyTakeaways": {
+            "ar": [
+              "استخدم معرفات فريدة مولّدة محلياً (UUID / ULID) لتجنب تضارب السجلات عند المزامنة.",
+              "اجعل عمليات الكتابة على الخادم قابلة للتكرار بأمان (Idempotent Operations).",
+              "اعرض للمستخدم حالة المزامنة بشفافية وهدوء دون رسائل خطأ مزعجة."
+            ],
+            "en": [
+              "Generate deterministic client-side IDs so records can be created offline without collisions.",
+              "Design cloud writes to be idempotent when replayed from a sync queue.",
+              "Surface subtle sync status indicators in the UI instead of blocking modal alerts."
+            ],
+            "tr": [
+              "Çevrimdışı kayıt oluştururken çakışmaları önlemek için istemci tarafında benzersiz kimlikler (UUID) üretin.",
+              "Senkronizasyon kuyruğundan tekrar gönderilen işlemlerin mükerrer kayıt oluşturmamasını (idempotency) sağlayın.",
+              "Kullanıcıyı engelleyen hata pencereleri yerine sakin senkronizasyon durumu göstergeleri kullanın."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "sql-server-transactional-integrity-financial-systems",
+      "title": {
+        "ar": "ضمان سلامة المعاملات المالية وأداء الاستعلامات في SQL Server",
+        "en": "Transactional Integrity and Query Optimization in SQL Server for Financial Systems",
+        "tr": "Finansal Sistemler İçin SQL Server'da İşlem Bütünlüğü ve Sorgu Optimizasyonu"
+      },
+      "excerpt": {
+        "ar": "قواعد هندسية أساسية عند تصميم الجداول المالية، إدارة مستويات العزل، ومنع أخطاء التقريب والتضارب في بيئات SQL Server.",
+        "en": "Core database engineering principles for designing financial ledgers, managing isolation levels, and optimizing indexing strategies in SQL Server.",
+        "tr": "SQL Server'da finansal tablolar tasarlarken veri bütünlüğünü koruma, izolasyon seviyelerini yönetme ve indeksleme stratejileri."
+      },
+      "category": "sql-server",
+      "publishedAt": "2026-09-28",
+      "readingTimeMinutes": 8,
+      "isSampleContent": true,
+      "tags": [
+        "SQL Server",
+        "Database Design",
+        "Financial Software",
+        "Performance"
+      ],
+      "seoKeywords": {
+        "ar": [
+          "SQL Server",
+          "تصميم قواعد البيانات المالية",
+          "تحسين استعلامات SQL"
+        ],
+        "en": [
+          "SQL Server financial schema",
+          "ACID transactions",
+          "database indexing"
+        ],
+        "tr": [
+          "SQL Server finansal veritabanı",
+          "ACID işlemler",
+          "sorgu optimizasyonu"
+        ]
+      },
+      "relatedSlugs": [
+        "clean-layered-architecture-csharp-dotnet",
+        "offline-first-flutter-firebase-architecture"
+      ],
+      "sections": [
+        {
+          "heading": {
+            "ar": "اختيار الأنواع الرقمية الدقيقة وبنية القيود غير القابلة للتعديل",
+            "en": "Precision Data Types and Immutable Ledger Entries",
+            "tr": "Hassas Veri Tipleri ve Değiştirilemez Kayıt Mimarisi"
+          },
+          "paragraphs": {
+            "ar": [
+              "في البرامج المالية وأنظمة الصرافة والمحاسبة، يُعد استخدام أنواع الأعداد العشرية العائمة مثل FLOAT خطأً جسيماً بسبب أخطاء التقريب الثنائي. القاعدة الصارمة هي الاعتماد على DECIMAL(19, 4) أو ما يناسب دقة العملة المستهدفة.",
+              "بالإضافة إلى ذلك، يُفضل تصميم حركات الحسابات على شكل قيود متتالية (Append-Only Ledger) بدلاً من تعديل الرصيد مباشرة دون أثر تدقيقي."
+            ],
+            "en": [
+              "In financial and currency conversion software, floating-point types introduce unacceptable binary rounding errors. Explicit fixed-precision types such as DECIMAL(19, 4) are mandatory for monetary columns.",
+              "Furthermore, modeling financial movements as append-only ledger entries preserves a verifiable audit trail rather than overwriting mutable balance fields in place."
+            ],
+            "tr": [
+              "Finansal yazılımlarda ve döviz hesaplama sistemlerinde kayan noktalı (float) veri tipleri yuvarlama hatalarına yol açar. Parasal değerler için her zaman DECIMAL(19, 4) gibi sabit hassasiyetli tipler tercih edilmelidir.",
+              "Ayrıca, hesap bakiyelerini doğrudan üzerine yazarak güncellemek yerine yalnızca ekleme yapılan (append-only) hareket kayıtları tutmak tam denetlenebilirlik sağlar."
+            ]
+          },
+          "codeSnippet": {
+            "language": "sql",
+            "caption": {
+              "ar": "إجراء مخزن آمن لمعاملة مالية مع ضبط XACT_ABORT في SQL Server",
+              "en": "Atomic Financial Ledger Transaction Pattern in T-SQL",
+              "tr": "T-SQL'de Güvenli Finansal İşlem (Transaction) Deseni"
+            },
+            "code": "CREATE OR ALTER PROCEDURE dbo.usp_RecordCurrencyTransfer\n    @SourceAccountId INT,\n    @TargetAccountId INT,\n    @Amount DECIMAL(19, 4),\n    @ExchangeRate DECIMAL(19, 6),\n    @ReferenceCode NVARCHAR(64)\nAS\nBEGIN\n    SET NOCOUNT ON;\n    SET XACT_ABORT ON;\n\n    IF @Amount <= 0 OR @ExchangeRate <= 0\n        THROW 50001, 'Amount and exchange rate must be strictly positive.', 1;\n\n    BEGIN TRANSACTION;\n\n    INSERT INTO dbo.LedgerEntries (AccountId, EntryType, Amount, ExchangeRate, ReferenceCode, CreatedAtUtc)\n    VALUES\n        (@SourceAccountId, 'DEBIT',  -@Amount, 1.000000, @ReferenceCode, SYSUTCDATETIME()),\n        (@TargetAccountId, 'CREDIT', ROUND(@Amount * @ExchangeRate, 4), @ExchangeRate, @ReferenceCode, SYSUTCDATETIME());\n\n    COMMIT TRANSACTION;\nEND;"
+          },
+          "keyTakeaways": {
+            "ar": [
+              "تفعيل SET XACT_ABORT ON يضمن التراجع الكامل عن المعاملة عند حدوث أي خطأ وقت التنفيذ.",
+              "استخدام الفهارس المغطية (Covering Indexes) يسرّع تقارير كشوف الحساب دون قفل الجداول الأساسية.",
+              "تطبيق قيود التحقق (CHECK Constraints) داخل قاعدة البيانات كخط دفاع أخير لحماية البيانات."
+            ],
+            "en": [
+              "Always enable SET XACT_ABORT ON in transactional stored procedures to guarantee automatic rollback on runtime errors.",
+              "Design covering indexes aligned with date-range and account-filtering queries.",
+              "Enforce domain invariants at the schema level with CHECK constraints and foreign keys."
+            ],
+            "tr": [
+              "Çalışma zamanı hatalarında işlemin tamamen geri alınmasını garanti etmek için SET XACT_ABORT ON kullanın.",
+              "Hesap ekstresi ve tarih aralığı sorguları için kapsayıcı indeksler (Covering Indexes) tasarlayın.",
+              "Veri bütünlüğünü yalnızca uygulama koduna bırakmayıp CHECK kısıtlamalarıyla veritabanı seviyesinde de koruyun."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "clean-layered-architecture-csharp-dotnet",
+      "title": {
+        "ar": "تنظيم مشاريع C# و .NET لبناء أنظمة أعمال قابلة للصيانة على المدى الطويل",
+        "en": "Structuring C# and .NET Applications for Long-Term Maintainability",
+        "tr": "Uzun Vadeli Sürdürülebilirlik İçin C# ve .NET Projelerini Yapılandırma"
+      },
+      "excerpt": {
+        "ar": "كيف تتجنب تداخل منطق الأعمال مع واجهات المستخدم وقواعد البيانات في مشاريع .NET المتوسطة والكبيرة.",
+        "en": "Practical lessons from 10+ years of software development on keeping business rules decoupled from UI frameworks and database drivers.",
+        "tr": "10+ yıllık yazılım geliştirme deneyimi ışığında iş kurallarını arayüz ve veritabanı detaylarından bağımsız tutma yöntemleri."
+      },
+      "category": "dotnet",
+      "publishedAt": "2026-08-19",
+      "readingTimeMinutes": 6,
+      "isSampleContent": true,
+      "tags": [
+        "C#",
+        ".NET",
+        "Software Architecture",
+        "Clean Code"
+      ],
+      "seoKeywords": {
+        "ar": [
+          "سي شارب",
+          "معمارية دوت نت",
+          "تطوير برامج سطح المكتب"
+        ],
+        "en": [
+          "C# architecture",
+          ".NET layered design",
+          "enterprise desktop development"
+        ],
+        "tr": [
+          "C# mimarisi",
+          ".NET katmanlı mimari",
+          "kurumsal yazılım geliştirme"
+        ]
+      },
+      "relatedSlugs": [
+        "sql-server-transactional-integrity-financial-systems",
+        "pragmatic-ai-workflows-for-software-engineers"
+      ],
+      "sections": [
+        {
+          "heading": {
+            "ar": "مشكلة تكدس الكود داخل أحداث الواجهة (Code-Behind Trap)",
+            "en": "Avoiding the UI Code-Behind Trap in Desktop and Business Systems",
+            "tr": "Masaüstü ve İş Sistemlerinde Arayüz (Code-Behind) Tuzağından Kaçınma"
+          },
+          "paragraphs": {
+            "ar": [
+              "من أكثر المشكلات شيوعاً في تطبيقات سطح المكتب وأنظمة الأعمال وضع استعلامات SQL وحسابات الفواتير مباشرة داخل أحداث أزرار الواجهة. هذا الأسلوب يجعل تعديل أي قاعدة عمل لاحقاً مهمة محفوفة بالمخاطر.",
+              "الحل العملي لا يتطلب تعقيداً مفرطاً؛ بل يعتمد على فصل واضح بين ثلاث طبقات: طبقة النطاق ومنطق الأعمال (Domain/Application)، طبقة البنية التحتية والبيانات (Infrastructure/Data)، وطبقة العرض (Presentation)."
+            ],
+            "en": [
+              "A frequent pitfall in desktop and business software is embedding SQL queries and validation rules directly inside UI event handlers. Over time, this makes testing or migrating interfaces nearly impossible.",
+              "Pragmatic architecture does not require over-engineering; it requires strict boundaries between Domain Services, Data Access Implementations, and the Presentation Layer."
+            ],
+            "tr": [
+              "Masaüstü ve iş yazılımlarında sık karşılaşılan hatalardan biri SQL sorgularını ve doğrulama kurallarını doğrudan buton tıklama olaylarına (event handler) yazmaktır.",
+              "Pratik ve temiz bir mimari aşırı karmaşıklık gerektirmez; yalnızca Alan Mantığı (Domain), Veri Erişimi (Infrastructure) ve Sunum (UI) katmanları arasında net sınırlar çizer."
+            ]
+          },
+          "codeSnippet": {
+            "language": "csharp",
+            "caption": {
+              "ar": "خدمة نطاق واضحة ومفصولة عن تفاصيل قاعدة البيانات في C#",
+              "en": "Decoupled Domain Service Pattern in C# / .NET",
+              "tr": "C# / .NET'te Bağımsız İş Mantığı Servisi Örneği"
+            },
+            "code": "public sealed record ContractSummary(\n    Guid ProjectId,\n    decimal TotalBudget,\n    decimal ExecutedAmount,\n    decimal RemainingBalance);\n\npublic interface IProjectFinancialReader\n{\n    Task<ContractSummary?> GetSummaryAsync(Guid projectId, CancellationToken ct);\n}\n\npublic sealed class ProjectSettlementService(IProjectFinancialReader reader)\n{\n    public async Task<Result<decimal>> CalculateAllowableDrawdownAsync(\n        Guid projectId,\n        decimal requestedAmount,\n        CancellationToken ct)\n    {\n        var summary = await reader.GetSummaryAsync(projectId, ct);\n        if (summary is null)\n            return Result<decimal>.Failure(\"Project financial record not found.\");\n\n        if (requestedAmount > summary.RemainingBalance)\n            return Result<decimal>.Failure(\"Requested amount exceeds remaining project balance.\");\n\n        return Result<decimal>.Success(summary.RemainingBalance - requestedAmount);\n    }\n}"
+          },
+          "keyTakeaways": {
+            "ar": [
+              "اجعل نماذج النطاق والنتائج غير قابلة للتغيير العشوائي (Immutable Records).",
+              "اعتمد على حقن الاعتماديات (Dependency Injection) لتسهيل اختبار القواعد المالية والتجارية.",
+              "تجنب المبالغة في التجريد؛ أضف الطبقات التي تخدم وضوح المشروع وصيانته الفعلية."
+            ],
+            "en": [
+              "Use C# records for immutable data transfer and value objects.",
+              "Keep domain services free of UI or SQL client references.",
+              "Favor pragmatic clarity over unnecessary abstraction layers."
+            ],
+            "tr": [
+              "Değiştirilemez veri modelleri için C# record yapılarını kullanın.",
+              "İş mantığı servislerini arayüz ve SQL kütüphanelerinden bağımsız tutun.",
+              "Gereksiz soyutlamalardan kaçınarak okunabilir ve bakımı kolay kod yazın."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pragmatic-ai-workflows-for-software-engineers",
+      "title": {
+        "ar": "الاستخدام الهندسي المنضبط لأدوات الذكاء الاصطناعي في تطوير البرمجيات",
+        "en": "Disciplined Use of AI Development Tools in Professional Software Engineering",
+        "tr": "Profesyonel Yazılım Mühendisliğinde Yapay Zeka Araçlarının Disiplinli Kullanımı"
+      },
+      "excerpt": {
+        "ar": "كيف نوظف أدوات الذكاء الاصطناعي لتسريع المهام الروتينية وكتابة الاختبارات دون التفريط بجودة المعمارية أو أمان الكود.",
+        "en": "How experienced engineers leverage AI assistants to accelerate boilerplate and verification without compromising architectural ownership or security.",
+        "tr": "Deneyimli mühendislerin mimari kontrolü ve kod güvenliğini kaybetmeden yapay zeka araçlarıyla üretkenliği artırma yöntemleri."
+      },
+      "category": "ai-tools",
+      "publishedAt": "2026-07-10",
+      "readingTimeMinutes": 5,
+      "isSampleContent": true,
+      "tags": [
+        "AI Tools",
+        "Software Architecture",
+        "Programming Tips",
+        "Code Quality"
+      ],
+      "seoKeywords": {
+        "ar": [
+          "أدوات الذكاء الاصطناعي للمبرمجين",
+          "جودة الكود",
+          "هندسة البرمجيات"
+        ],
+        "en": [
+          "AI development tools",
+          "software engineering quality",
+          "code review"
+        ],
+        "tr": [
+          "yapay zeka yazılım araçları",
+          "kod kalitesi",
+          "yazılım mühendisliği"
+        ]
+      },
+      "relatedSlugs": [
+        "clean-layered-architecture-csharp-dotnet",
+        "offline-first-flutter-firebase-architecture"
+      ],
+      "sections": [
+        {
+          "heading": {
+            "ar": "الذكاء الاصطناعي كمساعد تنفيذي وليس بديلاً عن القرار المعماري",
+            "en": "AI as an Execution Multiplier, Never an Architectural Substitute",
+            "tr": "Mimari Karar Verici Değil, Uygulama Hızlandırıcı Olarak Yapay Zeka"
+          },
+          "paragraphs": {
+            "ar": [
+              "تُحدث أدوات المساعدة البرمجية فرقاً كبيراً في تسريع كتابة النماذج المتكررة، تحويل صيغ البيانات، وتوليد حالات الاختبار الحدية. لكن الاعتماد العشوائي عليها دون فهم عميق للبنية المعمارية يؤدي إلى تراكم سريع للديون التقنية.",
+              "المهندس المحترف يحدد أولاً هيكل البيانات، عقود الواجهات، وشروط الأمان، ثم يستخدم الأدوات الذكية لتسريع التنفيذ ضمن هذه الضوابط الصارمة."
+            ],
+            "en": [
+              "Modern AI coding tools significantly accelerate repetitive mapping code, localization scaffolding, and edge-case test generation. However, accepting generated code without architectural scrutiny quickly introduces subtle bugs and technical debt.",
+              "Experienced engineers define data contracts, security constraints, and module boundaries first—using AI tools strictly within well-defined engineering guardrails."
+            ],
+            "tr": [
+              "Modern yapay zeka araçları tekrarlayan veri dönüşümlerini, yerelleştirme dosyalarını ve birim testi senaryolarını hızlandırmada büyük avantaj sağlar. Ancak üretilen kodu mimari denetimden geçirmeden kabul etmek hızla teknik borç yaratır.",
+              "Deneyimli bir yazılım mühendisi önce veri sözleşmelerini, güvenlik sınırlarını ve modül yapısını belirler; yapay zekayı bu net sınırlar içinde bir hızlandırıcı olarak kullanır."
+            ]
+          },
+          "keyTakeaways": {
+            "ar": [
+              "راجع دائماً استعلامات قواعد البيانات وشروط التحقق الأمني يدوياً.",
+              "استخدم أدوات الذكاء الاصطناعي لتوسيع تغطية الاختبارات وتحليل الحالات الحدية.",
+              "حافظ على بساطة الكود وقابليته للقراءة البشرية قبل كل شيء."
+            ],
+            "en": [
+              "Always manually verify database queries, concurrency logic, and security boundaries.",
+              "Use AI assistants to expand test coverage and validate edge cases.",
+              "Maintain strict TypeScript/C#/Dart compiler checks as automated quality gates."
+            ],
+            "tr": [
+              "Veritabanı sorgularını, eşzamanlılık mantığını ve güvenlik sınırlarını her zaman manuel olarak doğrulayın.",
+              "Test kapsamını genişletmek ve uç senaryoları yakalamak için yapay zekadan yararlanın.",
+              "Derleyici ve tip kontrolü kurallarını otomatik kalite kapısı olarak sıkı tutun."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

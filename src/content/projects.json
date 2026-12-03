@@ -1,0 +1,581 @@
+{
+  "items": [
+    {
+      "id": "bestrate-beatrate",
+      "slug": "bestrate-financial-solution",
+      "title": {
+        "ar": "BestRate / BeatRate",
+        "en": "BestRate / BeatRate",
+        "tr": "BestRate / BeatRate"
+      },
+      "subtitle": {
+        "ar": "حل برمجي مالي مرتبط بالخدمات المصرفية السورية",
+        "en": "Financial Software Solution Connected with Syrian Banking Services",
+        "tr": "Suriye Bankacılık Hizmetleriyle Bağlantılı Finansal Yazılım Çözümü"
+      },
+      "summary": {
+        "ar": "نظام برمجي مالي مصمم لدعم العمليات المالية والمعاملات المرتبطة بالخدمات المصرفية السورية بدقة وموثوقية عالية.",
+        "en": "A specialized financial software system engineered to support financial transactions and operations connected with Syrian banking services.",
+        "tr": "Suriye bankacılık hizmetleriyle bağlantılı finansal işlemleri ve operasyonları yüksek güvenilirlikle desteklemek için tasarlanmış finansal yazılım sistemi."
+      },
+      "description": {
+        "ar": "يمثل مشروع BestRate / BeatRate حلاً تقنياً موجهاً للقطاع المالي، حيث يركز على معالجة المعاملات المالية وتكامل البيانات مع الخدمات المصرفية السورية. تم تصميم البنية البرمجية لضمان سلامة البيانات، تدقيق العمليات، وتسهيل سير الإجراءات المالية اليومية ضمن بيئة آمنة ومنظمة.",
+        "en": "BestRate / BeatRate is a domain-focused financial software solution connected with Syrian banking services. Its architecture prioritizes transactional integrity, structured operational workflows, and reliable integration for executing and tracking financial operations.",
+        "tr": "BestRate / BeatRate, Suriye bankacılık hizmetleriyle entegre çalışan odaklanmış bir finansal yazılım çözümüdür. Mimarisi; işlem bütünlüğü, yapılandırılmış operasyonel iş akışları ve finansal süreçlerin güvenilir takibi üzerine inşa edilmiştir."
+      },
+      "category": "business",
+      "status": "enterprise",
+      "statusLabel": {
+        "ar": "مشروع حلول مالية وأعمال (خاص / مؤسسي)",
+        "en": "Financial & Business Solution (Private / Enterprise Build)",
+        "tr": "Finans ve İş Çözümü (Kurumsal / Özel Proje)"
+      },
+      "isPublishedApp": false,
+      "technologies": [
+        "C#",
+        ".NET",
+        "SQL Server",
+        "API Integration",
+        "Financial Workflows"
+      ],
+      "platforms": {
+        "ar": [
+          "أنظمة الأعمال",
+          "ربط الخدمات المصرفية"
+        ],
+        "en": [
+          "Business Systems",
+          "Banking Services Integration"
+        ],
+        "tr": [
+          "İş Sistemleri",
+          "Bankacılık Hizmetleri Entegrasyonu"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "ربط وتكامل مع عمليات الخدمات المصرفية السورية",
+          "إدارة ومعالجة المعاملات المالية والعمليات ذات الصلة",
+          "تصميم قواعد بيانات علائقية يضمن دقة السجلات المالية"
+        ],
+        "en": [
+          "Integration layer built for Syrian banking service workflows",
+          "Structured handling of financial transactions and related operations",
+          "Relational data modeling focused on auditability and consistency"
+        ],
+        "tr": [
+          "Suriye bankacılık hizmet iş akışları için entegrasyon katmanı",
+          "Finansal işlemlerin ve ilgili operasyonların yapılandırılmış yönetimi",
+          "Denetlenebilirlik ve veri tutarlılığı odaklı ilişkisel veri modelleme"
+        ]
+      },
+      "architectureNotes": {
+        "ar": "بنية متعددة الطبقات تفصل بين منطق القواعد المالية، طبقة الاتصال بالخدمات المصرفية، وطبقة تخزين البيانات لضمان الأمان والاعتمادية.",
+        "en": "Layered software architecture separating financial domain rules, service integration adapters, and transactional persistence.",
+        "tr": "Finansal alan kurallarını, servis entegrasyon adaptörlerini ve veri kalıcılığını ayıran çok katmanlı yazılım mimarisi."
+      },
+      "featured": true,
+      "imagePlaceholderLabel": {
+        "ar": "معاينة معمارية نظام BestRate / BeatRate (بانتظار لقطات الشاشة الرسمية)",
+        "en": "BestRate / BeatRate System Preview (Official screenshots placeholder)",
+        "tr": "BestRate / BeatRate Sistem Önizlemesi (Resmi ekran görüntüsü yer tutucusu)"
+      },
+      "assetPath": "/assets/projects/bestrate-placeholder.svg"
+    },
+    {
+      "id": "lamma",
+      "slug": "lamma-event-invitations",
+      "title": {
+        "ar": "LAMMA (لمّة)",
+        "en": "LAMMA",
+        "tr": "LAMMA"
+      },
+      "subtitle": {
+        "ar": "تطبيق دعوات المناسبات الرقمية وإدارة الدخول عبر رمز QR",
+        "en": "Digital Event Invitation & QR Entry Management Application",
+        "tr": "Dijital Etkinlik Davetiyesi ve QR Giriş Yönetim Uygulaması"
+      },
+      "summary": {
+        "ar": "تطبيق متكامل مبني باستخدام Flutter وFirebase لإدارة المناسبات، إرسال الدعوات الرقمية للضيوف، وتنظيم عمليات الدخول عبر مسح رموز QR.",
+        "en": "A digital event invitation application built with Flutter and Firebase, supporting event management, guest invitations, and QR-based entry workflows.",
+        "tr": "Flutter ve Firebase ile geliştirilen; etkinlik yönetimi, davetli organizasyonu ve QR tabanlı giriş süreçlerini destekleyen dijital davetiye uygulaması."
+      },
+      "description": {
+        "ar": "يقدم تطبيق LAMMA تجربة حديثة لتنظيم الفعاليات والمناسبات، حيث يتيح إنشاء المناسبات، إدارة قوائم المدعوين، وتوليد بطاقات دعوة رقمية مخصصة مزودة برموز QR، مع تدفق عمل متزامن بالوقت الفعلي عبر Firebase للتحقق من صلاحية البطاقات عند نقاط الدخول.",
+        "en": "LAMMA streamlines event organization by digitizing guest invitations and venue check-ins. Built with Flutter and backed by Firebase, it enables hosts to manage events, dispatch personalized digital invitations, and verify guest attendance through QR-based entry workflows.",
+        "tr": "LAMMA, davetli yönetimini ve etkinlik girişlerini dijitalleştirerek organizasyon süreçlerini kolaylaştırır. Flutter ve Firebase altyapısıyla etkinlik oluşturma, kişiselleştirilmiş dijital davetiye gönderimi ve QR kod ile giriş doğrulama iş akışları sunar."
+      },
+      "category": "mobile",
+      "status": "development",
+      "statusLabel": {
+        "ar": "قيد التطوير",
+        "en": "In Development",
+        "tr": "Geliştirme Aşamasında"
+      },
+      "isPublishedApp": false,
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "QR Workflows",
+        "Real-time Sync"
+      ],
+      "platforms": {
+        "ar": [
+          "أندرويد (قيد التطوير)",
+          "App Store (قيد التطوير)"
+        ],
+        "en": [
+          "Android (In Development)",
+          "App Store (In Development)"
+        ],
+        "tr": [
+          "Android (Geliştirme Aşamasında)",
+          "App Store (Geliştirme Aşamasında)"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "إدارة متكاملة للمناسبات وقوائم الضيوف",
+          "إنشاء ومشاركة دعوات رقمية تفاعلية",
+          "نظام تحقق ودخول للمناسبات يعتمد على رموز QR ومزامنة Firebase"
+        ],
+        "en": [
+          "Comprehensive event lifecycle and guest list management",
+          "Digital invitation generation and distribution workflows",
+          "QR-based entry verification backed by Firebase services"
+        ],
+        "tr": [
+          "Kapsamlı etkinlik ve davetli listesi yönetimi",
+          "Dijital davetiye oluşturma ve paylaşım iş akışları",
+          "Firebase destekli QR tabanlı giriş doğrulama sistemi"
+        ]
+      },
+      "architectureNotes": {
+        "ar": "مبني باستخدام Flutter مع إدارة حالة منظمة وخدمات Firebase للمصادقة ومزامنة بيانات التذاكر وحالات الدخول لحظياً.",
+        "en": "Engineered with Flutter and Firebase backend services for state synchronization, invitation validation, and mobile scanning responsiveness.",
+        "tr": "Durum senkronizasyonu, davetiye doğrulama ve hızlı QR tarama için Flutter ve Firebase servisleriyle tasarlandı."
+      },
+      "featured": true,
+      "imagePlaceholderLabel": {
+        "ar": "معاينة واجهة تطبيق LAMMA (قيد التطوير)",
+        "en": "LAMMA App Interface Preview (In Development)",
+        "tr": "LAMMA Uygulama Arayüz Önizlemesi (Geliştirme Aşamasında)"
+      },
+      "assetPath": "/assets/projects/lamma-placeholder.svg"
+    },
+    {
+      "id": "majma-al-thakireen",
+      "slug": "majma-al-thakireen",
+      "title": {
+        "ar": "مجمع الذاكرين (Majma Al-Thakireen)",
+        "en": "Majma Al-Thakireen",
+        "tr": "Majma Al-Thakireen"
+      },
+      "subtitle": {
+        "ar": "تطبيق إسلامي للأذكار اليومية وجلسات الذكر التشاركية",
+        "en": "Community-Focused Islamic Remembrance & Collaborative Dhikr Application",
+        "tr": "Topluluk Odaklı İslami Zikir ve Ortak Tesbihat Uygulaması"
+      },
+      "summary": {
+        "ar": "تطبيق مجتمعي مخصص للأذكار الإسلامية يضم الأذكار اليومية، عدادات تسبيح شخصية، وجلسات ذكر جماعية وتشاركية.",
+        "en": "A community-focused Islamic remembrance application featuring daily adhkar, personal counters, and collaborative dhikr sessions.",
+        "tr": "Günlük zikirler, kişisel tesbih sayaçları ve toplulukla ortak zikir halkaları sunan İslami zikir uygulaması."
+      },
+      "description": {
+        "ar": "يركز تطبيق مجمع الذاكرين على الجمع بين التجربة التعبدية الفردية والروح المجتمعية، حيث يوفر مكتبة مرتبة للأذكار اليومية، عدادات تسبيح رقمية مريحة للاستخدام، وميزة جلسات الذكر التشاركية التي تتيح للمستخدمين المشاركة في أهداف ذكر جماعية.",
+        "en": "Majma Al-Thakireen combines personal daily remembrance tools with community participation. It provides structured daily adhkar, customizable personal counters, and collaborative dhikr sessions where users can contribute together toward shared remembrance goals.",
+        "tr": "Majma Al-Thakireen, bireysel günlük zikir araçlarını topluluk katılımıyla birleştirir. Düzenli günlük dualar, kişisel sayaçlar ve kullanıcıların ortak hedeflere birlikte katkıda bulunabildiği ortak zikir oturumları içerir."
+      },
+      "category": "mobile",
+      "status": "published",
+      "statusLabel": {
+        "ar": "تطبيق هاتف منشور / متاح عبر حساب المطور",
+        "en": "Published Mobile Application",
+        "tr": "Yayınlanmış Mobil Uygulama"
+      },
+      "isPublishedApp": true,
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "RTL Typography",
+        "Local Persistence"
+      ],
+      "platforms": {
+        "ar": [
+          "أندرويد (Google Play)",
+          "App Store (قيد التطوير)"
+        ],
+        "en": [
+          "Android (Google Play)",
+          "App Store (In Development)"
+        ],
+        "tr": [
+          "Android (Google Play)",
+          "App Store (Geliştirme Aşamasında)"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "محتوى منظم للأذكار اليومية بواجهة عربية واضحة ومريحة للقراءة",
+          "عدادات ذكر شخصية مع حفظ التقدم",
+          "جلسات ذكر تشاركية تجمع المستخدمين في غرف أو أهداف مشتركة"
+        ],
+        "en": [
+          "Curated daily adhkar with high-legibility Arabic typography",
+          "Personal remembrance counters with local state persistence",
+          "Collaborative dhikr sessions supporting community participation"
+        ],
+        "tr": [
+          "Yüksek okunabilirlikli Arapça tipografi ile günlük zikir içerikleri",
+          "İlerleme kaydı sunan kişisel zikir sayaçları",
+          "Topluluk katılımını destekleyen ortak zikir oturumları"
+        ]
+      },
+      "architectureNotes": {
+        "ar": "يجمع بين التخزين المحلي السريع للأذكار والعدادات الشخصية وبين المزامنة السحابية لجلسات الذكر التشاركية.",
+        "en": "Hybrid offline-first storage for personal adhkar combined with cloud synchronization for collaborative group counters.",
+        "tr": "Kişisel sayaçlar için çevrimdışı öncelikli depolama ile grup oturumları için bulut senkronizasyonunu birleştiren hibrit yapı."
+      },
+      "featured": true,
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "imagePlaceholderLabel": {
+        "ar": "معاينة تطبيق مجمع الذاكرين (عنصر نائب)",
+        "en": "Majma Al-Thakireen Preview (Placeholder)",
+        "tr": "Majma Al-Thakireen Önizlemesi (Yer tutucu)"
+      },
+      "assetPath": "/assets/projects/majma-placeholder.svg"
+    },
+    {
+      "id": "moqawalaty",
+      "slug": "moqawalaty-construction-management",
+      "title": {
+        "ar": "مقاولاتي (MOQAWALATY)",
+        "en": "MOQAWALATY",
+        "tr": "MOQAWALATY"
+      },
+      "subtitle": {
+        "ar": "نظام وتطبيق لإدارة أعمال وشركات المقاولات والمشاريع الإنشائية",
+        "en": "Construction Business & Project Operations Management Application",
+        "tr": "İnşaat İşletmesi ve Proje Operasyonları Yönetim Uygulaması"
+      },
+      "summary": {
+        "ar": "تطبيق لإدارة أعمال المقاولات يهدف إلى تنظيم المشاريع الإنشائية، متابعة العمليات التشغيلية، وضبط السجلات المالية والإدارية.",
+        "en": "A construction business management application for organizing projects and business operations.",
+        "tr": "Projeleri ve ticari operasyonları organize etmek için geliştirilmiş inşaat iş yönetimi uygulaması."
+      },
+      "description": {
+        "ar": "صُمم مشروع مقاولاتي (MOQAWALATY) لتلبية الاحتياجات العملية لقطاع المقاولات وإدارة المشاريع، حيث يساعد في هيكلة بيانات المشاريع، متابعة مراحل التنفيذ، تنظيم العمليات اليومية، وتقليل الاعتماد على السجلات الورقية المتفرقة.",
+        "en": "MOQAWALATY addresses operational complexity in the construction sector. It provides structured workflows for organizing construction projects, tracking operational activities, and centralizing business records.",
+        "tr": "MOQAWALATY, inşaat sektöründeki operasyonel süreçleri düzenlemek için tasarlanmıştır. İnşaat projelerini organize etme, saha ve iş operasyonlarını takip etme ve kayıtları merkezileştirme iş akışları sunar."
+      },
+      "category": "business",
+      "status": "published",
+      "statusLabel": {
+        "ar": "تطبيق منشور وفعّال للمستخدمين",
+        "en": "Published Application with Active Users",
+        "tr": "Aktif Kullanıcılara Sahip Yayınlanmış Uygulama"
+      },
+      "isPublishedApp": true,
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "C#",
+        ".NET",
+        "SQL Server",
+        "Business Architecture"
+      ],
+      "platforms": {
+        "ar": [
+          "أندرويد (Google Play)",
+          "App Store (قيد التطوير)"
+        ],
+        "en": [
+          "Android (Google Play)",
+          "App Store (In Development)"
+        ],
+        "tr": [
+          "Android (Google Play)",
+          "App Store (Geliştirme Aşamasında)"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "تنظيم وهيكلة المشاريع الإنشائية ومراحل العمل",
+          "إدارة العمليات التجارية والتشغيلية المرتبطة بالمقاولات",
+          "تصميم معماري قابل للتوسع ليناسب فرق العمل والمشاريع المتعددة"
+        ],
+        "en": [
+          "Structured organization of construction projects and phases",
+          "Centralized management of day-to-day contracting operations",
+          "Scalable data model tailored for multi-project tracking"
+        ],
+        "tr": [
+          "İnşaat projelerinin ve aşamalarının yapılandırılmış organizasyonu",
+          "Günlük müteahhitlik operasyonlarının merkezi yönetimi",
+          "Çoklu proje takibi için ölçeklenebilir veri modeli"
+        ]
+      },
+      "architectureNotes": {
+        "ar": "نمذجة بيانات صارمة تفصل بين المراكز التشغيلية للمشاريع، الموارد، والعمليات الإدارية.",
+        "en": "Domain-driven data modeling tailored for project entities, resource allocation, and operational reporting.",
+        "tr": "Proje varlıkları, kaynak tahsisi ve operasyonel raporlama için alan odaklı veri modellemesi."
+      },
+      "featured": true,
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "imagePlaceholderLabel": {
+        "ar": "معاينة تطبيق مقاولاتي MOQAWALATY (عنصر نائب)",
+        "en": "MOQAWALATY App Preview (Placeholder)",
+        "tr": "MOQAWALATY Uygulama Önizlemesi (Yer tutucu)"
+      },
+      "assetPath": "/assets/projects/moqawalaty-placeholder.svg"
+    },
+    {
+      "id": "tkkram",
+      "slug": "tkkram-community-assistance",
+      "title": {
+        "ar": "تكرم (TKKRAM)",
+        "en": "TKKRAM",
+        "tr": "TKKRAM"
+      },
+      "subtitle": {
+        "ar": "منصة للربط بين الأشخاص الذين يحتاجون إلى المساعدة ومن يمكنهم تقديمها",
+        "en": "Platform Connecting People Who Need Help with People Who Can Assist",
+        "tr": "Yardıma İhtiyacı Olanlarla Yardım Edebilecek Kişileri Buluşturan Platform"
+      },
+      "summary": {
+        "ar": "منصة رقمية مصممة لتسهيل التواصل الموثوق والمنظم بين الأفراد الباحثين عن مساعدة والأفراد القادرين على تقديم العون والخدمات.",
+        "en": "A platform designed to connect people who need help with people who can provide assistance.",
+        "tr": "Yardıma ihtiyacı olan kişiler ile destek sağlayabilecek kişileri birbirine bağlamak için tasarlanmış platform."
+      },
+      "description": {
+        "ar": "يركز مشروع TKKRAM على البعد الإنساني والخدمي للتقنية، من خلال توفير بيئة واضحة وسهلة الاستخدام تنظم طلبات المساعدة أو المبادرات وتصلها بالأشخاص المناسبين القادرين على الاستجابة وتقديم الدعم.",
+        "en": "TKKRAM is a community-oriented platform focused on bridging the gap between assistance requests and capable contributors. It organizes requests and responses into clear, accessible workflows.",
+        "tr": "TKKRAM, yardım talepleri ile destek sunabilecek katılımcılar arasında köprü kurmaya odaklanan topluluk odaklı bir platformdur. Talepleri ve yanıtları anlaşılır iş akışları içinde düzenler."
+      },
+      "category": "mobile",
+      "status": "published",
+      "statusLabel": {
+        "ar": "تطبيق ومنصة مجتمعية منشورة",
+        "en": "Published Community Application",
+        "tr": "Yayınlanmış Topluluk Uygulaması"
+      },
+      "isPublishedApp": true,
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "REST APIs"
+      ],
+      "platforms": {
+        "ar": [
+          "أندرويد (Google Play)",
+          "App Store (قيد التطوير)"
+        ],
+        "en": [
+          "Android (Google Play)",
+          "App Store (In Development)"
+        ],
+        "tr": [
+          "Android (Google Play)",
+          "App Store (Geliştirme Aşamasında)"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "ربط مباشر ومنظم بين طالبي المساعدة ومقدميها",
+          "واجهات استخدام مبسطة تركز على سهولة الوصول والوضوح",
+          "إدارة حالات الطلبات والتواصل ضمن المنصة"
+        ],
+        "en": [
+          "Direct matching workflow between assistance seekers and providers",
+          "Accessible user interface designed for clarity and ease of use",
+          "Structured request lifecycle and status tracking"
+        ],
+        "tr": [
+          "Yardım arayanlar ve sağlayanlar arasında doğrudan eşleştirme akışı",
+          "Netlik ve kullanım kolaylığı için tasarlanmış erişilebilir arayüz",
+          "Yapılandırılmış talep yaşam döngüsü ve durum takibi"
+        ]
+      },
+      "architectureNotes": {
+        "ar": "تصميم يركز على سرعة الاستجابة وبساطة تدفق البيانات بين المستخدمين.",
+        "en": "Service-oriented mobile architecture prioritizing clarity, low latency, and intuitive user flows.",
+        "tr": "Netlik, düşük gecikme süresi ve sezgisel kullanıcı akışlarına öncelik veren servis odaklı mobil mimari."
+      },
+      "featured": false,
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "imagePlaceholderLabel": {
+        "ar": "معاينة تطبيق TKKRAM (عنصر نائب)",
+        "en": "TKKRAM App Preview (Placeholder)",
+        "tr": "TKKRAM Uygulama Önizlemesi (Yer tutucu)"
+      },
+      "assetPath": "/assets/projects/tkkram-placeholder.svg"
+    },
+    {
+      "id": "syrian-currency-converter",
+      "slug": "syrian-currency-converter",
+      "title": {
+        "ar": "محول العملات السوري (Syrian Currency Converter)",
+        "en": "Syrian Currency Converter",
+        "tr": "Suriye Para Birimi Dönüştürücü (Syrian Currency Converter)"
+      },
+      "subtitle": {
+        "ar": "تطبيق لحساب وتحويل العملات مع دعم متخصص لحسابات العملة السورية",
+        "en": "Currency Conversion Application Supporting Syrian Currency Calculations",
+        "tr": "Suriye Para Birimi Hesaplamalarını Destekleyen Döviz Dönüştürme Uygulaması"
+      },
+      "summary": {
+        "ar": "تطبيق عملي وسريع لتحويل العملات وإجراء الحسابات المالية المرتبطة بالليرة السورية والعملات الأجنبية بدقة وسهولة.",
+        "en": "A currency conversion application supporting Syrian currency calculations with fast, practical daily utility.",
+        "tr": "Suriye para birimi hesaplamalarını ve döviz dönüşümlerini hızlı ve pratik biçimde destekleyen uygulama."
+      },
+      "description": {
+        "ar": "يلبي تطبيق Syrian Currency Converter حاجة يومية لإجراء حسابات تحويل العملات بسرعة ودقة، مع مراعاة الأرقام الكبيرة والفئات النقدية المتداولة في الحسابات بالعملة السورية، ضمن واجهة خفيفة ومباشرة.",
+        "en": "Syrian Currency Converter is a utility application built to handle Syrian currency calculations accurately and effortlessly. It focuses on speed, clean numerical formatting for large denominations, and friction-free daily calculations.",
+        "tr": "Syrian Currency Converter, Suriye para birimi hesaplamalarını doğru ve zahmetsizce gerçekleştirmek için geliştirilmiş bir yardımcı uygulamadır. Büyük kupürler için net sayısal biçimlendirme ve hızlı günlük hesaplama sunar."
+      },
+      "category": "mobile",
+      "status": "published",
+      "statusLabel": {
+        "ar": "تطبيق أدوات مالية (منشور)",
+        "en": "Published Utility Application",
+        "tr": "Yayınlanmış Yardımcı Uygulama"
+      },
+      "isPublishedApp": true,
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Precision Math",
+        "Clean UI"
+      ],
+      "platforms": {
+        "ar": [
+          "أندرويد (Google Play)",
+          "App Store (قيد التطوير)"
+        ],
+        "en": [
+          "Android (Google Play)",
+          "App Store (In Development)"
+        ],
+        "tr": [
+          "Android (Google Play)",
+          "App Store (Geliştirme Aşamasında)"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "حسابات تحويل سريعة ودقيقة مخصصة للعملة السورية",
+          "تنسيق رقمي واضح يسهل قراءة المبالغ الكبيرة",
+          "أداء خفيف واستجابة فورية للمدخلات"
+        ],
+        "en": [
+          "Fast, accurate conversion calculations tailored for Syrian currency",
+          "Clear numeric formatting optimized for large values",
+          "Lightweight footprint with instant input calculation"
+        ],
+        "tr": [
+          "Suriye para birimi için hızlı ve doğru dönüşüm hesaplamaları",
+          "Büyük değerler için optimize edilmiş net sayısal biçimlendirme",
+          "Anında hesaplama sunan hafif ve hızlı yapı"
+        ]
+      },
+      "architectureNotes": {
+        "ar": "تطبيق خفيف يركز على الدقة الحسابية واستقرار الأداء دون تعقيد غير ضروري.",
+        "en": "Lightweight client architecture focused on immediate calculation accuracy and responsive UI updates.",
+        "tr": "Anlık hesaplama doğruluğu ve hızlı arayüz tepkisine odaklanan hafif istemci mimarisi."
+      },
+      "featured": false,
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "imagePlaceholderLabel": {
+        "ar": "معاينة تطبيق محول العملات السوري (عنصر نائب)",
+        "en": "Syrian Currency Converter Preview (Placeholder)",
+        "tr": "Syrian Currency Converter Önizlemesi (Yer tutucu)"
+      },
+      "assetPath": "/assets/projects/currency-placeholder.svg"
+    },
+    {
+      "id": "learning-with-mayyar",
+      "slug": "learning-with-mayyar",
+      "title": {
+        "ar": "التعلم مع ميّار (Learning With Mayyar)",
+        "en": "Learning With Mayyar",
+        "tr": "Learning With Mayyar (Mayyar ile Öğreniyorum)"
+      },
+      "subtitle": {
+        "ar": "تطبيق تعليمي تفاعلي للأطفال بمحتوى متعدد اللغات",
+        "en": "Multilingual Interactive Educational Application for Children",
+        "tr": "Çocuklar İçin Çok Dilli ve Etkileşimli Eğitim Uygulaması"
+      },
+      "summary": {
+        "ar": "تطبيق تعليمي مخصص للأطفال يقدم محتوى تعليمياً متعدد اللغات وأنشطة تفاعلية مصممة لتنمية المهارات الأساسية بأسلوب ممتع.",
+        "en": "An educational application for children featuring multilingual learning content and interactive activities.",
+        "tr": "Çok dilli öğrenme içerikleri ve etkileşimli aktiviteler sunan çocuklar için eğitim uygulaması."
+      },
+      "description": {
+        "ar": "يوفر تطبيق Learning With Mayyar بيئة تعليمية آمنة وجذابة للأطفال، تجمع بين المحتوى المتعدد اللغات والتمارين التفاعلية المبسطة التي تساعد الطفل على تعلم الحروف، الكلمات، والمفاهيم الأساسية عبر التفاعل البصري والصوتي.",
+        "en": "Learning With Mayyar delivers a structured, child-friendly learning experience featuring multilingual educational content and interactive exercises. It combines audio-visual feedback with intuitive navigation suited for young learners.",
+        "tr": "Learning With Mayyar, çok dilli eğitim içerikleri ve etkileşimli alıştırmalarla çocuk dostu bir öğrenme deneyimi sunar. Görsel-işitsel geri bildirimleri küçük yaş gruplarına uygun sezgisel gezinme ile birleştirir."
+      },
+      "category": "mobile",
+      "status": "published",
+      "statusLabel": {
+        "ar": "تطبيق تعليمي منشور",
+        "en": "Published Educational Application",
+        "tr": "Yayınlanmış Eğitim Uygulaması"
+      },
+      "isPublishedApp": true,
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Multilingual Content",
+        "Interactive Audio/UI"
+      ],
+      "platforms": {
+        "ar": [
+          "أندرويد (Google Play)",
+          "App Store (قيد التطوير)"
+        ],
+        "en": [
+          "Android (Google Play)",
+          "App Store (In Development)"
+        ],
+        "tr": [
+          "Android (Google Play)",
+          "App Store (Geliştirme Aşamasında)"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "محتوى تعليمي متعدد اللغات مناسب للأطفال",
+          "أنشطة وتمارين تفاعلية تدعم التعلم البصري والسمعي",
+          "واجهة مبسطة وآمنة تراعي سهولة الاستخدام للفئات العمرية الصغيرة"
+        ],
+        "en": [
+          "Multilingual educational curriculum designed for children",
+          "Interactive activities supporting visual and auditory learning",
+          "Child-friendly interface with clear, distraction-free controls"
+        ],
+        "tr": [
+          "Çocuklar için tasarlanmış çok dilli eğitim içeriği",
+          "Görsel ve işitsel öğrenmeyi destekleyen etkileşimli aktiviteler",
+          "Küçük yaş gruplarına uygun sade ve güvenli arayüz"
+        ]
+      },
+      "architectureNotes": {
+        "ar": "بنية معيارية لإدارة المحتوى التعليمي متعدد اللغات والوسائط الصوتية والبصرية بكفاءة.",
+        "en": "Modular content-driven architecture managing localized educational assets and interactive activity states.",
+        "tr": "Yerelleştirilmiş eğitim varlıklarını ve etkileşimli aktivite durumlarını yöneten modüler içerik mimarisi."
+      },
+      "featured": true,
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "imagePlaceholderLabel": {
+        "ar": "معاينة تطبيق Learning With Mayyar (عنصر نائب)",
+        "en": "Learning With Mayyar Preview (Placeholder)",
+        "tr": "Learning With Mayyar Önizlemesi (Yer tutucu)"
+      },
+      "assetPath": "/assets/projects/mayyar-placeholder.svg"
+    }
+  ]
+}

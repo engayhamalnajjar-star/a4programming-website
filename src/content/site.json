@@ -1,0 +1,47 @@
+{
+  "brandName": "A4Programming",
+  "tagline": {
+    "ar": "هندسة البرمجيات وتطوير التطبيقات والأنظمة المتكاملة",
+    "en": "Software Engineering, Application Development & Systems Architecture",
+    "tr": "Yazılım Mühendisliği, Uygulama Geliştirme ve Sistem Mimarisi"
+  },
+  "description": {
+    "ar": "الموقع الرسمي لعلامة A4Programming — أكثر من 10 سنوات من الخبرة العملية في هندسة البرمجيات، بناء مواقع الويب، وتطوير تطبيقات سطح المكتب والهواتف الذكية باستخدام C#، ASP.NET Core، .NET، SQL Server، Flutter، وFirebase.",
+    "en": "Official portfolio of A4Programming — Over 10 years of hands-on software engineering experience building web applications, desktop software, and cross-platform mobile applications with C#, ASP.NET Core, .NET, SQL Server, Flutter, and Firebase.",
+    "tr": "A4Programming resmi portföyü — C#, ASP.NET Core, .NET, SQL Server, Flutter ve Firebase ile web siteleri, masaüstü yazılımlar ve mobil uygulamalar geliştirmede 10 yılı aşkın yazılım mühendisliği deneyimi."
+  },
+  "siteUrl": "https://a4programming.pages.dev",
+  "defaultLocale": "ar",
+  "locales": [
+    "ar",
+    "en",
+    "tr"
+  ],
+  "googlePlayDeveloperUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+  "googlePlayDeveloperId": "Syrian Star",
+  "contact": {
+    "emailPlaceholder": "a.04.programming@gmail.com",
+    "isEmailConfigured": true,
+    "githubUrlPlaceholder": "",
+    "isGithubConfigured": false,
+    "linkedinUrlPlaceholder": "https://www.linkedin.com/in/ayham-alnajjar-11731a102",
+    "isLinkedinConfigured": true,
+    "locationLabel": {
+      "ar": "العمل عن بُعد والتعاون التقني الدولي",
+      "en": "Remote Engineering & Global Technical Collaboration",
+      "tr": "Uzaktan Mühendislik ve Küresel Teknik İş Birliği"
+    },
+    "availabilityLabel": {
+      "ar": "متاح لمشاريع هندسة البرمجيات، تطوير التطبيقات، والاستشارات المعمارية",
+      "en": "Available for software engineering projects, mobile/desktop development, and architectural consulting",
+      "tr": "Yazılım mühendisliği projeleri, mobil/masaüstü uygulama geliştirme ve mimari danışmanlık için uygun"
+    }
+  },
+  "assetsGuide": {
+    "logoPath": "/assets/brand/logo.PNG",
+    "profilePhotoPath": "/assets/profile/profile-placeholder.svg",
+    "appIconsDir": "/assets/applications/icons/",
+    "appScreenshotsDir": "/assets/applications/screenshots/",
+    "projectImagesDir": "/assets/projects/"
+  }
+}

@@ -1,0 +1,404 @@
+media:
+  input: public/assets
+  output: /assets
+
+content:
+  - name: site
+    label: Site Settings (إعدادات الموقع)
+    type: file
+    path: src/content/site.json
+    format: json
+    fields:
+      - name: brandName
+        label: Brand Name
+        type: string
+        required: true
+      - name: siteUrl
+        label: Site URL
+        type: string
+        required: true
+      - name: defaultLocale
+        label: Default Locale
+        type: select
+        options:
+          values: [ar, en, tr]
+      - name: locales
+        label: Supported Locales
+        type: string
+        list: true
+      - name: googlePlayDeveloperUrl
+        label: Google Play Developer URL
+        type: string
+      - name: googlePlayDeveloperId
+        label: Google Play Developer ID
+        type: string
+      - name: tagline
+        label: Tagline (AR / EN / TR)
+        type: object
+        fields:
+          - { name: ar, label: Arabic, type: string }
+          - { name: en, label: English, type: string }
+          - { name: tr, label: Turkish, type: string }
+      - name: description
+        label: SEO Description (AR / EN / TR)
+        type: object
+        fields:
+          - { name: ar, label: Arabic, type: text }
+          - { name: en, label: English, type: text }
+          - { name: tr, label: Turkish, type: text }
+      - name: contact
+        label: Contact Settings
+        type: object
+        fields:
+          - { name: emailPlaceholder, label: Email Address, type: string }
+          - { name: isEmailConfigured, label: Enable Email, type: boolean }
+          - { name: githubUrlPlaceholder, label: GitHub URL, type: string }
+          - { name: isGithubConfigured, label: Enable GitHub, type: boolean }
+          - { name: linkedinUrlPlaceholder, label: LinkedIn URL, type: string }
+          - { name: isLinkedinConfigured, label: Enable LinkedIn, type: boolean }
+          - name: locationLabel
+            label: Location Label
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string }
+              - { name: en, label: English, type: string }
+              - { name: tr, label: Turkish, type: string }
+          - name: availabilityLabel
+            label: Availability Label
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: text }
+              - { name: en, label: English, type: text }
+              - { name: tr, label: Turkish, type: text }
+      - name: assetsGuide
+        label: Brand & Asset Paths
+        type: object
+        fields:
+          - { name: logoPath, label: Logo Image, type: image }
+          - { name: profilePhotoPath, label: Profile Image, type: image }
+          - { name: appIconsDir, label: App Icons Directory, type: string }
+          - { name: appScreenshotsDir, label: App Screenshots Directory, type: string }
+          - { name: projectImagesDir, label: Project Images Directory, type: string }
+
+  - name: projects
+    label: Projects (المشاريع)
+    type: file
+    path: src/content/projects.json
+    format: json
+    fields:
+      - name: items
+        label: Projects List
+        type: object
+        list: true
+        fields:
+          - { name: id, label: ID, type: string, required: true }
+          - { name: slug, label: Slug, type: string, required: true }
+          - name: title
+            label: Title (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string }
+              - { name: en, label: English, type: string }
+              - { name: tr, label: Turkish, type: string }
+          - name: subtitle
+            label: Subtitle (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string }
+              - { name: en, label: English, type: string }
+              - { name: tr, label: Turkish, type: string }
+          - name: summary
+            label: Summary (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: text }
+              - { name: en, label: English, type: text }
+              - { name: tr, label: Turkish, type: text }
+          - name: description
+            label: Full Description (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: text }
+              - { name: en, label: English, type: text }
+              - { name: tr, label: Turkish, type: text }
+          - name: category
+            label: Category
+            type: select
+            options:
+              values: [mobile, desktop, business, experimental]
+          - name: status
+            label: Status
+            type: select
+            options:
+              values: [published, development, enterprise, concept]
+          - name: statusLabel
+            label: Status Label (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string }
+              - { name: en, label: English, type: string }
+              - { name: tr, label: Turkish, type: string }
+          - { name: isPublishedApp, label: Is Published App?, type: boolean }
+          - { name: featured, label: Featured on Home?, type: boolean }
+          - { name: googlePlayUrl, label: Google Play URL, type: string }
+          - { name: technologies, label: Technologies, type: string, list: true }
+          - name: platforms
+            label: Platforms (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string, list: true }
+              - { name: en, label: English, type: string, list: true }
+              - { name: tr, label: Turkish, type: string, list: true }
+          - name: highlights
+            label: Key Highlights (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string, list: true }
+              - { name: en, label: English, type: string, list: true }
+              - { name: tr, label: Turkish, type: string, list: true }
+          - name: architectureNotes
+            label: Architecture Notes (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: text }
+              - { name: en, label: English, type: text }
+              - { name: tr, label: Turkish, type: text }
+          - name: imagePlaceholderLabel
+            label: Preview Caption (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string }
+              - { name: en, label: English, type: string }
+              - { name: tr, label: Turkish, type: string }
+          - { name: assetPath, label: Project Image, type: image }
+
+  - name: applications
+    label: Applications (التطبيقات)
+    type: file
+    path: src/content/applications.json
+    format: json
+    fields:
+      - name: items
+        label: Applications List
+        type: object
+        list: true
+        fields:
+          - { name: id, label: ID, type: string, required: true }
+          - { name: slug, label: Slug, type: string, required: true }
+          - name: name
+            label: App Name (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string }
+              - { name: en, label: English, type: string }
+              - { name: tr, label: Turkish, type: string }
+          - name: shortDescription
+            label: Short Description (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: text }
+              - { name: en, label: English, type: text }
+              - { name: tr, label: Turkish, type: text }
+          - name: fullDescription
+            label: Full Description (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: text }
+              - { name: en, label: English, type: text }
+              - { name: tr, label: Turkish, type: text }
+          - name: category
+            label: Category (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string }
+              - { name: en, label: English, type: string }
+              - { name: tr, label: Turkish, type: string }
+          - { name: isPublished, label: Published on Google Play?, type: boolean }
+          - name: statusLabel
+            label: Status Label (when In Development)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string }
+              - { name: en, label: English, type: string }
+              - { name: tr, label: Turkish, type: string }
+          - name: appStoreStatusLabel
+            label: App Store Status Label
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string }
+              - { name: en, label: English, type: string }
+              - { name: tr, label: Turkish, type: string }
+          - { name: googlePlayUrl, label: Google Play URL, type: string }
+          - { name: isDirectStoreListing, label: Direct Store Listing?, type: boolean }
+          - { name: platforms, label: Platforms, type: string, list: true }
+          - { name: technologies, label: Technologies, type: string, list: true }
+          - name: supportedLanguages
+            label: Supported Languages (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string, list: true }
+              - { name: en, label: English, type: string, list: true }
+              - { name: tr, label: Turkish, type: string, list: true }
+          - name: features
+            label: Core Features (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string, list: true }
+              - { name: en, label: English, type: string, list: true }
+              - { name: tr, label: Turkish, type: string, list: true }
+          - name: verificationNote
+            label: Verification Note (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: text }
+              - { name: en, label: English, type: text }
+              - { name: tr, label: Turkish, type: text }
+          - { name: iconPlaceholder, label: Icon Initials (e.g. LM), type: string }
+          - { name: iconAssetPath, label: App Icon Image, type: image }
+          - name: screenshotPlaceholders
+            label: Screen Labels (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string, list: true }
+              - { name: en, label: English, type: string, list: true }
+              - { name: tr, label: Turkish, type: string, list: true }
+
+  - name: skills
+    label: Skills (المهارات التقنية)
+    type: file
+    path: src/content/skills.json
+    format: json
+    fields:
+      - name: groups
+        label: Skill Groups
+        type: object
+        list: true
+        fields:
+          - name: key
+            label: Category Key
+            type: select
+            options:
+              values: [programming, frameworks, backend, architecture]
+          - name: title
+            label: Group Title (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string }
+              - { name: en, label: English, type: string }
+              - { name: tr, label: Turkish, type: string }
+          - name: description
+            label: Group Description (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: text }
+              - { name: en, label: English, type: text }
+              - { name: tr, label: Turkish, type: text }
+          - name: skills
+            label: Skills in Group
+            type: object
+            list: true
+            fields:
+              - { name: name, label: Skill Name, type: string, required: true }
+              - name: category
+                label: Category
+                type: select
+                options:
+                  values: [programming, frameworks, backend, architecture]
+              - { name: primaryEcosystem, label: Primary Ecosystem, type: string }
+              - name: roleDescription
+                label: Role Description (AR / EN / TR)
+                type: object
+                fields:
+                  - { name: ar, label: Arabic, type: text }
+                  - { name: en, label: English, type: text }
+                  - { name: tr, label: Turkish, type: text }
+              - name: productionUseCases
+                label: Production Use Cases (AR / EN / TR)
+                type: object
+                fields:
+                  - { name: ar, label: Arabic, type: string, list: true }
+                  - { name: en, label: English, type: string, list: true }
+                  - { name: tr, label: Turkish, type: string, list: true }
+
+  - name: blog
+    label: Blog Articles (مقالات المدونة)
+    type: file
+    path: src/content/blog.json
+    format: json
+    fields:
+      - name: articles
+        label: Articles List
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: URL Slug, type: string, required: true }
+          - name: category
+            label: Category
+            type: select
+            options:
+              values: [flutter, dotnet, sql-server, architecture, ai-tools, programming-tips]
+          - { name: publishedAt, label: Published Date (YYYY-MM-DD), type: string }
+          - { name: readingTimeMinutes, label: Reading Time (Minutes), type: number }
+          - { name: isSampleContent, label: Show Sample Content Badge?, type: boolean }
+          - { name: tags, label: Tags, type: string, list: true }
+          - { name: relatedSlugs, label: Related Article Slugs, type: string, list: true }
+          - name: title
+            label: Title (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string }
+              - { name: en, label: English, type: string }
+              - { name: tr, label: Turkish, type: string }
+          - name: excerpt
+            label: Excerpt (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: text }
+              - { name: en, label: English, type: text }
+              - { name: tr, label: Turkish, type: text }
+          - name: seoKeywords
+            label: SEO Keywords (AR / EN / TR)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string, list: true }
+              - { name: en, label: English, type: string, list: true }
+              - { name: tr, label: Turkish, type: string, list: true }
+          - name: sections
+            label: Article Sections
+            type: object
+            list: true
+            fields:
+              - name: heading
+                label: Section Heading (AR / EN / TR)
+                type: object
+                fields:
+                  - { name: ar, label: Arabic, type: string }
+                  - { name: en, label: English, type: string }
+                  - { name: tr, label: Turkish, type: string }
+              - name: paragraphs
+                label: Paragraphs (AR / EN / TR)
+                type: object
+                fields:
+                  - { name: ar, label: Arabic, type: text, list: true }
+                  - { name: en, label: English, type: text, list: true }
+                  - { name: tr, label: Turkish, type: text, list: true }
+              - name: codeSnippet
+                label: Optional Code Snippet
+                type: object
+                fields:
+                  - { name: language, label: Language (e.g. dart, csharp, sql), type: string }
+                  - name: caption
+                    label: Caption (AR / EN / TR)
+                    type: object
+                    fields:
+                      - { name: ar, label: Arabic, type: string }
+                      - { name: en, label: English, type: string }
+                      - { name: tr, label: Turkish, type: string }
+                  - { name: code, label: Code, type: code }
+              - name: keyTakeaways
+                label: Optional Key Takeaways (AR / EN / TR)
+                type: object
+                fields:
+                  - { name: ar, label: Arabic, type: string, list: true }
+                  - { name: en, label: English, type: string, list: true }
+                  - { name: tr, label: Turkish, type: string, list: true }

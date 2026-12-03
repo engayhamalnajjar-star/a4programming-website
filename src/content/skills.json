@@ -1,0 +1,442 @@
+{
+  "groups": [
+    {
+      "key": "programming",
+      "title": {
+        "ar": "لغات البرمجة (Programming Languages)",
+        "en": "Programming Languages",
+        "tr": "Programlama Dilleri"
+      },
+      "description": {
+        "ar": "لغات برمجة قوية لبناء أنظمة سطح المكتب، تطبيقات الهواتف الذكية، قواعد البيانات، وتطبيقات الويب الحديثة.",
+        "en": "Strongly typed, production-proven languages powering desktop systems, mobile apps, relational databases, and web platforms.",
+        "tr": "Masaüstü sistemleri, mobil uygulamaları, ilişkisel veritabanlarını ve modern web platformlarını güçlendiren diller."
+      },
+      "skills": [
+        {
+          "name": "C#",
+          "category": "programming",
+          "primaryEcosystem": ".NET / ASP.NET Core / Desktop & Web",
+          "roleDescription": {
+            "ar": "اللغة الأساسية لتطوير أنظمة الأعمال، تطبيقات ومواقع الويب عبر ASP.NET Core، وتطبيقات سطح المكتب.",
+            "en": "Core language for building enterprise business logic, ASP.NET Core web backends, and desktop software.",
+            "tr": "Kurumsal iş mantığı, ASP.NET Core web sistemleri ve masaüstü yazılımları geliştirmek için temel dil."
+          },
+          "productionUseCases": {
+            "ar": [
+              "بناء الواجهات البرمجية (Web APIs) ومواقع الويب باستخدام ASP.NET Core",
+              "أنظمة المحاسبة والعمليات المالية والتجارية",
+              "تطبيقات سطح المكتب المتكاملة مع قواعد البيانات"
+            ],
+            "en": [
+              "Web APIs and web platforms powered by ASP.NET Core",
+              "Financial and business operations software",
+              "Database-driven desktop applications"
+            ],
+            "tr": [
+              "ASP.NET Core tabanlı Web API'leri ve web platformları",
+              "Finansal ve ticari operasyon yazılımları",
+              "Veritabanı odaklı masaüstü uygulamaları"
+            ]
+          }
+        },
+        {
+          "name": "Dart",
+          "category": "programming",
+          "primaryEcosystem": "Flutter / Mobile & Cross-Platform",
+          "roleDescription": {
+            "ar": "تطوير تطبيقات الهواتف الذكية المتعددة المنصات بأداء أصلي وهيكلة برمجية نظيفة.",
+            "en": "Developing responsive, native-compiled cross-platform mobile applications with clean asynchronous patterns.",
+            "tr": "Temiz asenkron desenlerle hızlı, yerel derlemeli çoklu platform mobil uygulamalar geliştirme."
+          },
+          "productionUseCases": {
+            "ar": [
+              "إدارة الحالة والعمليات غير المتزامنة في تطبيقات الهواتف",
+              "بناء حزم ومكونات واجهة مستخدم قابلة لإعادة الاستخدام",
+              "التعامل مع المزامنة اللحظية والتخزين المحلي"
+            ],
+            "en": [
+              "State management and asynchronous data streams",
+              "Reusable UI component libraries and domain models",
+              "Real-time synchronization and local persistence"
+            ],
+            "tr": [
+              "Durum yönetimi ve asenkron veri akışları",
+              "Yeniden kullanılabilir arayüz bileşenleri ve modeller",
+              "Gerçek zamanlı senkronizasyon ve yerel veri saklama"
+            ]
+          }
+        },
+        {
+          "name": "TypeScript",
+          "category": "programming",
+          "primaryEcosystem": "Next.js / Modern Web",
+          "roleDescription": {
+            "ar": "تطوير واجهات وتطبيقات ويب حديثة آمنة الأنواع وقابلة للصيانة والتوسع.",
+            "en": "Building type-safe, maintainable modern web interfaces and static/hybrid web architectures.",
+            "tr": "Tip güvenli, sürdürülebilir modern web arayüzleri ve statik/hibrit web mimarileri oluşturma."
+          },
+          "productionUseCases": {
+            "ar": [
+              "هيكلة تطبيقات الويب متعددة اللغات",
+              "نمذجة البيانات الصارمة والمكونات التفاعلية",
+              "تحسين تجربة المطور ومنع الأخطاء البرمجية وقت البناء"
+            ],
+            "en": [
+              "Multilingual web application architectures",
+              "Strict data modeling and component contracts",
+              "Compile-time verification and clean front-end engineering"
+            ],
+            "tr": [
+              "Çok dilli web uygulaması mimarileri",
+              "Katı veri modelleme ve bileşen sözleşmeleri",
+              "Derleme zamanı doğrulaması ve temiz ön uç mühendisliği"
+            ]
+          }
+        },
+        {
+          "name": "SQL",
+          "category": "programming",
+          "primaryEcosystem": "SQL Server / Relational Data",
+          "roleDescription": {
+            "ar": "كتابة الاستعلامات المعقدة، الإجراءات المخزنة، وتحسين أداء قواعد البيانات العلائقية.",
+            "en": "Authoring complex relational queries, stored procedures, transactional scripts, and query optimizations.",
+            "tr": "Karmaşık ilişkisel sorgular, saklı yordamlar, işlemsel betikler ve sorgu optimizasyonları yazma."
+          },
+          "productionUseCases": {
+            "ar": [
+              "تصميم الجداول والعلاقات والقيود المرجعية",
+              "تحسين خطط التنفيذ والفهارس للبيانات الكبيرة",
+              "بناء التقارير المالية والتشغيلية الدقيقة"
+            ],
+            "en": [
+              "Schema constraints and referential integrity",
+              "Index tuning and execution plan analysis",
+              "Financial and operational reporting queries"
+            ],
+            "tr": [
+              "Şema kısıtlamaları ve referans bütünlüğü",
+              "İndeks optimizasyonu ve yürütme planı analizi",
+              "Finansal ve operasyonel raporlama sorguları"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "frameworks",
+      "title": {
+        "ar": "أطر العمل والمنصات (Frameworks)",
+        "en": "Frameworks & Platforms",
+        "tr": "Çatılar ve Platformlar (Frameworks)"
+      },
+      "description": {
+        "ar": "أطر عمل ناضجة لتطوير البرمجيات المكتبية، تطبيقات الهواتف الذكية، والمنصات الرقمية عالية الأداء.",
+        "en": "Production frameworks used to deliver desktop applications, mobile products, and fast web experiences.",
+        "tr": "Masaüstü uygulamaları, mobil ürünler ve hızlı web deneyimleri sunmak için kullanılan üretim çatıları."
+      },
+      "skills": [
+        {
+          "name": "ASP.NET Core",
+          "category": "frameworks",
+          "primaryEcosystem": "Web Development, REST APIs & Enterprise Backends",
+          "roleDescription": {
+            "ar": "تطوير مواقع وتطبيقات الويب الحديثة، بناء الواجهات البرمجية (RESTful APIs)، والأنظمة الخلفية عالية الأداء والأمان.",
+            "en": "Building modern web applications, high-performance RESTful APIs, and secure enterprise backend systems.",
+            "tr": "Modern web uygulamaları, yüksek performanslı RESTful API'ler ve güvenli kurumsal arka uç sistemleri geliştirme."
+          },
+          "productionUseCases": {
+            "ar": [
+              "بناء مواقع ومنصات ويب متكاملة ولوحات تحكم إدارية",
+              "تطوير واجهات برمجية (Web APIs) لربط تطبيقات الهواتف وقواعد البيانات",
+              "تطبيق معمارية الطبقات النظيفة (Clean Architecture) وأمان المصادقة"
+            ],
+            "en": [
+              "Full-stack web platforms and administrative dashboards",
+              "Scalable Web APIs connecting mobile apps with SQL Server",
+              "Clean architecture, authentication, and enterprise security"
+            ],
+            "tr": [
+              "Kapsamlı web siteleri, platformlar ve yönetim panelleri",
+              "Mobil uygulamaları SQL Server ile bağlayan ölçeklenebilir Web API'ler",
+              "Temiz mimari, kimlik doğrulama ve kurumsal güvenlik"
+            ]
+          }
+        },
+        {
+          "name": ".NET",
+          "category": "frameworks",
+          "primaryEcosystem": "Desktop, Web & Enterprise Software",
+          "roleDescription": {
+            "ar": "بيئة عمل متكاملة لبناء تطبيقات سطح المكتب وأنظمة المؤسسات والخدمات الخلفية.",
+            "en": "Comprehensive platform for desktop software engineering, business systems, and backend services.",
+            "tr": "Masaüstü yazılım mühendisliği, iş sistemleri ve arka uç servisleri için kapsamlı platform."
+          },
+          "productionUseCases": {
+            "ar": [
+              "تطوير تطبيقات سطح المكتب لإدارة الأعمال والمحاسبة",
+              "التكامل مع قواعد بيانات SQL Server والأنظمة الخارجية",
+              "تطبيق معمارية الطبقات النظيفة (Clean / Layered Architecture)"
+            ],
+            "en": [
+              "Desktop applications for business and financial workflows",
+              "Deep integration with SQL Server and external APIs",
+              "Layered and maintainable software architecture"
+            ],
+            "tr": [
+              "İş ve finans süreçleri için masaüstü uygulamaları",
+              "SQL Server ve harici API'lerle derin entegrasyon",
+              "Katmanlı ve sürdürülebilir yazılım mimarisi"
+            ]
+          }
+        },
+        {
+          "name": "Flutter",
+          "category": "frameworks",
+          "primaryEcosystem": "Cross-Platform Mobile Apps",
+          "roleDescription": {
+            "ar": "إطار العمل المعتمد لتطوير تطبيقات الهواتف الذكية المنشورة بتجربة مستخدم سلسة ودعم كامل للغتين العربية والإنجليزية.",
+            "en": "Primary framework for building published mobile applications with smooth UIs and full RTL/LTR support.",
+            "tr": "Akıcı arayüzler ve tam RTL/LTR desteğiyle yayınlanmış mobil uygulamalar geliştirmek için ana çatı."
+          },
+          "productionUseCases": {
+            "ar": [
+              "بناء ونشر تطبيقات أندرويد على متجر Google Play",
+              "واجهات متجاوبة تدعم تعدد اللغات والاتجاهات (RTL/LTR)",
+              "التكامل مع الكاميرا (رموز QR)، الوسائط، والإشعارات"
+            ],
+            "en": [
+              "Production Android apps published on Google Play",
+              "Multilingual RTL/LTR responsive interfaces",
+              "QR scanning, media playback, and real-time sync"
+            ],
+            "tr": [
+              "Google Play'de yayınlanan üretim Android uygulamaları",
+              "Çok dilli RTL/LTR duyarlı arayüzler",
+              "QR tarama, medya oynatma ve gerçek zamanlı senkronizasyon"
+            ]
+          }
+        },
+        {
+          "name": "Next.js",
+          "category": "frameworks",
+          "primaryEcosystem": "Web & Static Export Architecture",
+          "roleDescription": {
+            "ar": "تطوير مواقع وتطبيقات ويب حديثة فائقة السرعة ومتوافقة مع معايير محركات البحث (SEO) والاستضافة السحابية.",
+            "en": "Building fast, SEO-optimized web applications and static exports deployed on modern edge networks.",
+            "tr": "Modern kenar ağlarında dağıtılan hızlı, SEO uyumlu web uygulamaları ve statik çıktılar geliştirme."
+          },
+          "productionUseCases": {
+            "ar": [
+              "مواقع هويات رقمية ومدونات تقنية متعددة اللغات",
+              "تصدير ثابت (Static Export) متوافق مع Cloudflare Pages",
+              "تحسين الأداء ومؤشرات Core Web Vitals"
+            ],
+            "en": [
+              "Multilingual digital platforms and technical blogs",
+              "Static export builds optimized for Cloudflare Pages",
+              "High Core Web Vitals and semantic SEO metadata"
+            ],
+            "tr": [
+              "Çok dilli dijital platformlar ve teknik bloglar",
+              "Cloudflare Pages için optimize edilmiş statik derlemeler",
+              "Yüksek Core Web Vitals ve semantik SEO meta verileri"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "backend",
+      "title": {
+        "ar": "قواعد البيانات والخدمات السحابية (Backend & Services)",
+        "en": "Backend & Data Services",
+        "tr": "Arka Uç ve Veri Servisleri"
+      },
+      "description": {
+        "ar": "إدارة البيانات العلائقية والسحابية بما يضمن الموثوقية، الأمان، وسرعة الوصول للبيانات.",
+        "en": "Relational database management and cloud backend services engineered for reliability and data integrity.",
+        "tr": "Güvenilirlik ve veri bütünlüğü için tasarlanmış ilişkisel veritabanı yönetimi ve bulut servisleri."
+      },
+      "skills": [
+        {
+          "name": "SQL Server",
+          "category": "backend",
+          "primaryEcosystem": "Relational Database Management",
+          "roleDescription": {
+            "ar": "تصميم وإدارة قواعد البيانات العلائقية لأنظمة المؤسسات والبرامج المالية والإدارية.",
+            "en": "Designing, managing, and optimizing relational databases for financial and operational software.",
+            "tr": "Finansal ve operasyonel yazılımlar için ilişkisel veritabanları tasarlama, yönetme ve optimize etme."
+          },
+          "productionUseCases": {
+            "ar": [
+              "هيكلة البيانات المالية والمعاملات المصرفية والتجارية",
+              "ضمان تكامل البيانات (ACID Transactions) والنسخ الاحتياطي",
+              "تحسين الأداء للاستعلامات والتقارير التفصيلية"
+            ],
+            "en": [
+              "Financial and transactional data modeling",
+              "ACID transaction safety and data consistency",
+              "Performance tuning for high-volume operational queries"
+            ],
+            "tr": [
+              "Finansal ve işlemsel veri modelleme",
+              "ACID işlem güvenliği ve veri tutarlılığı",
+              "Yoğun operasyonel sorgular için performans optimizasyonu"
+            ]
+          }
+        },
+        {
+          "name": "Firebase",
+          "category": "backend",
+          "primaryEcosystem": "Cloud Backend for Mobile",
+          "roleDescription": {
+            "ar": "توفير خدمات المصادقة، قواعد البيانات السحابية اللحظية، وإدارة التفاعل في تطبيقات الهواتف الذكية.",
+            "en": "Cloud infrastructure powering authentication, real-time databases, and serverless workflows for mobile apps.",
+            "tr": "Mobil uygulamalar için kimlik doğrulama, gerçek zamanlı veritabanı ve bulut iş akışları sağlayan altyapı."
+          },
+          "productionUseCases": {
+            "ar": [
+              "مزامنة البيانات اللحظية في الجلسات التشاركية وتذاكر المناسبات",
+              "إدارة حسابات المستخدمين والصلاحيات بأمان",
+              "دعم العمل دون اتصال (Offline Persistence) والمزامنة التلقائية"
+            ],
+            "en": [
+              "Real-time synchronization for event check-ins and group sessions",
+              "Secure user authentication and access rules",
+              "Offline-first mobile data persistence"
+            ],
+            "tr": [
+              "Etkinlik girişleri ve grup oturumları için anlık senkronizasyon",
+              "Güvenli kullanıcı kimlik doğrulama ve erişim kuralları",
+              "Çevrimdışı öncelikli mobil veri kalıcılığı"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "architecture",
+      "title": {
+        "ar": "الهندسة المعمارية والتكامل (Architecture & Engineering)",
+        "en": "Architecture & Systems Engineering",
+        "tr": "Mimari ve Sistem Mühendisliği"
+      },
+      "description": {
+        "ar": "ممارسات هندسية تركز على جودة التصميم، قابلية الصيانة، وبناء حلول برمجية تدوم طويلاً.",
+        "en": "Engineering disciplines focused on structural clarity, long-term maintainability, and real-world product delivery.",
+        "tr": "Yapısal netlik, uzun vadeli sürdürülebilirlik ve gerçek dünya ürün teslimatına odaklanan mühendislik disiplinleri."
+      },
+      "skills": [
+        {
+          "name": "Software Architecture",
+          "category": "architecture",
+          "primaryEcosystem": "Clean / Layered / Modular Design",
+          "roleDescription": {
+            "ar": "تقسيم الأنظمة المعقدة إلى طبقات واضحة المسؤوليات تسهل صيانتها وتطويرها مستقبلاً.",
+            "en": "Structuring software into decoupled layers with clear boundaries between UI, domain logic, and data access.",
+            "tr": "Yazılımları; arayüz, iş mantığı ve veri erişimi arasında net sınırlar bulunan ayrık katmanlar halinde yapılandırma."
+          },
+          "productionUseCases": {
+            "ar": [
+              "فصل منطق الأعمال عن تفاصيل واجهة المستخدم وقواعد البيانات",
+              "توحيد معايير الكود لتسهيل التوسع المستقبلي",
+              "تقليل الديون التقنية في المشاريع طويلة الأمد"
+            ],
+            "en": [
+              "Separation of concerns across presentation, domain, and data layers",
+              "Standardized patterns for scalable feature growth",
+              "Minimizing technical debt in long-lived codebases"
+            ],
+            "tr": [
+              "Sunum, alan ve veri katmanları arasında sorumlulukların ayrılması",
+              "Ölçeklenebilir özellik gelişimi için standartlaştırılmış desenler",
+              "Uzun ömürlü kod tabanlarında teknik borcu en aza indirme"
+            ]
+          }
+        },
+        {
+          "name": "Database Design",
+          "category": "architecture",
+          "primaryEcosystem": "Relational & Document Modeling",
+          "roleDescription": {
+            "ar": "تحليل متطلبات العمل وتحويلها إلى نماذج بيانات متينة، متوازنة، وخالية من التكرار الضار.",
+            "en": "Translating complex business domains into normalized relational schemas and efficient NoSQL document trees.",
+            "tr": "Karmaşık iş gereksinimlerini normalize edilmiş ilişkisel şemalara ve verimli NoSQL belge yapılarına dönüştürme."
+          },
+          "productionUseCases": {
+            "ar": [
+              "تصميم مخططات قواعد البيانات للأنظمة المالية والمقاولات",
+              "موازنة التطبيع (Normalization) مع سرعة القراءة والتقارير",
+              "هيكلة مجموعات البيانات في Firestore لتقليل التكلفة وزيادة السرعة"
+            ],
+            "en": [
+              "Schema design for financial and construction management domains",
+              "Balancing normalization with reporting query performance",
+              "Structuring cloud document collections for read/write efficiency"
+            ],
+            "tr": [
+              "Finans ve inşaat yönetimi alanları için şema tasarımı",
+              "Normalizasyonu raporlama performansı ile dengeleme",
+              "Okuma/yazma verimliliği için bulut belge koleksiyonlarını yapılandırma"
+            ]
+          }
+        },
+        {
+          "name": "API Integration",
+          "category": "architecture",
+          "primaryEcosystem": "REST / Banking & Third-Party Services",
+          "roleDescription": {
+            "ar": "ربط التطبيقات والأنظمة مع الواجهات البرمجية الخارجية والخدمات المصرفية والسحابية بموثوقية وأمان.",
+            "en": "Connecting client applications and backend systems with external APIs, banking services, and cloud endpoints.",
+            "tr": "İstemci uygulamalarını ve arka uç sistemlerini harici API'ler, bankacılık servisleri ve bulut uç noktalarıyla güvenli biçimde bağlama."
+          },
+          "productionUseCases": {
+            "ar": [
+              "التكامل مع خدمات الدفع والأنظمة المصرفية",
+              "معالجة الأخطاء، إعادة المحاولة الآمنة، والتحقق من صحة البيانات",
+              "تأمين الاتصال وتبادل البيانات المهيكلة"
+            ],
+            "en": [
+              "Integration with banking and financial service endpoints",
+              "Resilient error handling, validation, and retry strategies",
+              "Secure payload serialization and contract validation"
+            ],
+            "tr": [
+              "Bankacılık ve finansal servis uç noktalarıyla entegrasyon",
+              "Dayanıklı hata yönetimi, doğrulama ve yeniden deneme stratejileri",
+              "Güvenli veri serileştirme ve sözleşme doğrulaması"
+            ]
+          }
+        },
+        {
+          "name": "Cross-Platform Development",
+          "category": "architecture",
+          "primaryEcosystem": "Mobile, Desktop & Web",
+          "roleDescription": {
+            "ar": "بناء منتجات رقمية متكاملة تعمل بكفاءة عبر الهواتف الذكية، أجهزة سطح المكتب، والويب.",
+            "en": "Delivering cohesive software experiences across mobile devices, desktop environments, and modern web browsers.",
+            "tr": "Mobil cihazlar, masaüstü ortamları ve modern web tarayıcılarında tutarlı yazılım deneyimleri sunma."
+          },
+          "productionUseCases": {
+            "ar": [
+              "مشاركة المفاهيم المعمارية ونماذج البيانات عبر المنصات",
+              "تكييف واجهات الاستخدام لمختلف أحجام الشاشات وأجهزة الإدخال",
+              "دعم متكامل للغات متعددة واتجاهات العرض RTL وLTR"
+            ],
+            "en": [
+              "Consistent domain logic across mobile and desktop clients",
+              "Adaptive layouts for touchscreens and desktop workstations",
+              "First-class multilingual and bidirectional (RTL/LTR) support"
+            ],
+            "tr": [
+              "Mobil ve masaüstü istemcilerde tutarlı iş mantığı",
+              "Dokunmatik ekranlar ve masaüstü iş istasyonları için uyarlanabilir düzenler",
+              "Birinci sınıf çok dilli ve çift yönlü (RTL/LTR) destek"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
