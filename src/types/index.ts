@@ -20,6 +20,8 @@ export type ProjectCategory =
 
 export type ProjectStatus = "published" | "development" | "enterprise" | "concept";
 
+export type ContributionType = "personal" | "company";
+
 export interface ProjectItem {
   id: string;
   slug: string;
@@ -29,6 +31,9 @@ export interface ProjectItem {
   description: LocalizedString;
   category: ProjectCategory;
   status: ProjectStatus;
+  contributionType?: ContributionType;
+  companyName?: string;
+  myRole?: LocalizedString;
   statusLabel: LocalizedString;
   isPublishedApp: boolean;
   technologies: string[];
@@ -54,6 +59,9 @@ export interface PublishedApplication {
   features: LocalizedStringArray;
   googlePlayUrl?: string;
   isPublished?: boolean;
+  contributionType?: ContributionType;
+  companyName?: string;
+  myRole?: LocalizedString;
   statusLabel?: LocalizedString;
   appStoreStatusLabel?: LocalizedString;
   isDirectStoreListing: boolean;

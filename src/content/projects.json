@@ -25,6 +25,13 @@
       },
       "category": "business",
       "status": "enterprise",
+      "contributionType": "company",
+      "companyName": "Salah Soft Company",
+      "myRole": {
+        "ar": "المساهمة في تطوير المشروع ضمن فريق Salah Soft Company",
+        "en": "Software engineering & development contribution within Salah Soft Company",
+        "tr": "Salah Soft Company ekibinde yazılım geliştirme katkısı"
+      },
       "statusLabel": {
         "ar": "مشروع حلول مالية وأعمال (خاص / مؤسسي)",
         "en": "Financial & Business Solution (Private / Enterprise Build)",

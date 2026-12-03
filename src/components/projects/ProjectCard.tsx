@@ -320,6 +320,25 @@ export function ProjectCard({
                     ? dict.projectsPage.publishedBadge
                     : dict.projectsPage.developmentBadge}
                 </span>
+
+                {project.contributionType === "company" && (
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-violet-400/40 bg-violet-500/15 px-3 py-1 text-[11px] font-bold text-violet-300">
+                    <Building2 className="h-3 w-3 shrink-0" />
+                    <span>
+                      {locale === "ar"
+                        ? project.companyName
+                          ? `عمل ضمن شركة • ${project.companyName}`
+                          : "مشاركة تطوير (مشروع شركة)"
+                        : locale === "tr"
+                        ? project.companyName
+                          ? `Şirket Projesi • ${project.companyName}`
+                          : "Şirket Projesi (Katkı)"
+                        : project.companyName
+                        ? `Company Project • ${project.companyName}`
+                        : "Company Project (Contributed)"}
+                    </span>
+                  </span>
+                )}
               </div>
             </div>
 
@@ -330,6 +349,13 @@ export function ProjectCard({
             <p className="mt-2 text-base font-semibold text-[#087CFF] sm:text-lg">
               {project.subtitle[locale]}
             </p>
+
+            {project.contributionType === "company" && project.myRole?.[locale] && (
+              <p className="mt-2.5 inline-flex items-center gap-2 rounded-xl border border-violet-400/25 bg-violet-500/10 px-3.5 py-1.5 text-xs font-medium text-violet-200">
+                <Building2 className="h-3.5 w-3.5 shrink-0 text-violet-300" />
+                <span>{project.myRole[locale]}</span>
+              </p>
+            )}
 
             {/* Narrative Description */}
             <p className="mt-4 text-sm leading-relaxed text-secondary-token sm:text-base">

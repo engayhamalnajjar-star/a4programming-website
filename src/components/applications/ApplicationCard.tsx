@@ -10,6 +10,7 @@ import {
   FolderKanban,
   Layers,
   Sparkles,
+  Building2,
 } from "lucide-react";
 import { PublishedApplication } from "@/types";
 import { useLocale } from "@/i18n/LocaleContext";
@@ -27,8 +28,8 @@ export function ApplicationCard({
   const screens = app.screenshotPlaceholders[locale];
   const hasRealIcon = Boolean(
     app.iconAssetPath &&
-      !app.iconAssetPath.endsWith("-icon.svg") &&
-      !iconFailed
+    !app.iconAssetPath.endsWith("-icon.svg") &&
+    !iconFailed
   );
 
   return (
@@ -96,11 +97,36 @@ export function ApplicationCard({
                       {app.appStoreStatusLabel[locale]}
                     </span>
                   )}
+                  {app.contributionType === "company" && (
+                    <span className="inline-flex items-center gap-1 rounded-full border border-violet-400/40 bg-violet-500/15 px-3 py-0.5 text-[11px] font-bold text-violet-300">
+                      <Building2 className="h-3 w-3 shrink-0" />
+                      <span>
+                        {locale === "ar"
+                          ? app.companyName
+                            ? `عمل ضمن شركة • ${app.companyName}`
+                            : "مشاركة تطوير (مشروع شركة)"
+                          : locale === "tr"
+                          ? app.companyName
+                            ? `Şirket Projesi • ${app.companyName}`
+                            : "Şirket Projesi"
+                          : app.companyName
+                          ? `Company App • ${app.companyName}`
+                          : "Company App (Contributed)"}
+                      </span>
+                    </span>
+                  )}
                 </div>
 
                 <h3 className="mt-2.5 text-xl font-extrabold tracking-tight text-primary-token transition-colors group-hover:text-[#16D9FF] sm:text-2xl">
                   {app.name[locale]}
                 </h3>
+
+                {app.contributionType === "company" && app.myRole?.[locale] && (
+                  <p className="mt-2 inline-flex items-center gap-1.5 rounded-lg border border-violet-400/25 bg-violet-500/10 px-3 py-1 text-[11px] font-medium text-violet-200">
+                    <Building2 className="h-3 w-3 shrink-0 text-violet-300" />
+                    <span>{app.myRole[locale]}</span>
+                  </p>
+                )}
               </div>
             </div>
 
@@ -260,11 +286,10 @@ export function ApplicationCard({
                     key={idx}
                     type="button"
                     onClick={() => setActiveScreenIdx(idx)}
-                    className={`rounded-lg py-1.5 font-mono text-[10px] font-bold transition-all ${
-                      activeScreenIdx === idx
-                        ? "border border-[#16D9FF]/60 bg-[#087CFF]/25 text-[#16D9FF]"
-                        : "border border-white/10 bg-white/5 text-muted-token hover:text-white"
-                    }`}
+                    className={`rounded-lg py-1.5 font-mono text-[10px] font-bold transition-all ${activeScreenIdx === idx
+                      ? "border border-[#16D9FF]/60 bg-[#087CFF]/25 text-[#16D9FF]"
+                      : "border border-white/10 bg-white/5 text-muted-token hover:text-white"
+                      }`}
                   >
                     0{idx + 1}
                   </button>

@@ -131,6 +131,19 @@ content:
             type: select
             options:
               values: [published, development, enterprise, concept]
+          - name: contributionType
+            label: Ownership / Contribution Type (نوع الملكية)
+            type: select
+            options:
+              values: [personal, company]
+          - { name: companyName, label: Company Name (if Company Project), type: string }
+          - name: myRole
+            label: My Role in Project (دوري في المشروع - اختياري)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string }
+              - { name: en, label: English, type: string }
+              - { name: tr, label: Turkish, type: string }
           - name: statusLabel
             label: Status Label (AR / EN / TR)
             type: object
@@ -214,6 +227,19 @@ content:
               - { name: en, label: English, type: string }
               - { name: tr, label: Turkish, type: string }
           - { name: isPublished, label: Published on Google Play?, type: boolean }
+          - name: contributionType
+            label: Ownership / Contribution Type (نوع الملكية)
+            type: select
+            options:
+              values: [personal, company]
+          - { name: companyName, label: Company Name (if Company App), type: string }
+          - name: myRole
+            label: My Role in App (دوري في التطبيق - اختياري)
+            type: object
+            fields:
+              - { name: ar, label: Arabic, type: string }
+              - { name: en, label: English, type: string }
+              - { name: tr, label: Turkish, type: string }
           - name: statusLabel
             label: Status Label (when In Development)
             type: object
