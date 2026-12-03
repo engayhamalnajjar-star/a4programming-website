@@ -23,7 +23,13 @@ export function ApplicationCard({
 }) {
   const { locale, dict } = useLocale();
   const [activeScreenIdx, setActiveScreenIdx] = useState(0);
+  const [iconFailed, setIconFailed] = useState(false);
   const screens = app.screenshotPlaceholders[locale];
+  const hasRealIcon = Boolean(
+    app.iconAssetPath &&
+      !app.iconAssetPath.endsWith("-icon.svg") &&
+      !iconFailed
+  );
 
   return (
     <motion.article
@@ -53,9 +59,19 @@ export function ApplicationCard({
                   className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#087CFF]/30 via-transparent to-[#16D9FF]/30"
                   aria-hidden="true"
                 />
-                <span className="ltr-inline relative z-10 font-mono text-xl font-black tracking-tight text-gradient-electric">
-                  {app.iconPlaceholder}
-                </span>
+                {hasRealIcon ? (
+                  /* eslint-disable-next-line @next/next/no-img-element */
+                  <img
+                    src={app.iconAssetPath}
+                    alt={app.name[locale]}
+                    onError={() => setIconFailed(true)}
+                    className="relative z-10 h-full w-full object-cover"
+                  />
+                ) : (
+                  <span className="ltr-inline relative z-10 font-mono text-xl font-black tracking-tight text-gradient-electric">
+                    {app.iconPlaceholder}
+                  </span>
+                )}
               </div>
 
               <div className="min-w-0 flex-1">
@@ -205,8 +221,18 @@ export function ApplicationCard({
                     transition={{ duration: 0.25 }}
                     className="relative z-10 my-auto flex flex-col items-center text-center"
                   >
-                    <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-[#16D9FF]/40 bg-[#087CFF]/20 text-[#16D9FF] shadow-[0_0_24px_rgba(22,217,255,0.4)]">
-                      <Layers className="h-5 w-5" />
+                    <div className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-2xl border border-[#16D9FF]/40 bg-[#087CFF]/20 text-[#16D9FF] shadow-[0_0_24px_rgba(22,217,255,0.4)]">
+                      {hasRealIcon ? (
+                        /* eslint-disable-next-line @next/next/no-img-element */
+                        <img
+                          src={app.iconAssetPath}
+                          alt={app.name[locale]}
+                          onError={() => setIconFailed(true)}
+                          className="h-full w-full object-cover"
+                        />
+                      ) : (
+                        <Layers className="h-6 w-6" />
+                      )}
                     </div>
                     <p className="mt-3 text-xs font-bold leading-snug text-[#F8FAFC]">
                       {screens[activeScreenIdx]}

@@ -29,10 +29,17 @@ const categoryIconMap = {
 };
 
 function ProjectArtCanvas({ project }: { project: ProjectItem }) {
+  const [imgFailed, setImgFailed] = useState(false);
   const isEnterprise = project.category === "business" || project.category === "desktop";
   const bgArt = isEnterprise
     ? "/assets/projects/abstract-systems-art.jpg"
     : "/assets/projects/abstract-mobile-art.jpg";
+
+  const hasCustomImage = Boolean(
+    project.assetPath &&
+      !project.assetPath.includes("-placeholder.svg") &&
+      !imgFailed
+  );
 
   // Domain-specific centerpiece icon & schematic code
   const getDomainVisual = () => {
@@ -171,15 +178,31 @@ function ProjectArtCanvas({ project }: { project: ProjectItem }) {
         </span>
       </div>
 
-      {/* Centerpiece Domain Sculpture Emblem */}
-      <div className="relative z-10 my-8 flex flex-col items-center justify-center px-6 text-center sm:my-12">
-        <div
-          className={`flex h-20 w-20 items-center justify-center rounded-3xl border border-[#16D9FF]/40 bg-gradient-to-br ${domain.accent} p-0.5 shadow-[0_0_50px_-6px_rgba(22,217,255,0.65)] transition-transform duration-500 group-hover:scale-110`}
-        >
-          <div className="flex h-full w-full items-center justify-center rounded-[1.35rem] bg-[#050914]/90 backdrop-blur-xl">
-            <DomainIcon className="h-9 w-9 text-[#16D9FF]" />
+      {/* Centerpiece Domain Sculpture Emblem or Real Uploaded Image */}
+      <div className="relative z-10 my-8 flex flex-col items-center justify-center px-6 text-center sm:my-10">
+        {hasCustomImage ? (
+          <div
+            className={`flex h-28 w-28 items-center justify-center overflow-hidden rounded-3xl border border-[#16D9FF]/50 bg-gradient-to-br ${domain.accent} p-0.5 shadow-[0_0_55px_-6px_rgba(22,217,255,0.7)] transition-transform duration-500 group-hover:scale-110 sm:h-32 sm:w-32`}
+          >
+            <div className="flex h-full w-full items-center justify-center overflow-hidden rounded-[1.35rem] bg-[#050914]">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={project.assetPath}
+                alt={project.title.en}
+                onError={() => setImgFailed(true)}
+                className="h-full w-full object-cover"
+              />
+            </div>
           </div>
-        </div>
+        ) : (
+          <div
+            className={`flex h-20 w-20 items-center justify-center rounded-3xl border border-[#16D9FF]/40 bg-gradient-to-br ${domain.accent} p-0.5 shadow-[0_0_50px_-6px_rgba(22,217,255,0.65)] transition-transform duration-500 group-hover:scale-110`}
+          >
+            <div className="flex h-full w-full items-center justify-center rounded-[1.35rem] bg-[#050914]/90 backdrop-blur-xl">
+              <DomainIcon className="h-9 w-9 text-[#16D9FF]" />
+            </div>
+          </div>
+        )}
         <span className="ltr-inline mt-4 font-mono text-[11px] font-bold tracking-[0.22em] text-[#DCE3EC]">
           {domain.ringLabel}
         </span>
