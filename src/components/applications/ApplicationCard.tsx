@@ -243,29 +243,40 @@ export function ApplicationCard({
               <span className="ltr-inline font-mono">ANDROID • FLUTTER</span>
             </div>
 
-            {/* Realistic Metallic Smartphone Frame */}
-            <div className="relative my-5 w-full max-w-[230px] rounded-[2.2rem] border-[3px] border-[#DCE3EC]/30 bg-[#0A1222] p-2.5 shadow-[0_20px_50px_-10px_rgba(8,124,255,0.45)]">
-              {/* Top Speaker Notch */}
-              <div className="mx-auto mb-2 h-1.5 w-14 rounded-full bg-[#DCE3EC]/25" />
+            {/* Sleek Modern Flagship Smartphone Frame */}
+            <div className="relative my-5 w-full max-w-[272px] rounded-[2.6rem] border-[2px] border-[#DCE3EC]/35 bg-gradient-to-b from-[#162036] via-[#0a1020] to-[#050914] p-[7px] shadow-[0_28px_70px_-14px_rgba(8,124,255,0.5),inset_0_1px_0_rgba(255,255,255,0.2)]">
+              {/* Subtle Metallic Side Hardware Buttons */}
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute top-24 -end-[3px] h-12 w-[3px] rounded-e-sm bg-[#DCE3EC]/30"
+              />
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute top-20 -start-[3px] h-8 w-[3px] rounded-s-sm bg-[#DCE3EC]/25"
+              />
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute top-32 -start-[3px] h-12 w-[3px] rounded-s-sm bg-[#DCE3EC]/25"
+              />
 
               {/* Screen Display Area */}
               {hasRealScreenshots ? (
-                <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[1.65rem] border border-white/10 bg-[#050914]">
+                <div className="relative w-full overflow-hidden rounded-[2.15rem] border border-white/10 bg-[#050914]">
                   <AnimatePresence mode="wait">
                     <motion.img
                       key={uploadedScreenshots[safeScreenIdx]}
                       src={uploadedScreenshots[safeScreenIdx]}
                       alt={`${app.name[locale]} screenshot ${safeScreenIdx + 1}`}
-                      initial={{ opacity: 0, scale: 1.03 }}
+                      initial={{ opacity: 0, scale: 1.01 }}
                       animate={{ opacity: 1, scale: 1 }}
-                      exit={{ opacity: 0, scale: 0.98 }}
+                      exit={{ opacity: 0, scale: 0.99 }}
                       transition={{ duration: 0.25 }}
-                      className="h-full w-full object-cover"
+                      className="block h-auto max-h-[540px] w-full bg-[#050914] object-contain"
                     />
                   </AnimatePresence>
                 </div>
               ) : (
-                <div className="relative flex aspect-[9/16] w-full flex-col justify-between overflow-hidden rounded-[1.65rem] border border-white/10 bg-[#050914] p-4">
+                <div className="relative flex aspect-[9/19] w-full flex-col justify-between overflow-hidden rounded-[2.15rem] border border-white/10 bg-[#050914] p-4">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src="/assets/projects/abstract-mobile-art.jpg"
