@@ -281,9 +281,6 @@ export function ProjectCard({
           className={`lg:col-span-6 ${isReversed ? "lg:order-2" : "lg:order-1"}`}
         >
           <ProjectArtCanvas project={project} />
-          <p className="mt-2.5 text-center text-[11px] text-muted-token">
-            {project.imagePlaceholderLabel[locale]}
-          </p>
         </div>
 
         {/* Editorial Case Study Content (6 cols) */}

@@ -68,6 +68,7 @@ export interface PublishedApplication {
   verificationNote: LocalizedString;
   iconPlaceholder: string;
   iconAssetPath?: string;
+  screenshots?: string[];
   screenshotPlaceholders: LocalizedStringArray;
 }
 

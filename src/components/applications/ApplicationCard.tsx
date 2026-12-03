@@ -26,6 +26,12 @@ export function ApplicationCard({
   const [activeScreenIdx, setActiveScreenIdx] = useState(0);
   const [iconFailed, setIconFailed] = useState(false);
   const screens = app.screenshotPlaceholders[locale];
+  const uploadedScreenshots = (app.screenshots ?? []).filter(Boolean);
+  const hasRealScreenshots = uploadedScreenshots.length > 0;
+  const totalScreens = hasRealScreenshots
+    ? uploadedScreenshots.length
+    : screens.length;
+  const safeScreenIdx = Math.min(activeScreenIdx, Math.max(totalScreens - 1, 0));
   const hasRealIcon = Boolean(
     app.iconAssetPath &&
     !app.iconAssetPath.endsWith("-icon.svg") &&
@@ -232,7 +238,7 @@ export function ApplicationCard({
           <div className="flex flex-col items-center justify-between rounded-2xl border border-[#DCE3EC]/15 bg-[#050914] p-5 xl:col-span-5">
             <div className="flex w-full items-center justify-between text-[11px] text-muted-token">
               <span className="ltr-inline font-mono text-[#16D9FF]">
-                {`DEVICE.PREVIEW // 0${activeScreenIdx + 1}`}
+                {`DEVICE.PREVIEW // ${String(safeScreenIdx + 1).padStart(2, "0")}`}
               </span>
               <span className="ltr-inline font-mono">ANDROID • FLUTTER</span>
             </div>
@@ -243,82 +249,102 @@ export function ApplicationCard({
               <div className="mx-auto mb-2 h-1.5 w-14 rounded-full bg-[#DCE3EC]/25" />
 
               {/* Screen Display Area */}
-              <div className="relative flex aspect-[9/16] w-full flex-col justify-between overflow-hidden rounded-[1.65rem] border border-white/10 bg-[#050914] p-4">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/assets/projects/abstract-mobile-art.jpg"
-                  alt=""
-                  aria-hidden="true"
-                  className="absolute inset-0 h-full w-full object-cover opacity-45"
-                />
-                <div
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#050914]/60 via-[#050914]/40 to-[#050914]/95"
-                  aria-hidden="true"
-                />
-
-                {/* Top App Bar inside Mockup */}
-                <div className="relative z-10 flex items-center justify-between border-b border-white/10 pb-2">
-                  <span className="ltr-inline font-mono text-[10px] font-bold text-[#16D9FF]">
-                    {`${app.iconPlaceholder} // UI`}
-                  </span>
-                  <Sparkles className="h-3 w-3 text-[#16D9FF]" />
+              {hasRealScreenshots ? (
+                <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[1.65rem] border border-white/10 bg-[#050914]">
+                  <AnimatePresence mode="wait">
+                    <motion.img
+                      key={uploadedScreenshots[safeScreenIdx]}
+                      src={uploadedScreenshots[safeScreenIdx]}
+                      alt={`${app.name[locale]} screenshot ${safeScreenIdx + 1}`}
+                      initial={{ opacity: 0, scale: 1.03 }}
+                      animate={{ opacity: 1, scale: 1 }}
+                      exit={{ opacity: 0, scale: 0.98 }}
+                      transition={{ duration: 0.25 }}
+                      className="h-full w-full object-cover"
+                    />
+                  </AnimatePresence>
                 </div>
+              ) : (
+                <div className="relative flex aspect-[9/16] w-full flex-col justify-between overflow-hidden rounded-[1.65rem] border border-white/10 bg-[#050914] p-4">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/assets/projects/abstract-mobile-art.jpg"
+                    alt=""
+                    aria-hidden="true"
+                    className="absolute inset-0 h-full w-full object-cover opacity-45"
+                  />
+                  <div
+                    className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#050914]/60 via-[#050914]/40 to-[#050914]/95"
+                    aria-hidden="true"
+                  />
 
-                {/* Animated Screen State Label */}
-                <AnimatePresence mode="wait">
-                  <motion.div
-                    key={activeScreenIdx}
-                    initial={{ opacity: 0, y: 10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -10 }}
-                    transition={{ duration: 0.25 }}
-                    className="relative z-10 my-auto flex flex-col items-center text-center"
-                  >
-                    <div className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-2xl border border-[#16D9FF]/40 bg-[#087CFF]/20 text-[#16D9FF] shadow-[0_0_24px_rgba(22,217,255,0.4)]">
-                      {hasRealIcon ? (
-                        /* eslint-disable-next-line @next/next/no-img-element */
-                        <img
-                          src={app.iconAssetPath}
-                          alt={app.name[locale]}
-                          onError={() => setIconFailed(true)}
-                          className="h-full w-full object-cover"
-                        />
-                      ) : (
-                        <Layers className="h-6 w-6" />
-                      )}
-                    </div>
-                    <p className="mt-3 text-xs font-bold leading-snug text-[#F8FAFC]">
-                      {screens[activeScreenIdx]}
-                    </p>
-                  </motion.div>
-                </AnimatePresence>
+                  {/* Top App Bar inside Mockup */}
+                  <div className="relative z-10 flex items-center justify-between border-b border-white/10 pb-2">
+                    <span className="ltr-inline font-mono text-[10px] font-bold text-[#16D9FF]">
+                      {`${app.iconPlaceholder} // UI`}
+                    </span>
+                    <Sparkles className="h-3 w-3 text-[#16D9FF]" />
+                  </div>
 
-                {/* Abstract Bottom Navigation inside Phone Mockup */}
-                <div className="relative z-10 space-y-2">
-                  <div className="h-1.5 w-2/3 rounded-full bg-[#16D9FF]/40" />
-                  <div className="h-1.5 w-1/2 rounded-full bg-white/20" />
-                  <div className="mx-auto mt-2 h-1 w-16 rounded-full bg-white/30" />
+                  {/* Animated Screen State Label */}
+                  <AnimatePresence mode="wait">
+                    <motion.div
+                      key={safeScreenIdx}
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: -10 }}
+                      transition={{ duration: 0.25 }}
+                      className="relative z-10 my-auto flex flex-col items-center text-center"
+                    >
+                      <div className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-2xl border border-[#16D9FF]/40 bg-[#087CFF]/20 text-[#16D9FF] shadow-[0_0_24px_rgba(22,217,255,0.4)]">
+                        {hasRealIcon ? (
+                          /* eslint-disable-next-line @next/next/no-img-element */
+                          <img
+                            src={app.iconAssetPath}
+                            alt={app.name[locale]}
+                            onError={() => setIconFailed(true)}
+                            className="h-full w-full object-cover"
+                          />
+                        ) : (
+                          <Layers className="h-6 w-6" />
+                        )}
+                      </div>
+                      <p className="mt-3 text-xs font-bold leading-snug text-[#F8FAFC]">
+                        {screens[safeScreenIdx]}
+                      </p>
+                    </motion.div>
+                  </AnimatePresence>
+
+                  {/* Abstract Bottom Navigation inside Phone Mockup */}
+                  <div className="relative z-10 space-y-2">
+                    <div className="h-1.5 w-2/3 rounded-full bg-[#16D9FF]/40" />
+                    <div className="h-1.5 w-1/2 rounded-full bg-white/20" />
+                    <div className="mx-auto mt-2 h-1 w-16 rounded-full bg-white/30" />
+                  </div>
                 </div>
-              </div>
+              )}
             </div>
 
             {/* Interactive Screen Selector Pills */}
             <div className="flex w-full flex-col gap-1.5">
-              <p className="text-center text-[11px] text-muted-token">
-                {dict.applicationsPage.screenshotsTitle}
-              </p>
-              <div className="grid grid-cols-3 gap-1.5 pt-1">
-                {screens.map((_, idx) => (
+              {!hasRealScreenshots && (
+                <p className="text-center text-[11px] text-muted-token">
+                  {dict.applicationsPage.screenshotsTitle}
+                </p>
+              )}
+              <div className="flex flex-wrap items-center justify-center gap-1.5 pt-1">
+                {Array.from({ length: totalScreens }).map((_, idx) => (
                   <button
                     key={idx}
                     type="button"
                     onClick={() => setActiveScreenIdx(idx)}
-                    className={`rounded-lg py-1.5 font-mono text-[10px] font-bold transition-all ${activeScreenIdx === idx
-                      ? "border border-[#16D9FF]/60 bg-[#087CFF]/25 text-[#16D9FF]"
-                      : "border border-white/10 bg-white/5 text-muted-token hover:text-white"
-                      }`}
+                    className={`min-w-[3.25rem] flex-1 rounded-lg py-1.5 font-mono text-[10px] font-bold transition-all ${
+                      safeScreenIdx === idx
+                        ? "border border-[#16D9FF]/60 bg-[#087CFF]/25 text-[#16D9FF]"
+                        : "border border-white/10 bg-white/5 text-muted-token hover:text-white"
+                    }`}
                   >
-                    0{idx + 1}
+                    {String(idx + 1).padStart(2, "0")}
                   </button>
                 ))}
               </div>

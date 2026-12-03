@@ -281,6 +281,10 @@ content:
               - { name: tr, label: Turkish, type: text }
           - { name: iconPlaceholder, label: Icon Initials (e.g. LM), type: string }
           - { name: iconAssetPath, label: App Icon Image, type: image }
+          - name: screenshots
+            label: App Screenshots (واجهات التطبيق)
+            type: image
+            list: true
           - name: screenshotPlaceholders
             label: Screen Labels (AR / EN / TR)
             type: object
