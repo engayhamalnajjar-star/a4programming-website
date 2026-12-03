@@ -97,7 +97,7 @@ export function ApplicationCard({
                       {app.appStoreStatusLabel[locale]}
                     </span>
                   )}
-                  {app.contributionType === "company" && (
+                  {app.contributionType === "company" ? (
                     <span className="inline-flex items-center gap-1 rounded-full border border-violet-400/40 bg-violet-500/15 px-3 py-0.5 text-[11px] font-bold text-violet-300">
                       <Building2 className="h-3 w-3 shrink-0" />
                       <span>
@@ -114,16 +114,43 @@ export function ApplicationCard({
                           : "Company App (Contributed)"}
                       </span>
                     </span>
-                  )}
+                  ) : app.contributionType === "personal" ? (
+                    <span className="inline-flex items-center gap-1 rounded-full border border-[#087CFF]/45 bg-[#087CFF]/15 px-3 py-0.5 text-[11px] font-bold text-[#16D9FF]">
+                      <Sparkles className="h-3 w-3 shrink-0" />
+                      <span>
+                        {locale === "ar"
+                          ? app.companyName
+                            ? `تطبيق خاص • ${app.companyName}`
+                            : "منتج خاص • A4Programming"
+                          : locale === "tr"
+                          ? app.companyName
+                            ? `Kişisel Uygulama • ${app.companyName}`
+                            : "Kişisel Ürün • A4Programming"
+                          : app.companyName
+                          ? `Personal App • ${app.companyName}`
+                          : "Personal Product • A4Programming"}
+                      </span>
+                    </span>
+                  ) : null}
                 </div>
 
                 <h3 className="mt-2.5 text-xl font-extrabold tracking-tight text-primary-token transition-colors group-hover:text-[#16D9FF] sm:text-2xl">
                   {app.name[locale]}
                 </h3>
 
-                {app.contributionType === "company" && app.myRole?.[locale] && (
-                  <p className="mt-2 inline-flex items-center gap-1.5 rounded-lg border border-violet-400/25 bg-violet-500/10 px-3 py-1 text-[11px] font-medium text-violet-200">
-                    <Building2 className="h-3 w-3 shrink-0 text-violet-300" />
+                {app.myRole?.[locale] && (
+                  <p
+                    className={`mt-2 inline-flex items-center gap-1.5 rounded-lg border px-3 py-1 text-[11px] font-medium ${
+                      app.contributionType === "company"
+                        ? "border-violet-400/25 bg-violet-500/10 text-violet-200"
+                        : "border-[#16D9FF]/25 bg-[#087CFF]/10 text-[#DCE3EC]"
+                    }`}
+                  >
+                    {app.contributionType === "company" ? (
+                      <Building2 className="h-3 w-3 shrink-0 text-violet-300" />
+                    ) : (
+                      <Sparkles className="h-3 w-3 shrink-0 text-[#16D9FF]" />
+                    )}
                     <span>{app.myRole[locale]}</span>
                   </p>
                 )}

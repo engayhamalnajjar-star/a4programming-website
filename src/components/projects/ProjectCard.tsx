@@ -321,7 +321,7 @@ export function ProjectCard({
                     : dict.projectsPage.developmentBadge}
                 </span>
 
-                {project.contributionType === "company" && (
+                {project.contributionType === "company" ? (
                   <span className="inline-flex items-center gap-1.5 rounded-full border border-violet-400/40 bg-violet-500/15 px-3 py-1 text-[11px] font-bold text-violet-300">
                     <Building2 className="h-3 w-3 shrink-0" />
                     <span>
@@ -338,7 +338,24 @@ export function ProjectCard({
                         : "Company Project (Contributed)"}
                     </span>
                   </span>
-                )}
+                ) : project.contributionType === "personal" ? (
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-[#087CFF]/45 bg-[#087CFF]/15 px-3 py-1 text-[11px] font-bold text-[#16D9FF]">
+                    <Sparkles className="h-3 w-3 shrink-0" />
+                    <span>
+                      {locale === "ar"
+                        ? project.companyName
+                          ? `مشروع خاص • ${project.companyName}`
+                          : "منتج خاص • A4Programming"
+                        : locale === "tr"
+                        ? project.companyName
+                          ? `Kişisel Proje • ${project.companyName}`
+                          : "Kişisel Ürün • A4Programming"
+                        : project.companyName
+                        ? `Personal Project • ${project.companyName}`
+                        : "Personal Product • A4Programming"}
+                    </span>
+                  </span>
+                ) : null}
               </div>
             </div>
 
@@ -350,9 +367,19 @@ export function ProjectCard({
               {project.subtitle[locale]}
             </p>
 
-            {project.contributionType === "company" && project.myRole?.[locale] && (
-              <p className="mt-2.5 inline-flex items-center gap-2 rounded-xl border border-violet-400/25 bg-violet-500/10 px-3.5 py-1.5 text-xs font-medium text-violet-200">
-                <Building2 className="h-3.5 w-3.5 shrink-0 text-violet-300" />
+            {project.myRole?.[locale] && (
+              <p
+                className={`mt-2.5 inline-flex items-center gap-2 rounded-xl border px-3.5 py-1.5 text-xs font-medium ${
+                  project.contributionType === "company"
+                    ? "border-violet-400/25 bg-violet-500/10 text-violet-200"
+                    : "border-[#16D9FF]/25 bg-[#087CFF]/10 text-[#DCE3EC]"
+                }`}
+              >
+                {project.contributionType === "company" ? (
+                  <Building2 className="h-3.5 w-3.5 shrink-0 text-violet-300" />
+                ) : (
+                  <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#16D9FF]" />
+                )}
                 <span>{project.myRole[locale]}</span>
               </p>
             )}
