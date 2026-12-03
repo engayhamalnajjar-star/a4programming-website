@@ -31,6 +31,7 @@
         "tr": "Finans ve İş Çözümü (Kurumsal / Özel Proje)"
       },
       "isPublishedApp": false,
+      "featured": true,
       "technologies": [
         "C#",
         ".NET",
@@ -74,13 +75,12 @@
         "en": "Layered software architecture separating financial domain rules, service integration adapters, and transactional persistence.",
         "tr": "Finansal alan kurallarını, servis entegrasyon adaptörlerini ve veri kalıcılığını ayıran çok katmanlı yazılım mimarisi."
       },
-      "featured": true,
       "imagePlaceholderLabel": {
         "ar": "معاينة معمارية نظام BestRate / BeatRate (بانتظار لقطات الشاشة الرسمية)",
         "en": "BestRate / BeatRate System Preview (Official screenshots placeholder)",
         "tr": "BestRate / BeatRate Sistem Önizlemesi (Resmi ekran görüntüsü yer tutucusu)"
       },
-      "assetPath": "/assets/projects/bestrate-placeholder.svg"
+      "assetPath": "/assets/BestRate55.ico"
     },
     {
       "id": "lamma",
@@ -113,6 +113,7 @@
         "tr": "Geliştirme Aşamasında"
       },
       "isPublishedApp": false,
+      "featured": true,
       "technologies": [
         "Flutter",
         "Dart",
@@ -156,7 +157,6 @@
         "en": "Engineered with Flutter and Firebase backend services for state synchronization, invitation validation, and mobile scanning responsiveness.",
         "tr": "Durum senkronizasyonu, davetiye doğrulama ve hızlı QR tarama için Flutter ve Firebase servisleriyle tasarlandı."
       },
-      "featured": true,
       "imagePlaceholderLabel": {
         "ar": "معاينة واجهة تطبيق LAMMA (قيد التطوير)",
         "en": "LAMMA App Interface Preview (In Development)",
@@ -195,6 +195,8 @@
         "tr": "Yayınlanmış Mobil Uygulama"
       },
       "isPublishedApp": true,
+      "featured": true,
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
       "technologies": [
         "Flutter",
         "Dart",
@@ -238,14 +240,12 @@
         "en": "Hybrid offline-first storage for personal adhkar combined with cloud synchronization for collaborative group counters.",
         "tr": "Kişisel sayaçlar için çevrimdışı öncelikli depolama ile grup oturumları için bulut senkronizasyonunu birleştiren hibrit yapı."
       },
-      "featured": true,
-      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
       "imagePlaceholderLabel": {
         "ar": "معاينة تطبيق مجمع الذاكرين (عنصر نائب)",
         "en": "Majma Al-Thakireen Preview (Placeholder)",
         "tr": "Majma Al-Thakireen Önizlemesi (Yer tutucu)"
       },
-      "assetPath": "/assets/projects/majma-placeholder.svg"
+      "assetPath": "/assets/Majma Al-Thakireen.JPG"
     },
     {
       "id": "moqawalaty",
@@ -278,6 +278,8 @@
         "tr": "Aktif Kullanıcılara Sahip Yayınlanmış Uygulama"
       },
       "isPublishedApp": true,
+      "featured": true,
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
       "technologies": [
         "Flutter",
         "Dart",
@@ -322,14 +324,12 @@
         "en": "Domain-driven data modeling tailored for project entities, resource allocation, and operational reporting.",
         "tr": "Proje varlıkları, kaynak tahsisi ve operasyonel raporlama için alan odaklı veri modellemesi."
       },
-      "featured": true,
-      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
       "imagePlaceholderLabel": {
         "ar": "معاينة تطبيق مقاولاتي MOQAWALATY (عنصر نائب)",
         "en": "MOQAWALATY App Preview (Placeholder)",
         "tr": "MOQAWALATY Uygulama Önizlemesi (Yer tutucu)"
       },
-      "assetPath": "/assets/projects/moqawalaty-placeholder.svg"
+      "assetPath": "/assets/MOQAWALATY.JPG"
     },
     {
       "id": "tkkram",
@@ -362,6 +362,8 @@
         "tr": "Yayınlanmış Topluluk Uygulaması"
       },
       "isPublishedApp": true,
+      "featured": false,
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
       "technologies": [
         "Flutter",
         "Dart",
@@ -404,8 +406,6 @@
         "en": "Service-oriented mobile architecture prioritizing clarity, low latency, and intuitive user flows.",
         "tr": "Netlik, düşük gecikme süresi ve sezgisel kullanıcı akışlarına öncelik veren servis odaklı mobil mimari."
       },
-      "featured": false,
-      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
       "imagePlaceholderLabel": {
         "ar": "معاينة تطبيق TKKRAM (عنصر نائب)",
         "en": "TKKRAM App Preview (Placeholder)",
@@ -444,6 +444,8 @@
         "tr": "Yayınlanmış Yardımcı Uygulama"
       },
       "isPublishedApp": true,
+      "featured": false,
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
       "technologies": [
         "Flutter",
         "Dart",
@@ -486,8 +488,6 @@
         "en": "Lightweight client architecture focused on immediate calculation accuracy and responsive UI updates.",
         "tr": "Anlık hesaplama doğruluğu ve hızlı arayüz tepkisine odaklanan hafif istemci mimarisi."
       },
-      "featured": false,
-      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
       "imagePlaceholderLabel": {
         "ar": "معاينة تطبيق محول العملات السوري (عنصر نائب)",
         "en": "Syrian Currency Converter Preview (Placeholder)",
@@ -526,6 +526,8 @@
         "tr": "Yayınlanmış Eğitim Uygulaması"
       },
       "isPublishedApp": true,
+      "featured": true,
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
       "technologies": [
         "Flutter",
         "Dart",
@@ -568,8 +570,6 @@
         "en": "Modular content-driven architecture managing localized educational assets and interactive activity states.",
         "tr": "Yerelleştirilmiş eğitim varlıklarını ve etkileşimli aktivite durumlarını yöneten modüler içerik mimarisi."
       },
-      "featured": true,
-      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
       "imagePlaceholderLabel": {
         "ar": "معاينة تطبيق Learning With Mayyar (عنصر نائب)",
         "en": "Learning With Mayyar Preview (Placeholder)",
