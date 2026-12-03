@@ -411,7 +411,7 @@
         "en": "TKKRAM App Preview (Placeholder)",
         "tr": "TKKRAM Uygulama Önizlemesi (Yer tutucu)"
       },
-      "assetPath": "/assets/projects/tkkram-placeholder.svg"
+      "assetPath": "/assets/TKKRAM.JPG"
     },
     {
       "id": "syrian-currency-converter",
@@ -493,7 +493,7 @@
         "en": "Syrian Currency Converter Preview (Placeholder)",
         "tr": "Syrian Currency Converter Önizlemesi (Yer tutucu)"
       },
-      "assetPath": "/assets/projects/currency-placeholder.svg"
+      "assetPath": "/assets/Syrian Currency Converter.JPG"
     },
     {
       "id": "learning-with-mayyar",
@@ -575,7 +575,7 @@
         "en": "Learning With Mayyar Preview (Placeholder)",
         "tr": "Learning With Mayyar Önizlemesi (Yer tutucu)"
       },
-      "assetPath": "/assets/projects/mayyar-placeholder.svg"
+      "assetPath": "/assets/Learning With Mayyar.JPG"
     }
   ]
 }
