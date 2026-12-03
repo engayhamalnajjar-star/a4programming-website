@@ -23,6 +23,26 @@
         "en": "Events & Productivity",
         "tr": "Etkinlik ve Verimlilik"
       },
+      "isPublished": false,
+      "statusLabel": {
+        "ar": "قيد التطوير",
+        "en": "In Development",
+        "tr": "Geliştirme Aşamasında"
+      },
+      "appStoreStatusLabel": {
+        "ar": "App Store: قيد التطوير",
+        "en": "App Store: In Development",
+        "tr": "App Store: Geliştirme Aşamasında"
+      },
+      "isDirectStoreListing": false,
+      "platforms": [
+        "Mobile Platform (In Development)"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase"
+      ],
       "supportedLanguages": {
         "ar": [
           "العربية",
@@ -37,14 +57,6 @@
           "İngilizce"
         ]
       },
-      "platforms": [
-        "Mobile Platform (In Development)"
-      ],
-      "technologies": [
-        "Flutter",
-        "Dart",
-        "Firebase"
-      ],
       "features": {
         "ar": [
           "إنشاء وإدارة المناسبات وقوائم المدعوين",
@@ -62,25 +74,13 @@
           "Etkinlik girişi için QR kod tarama iş akışı"
         ]
       },
-      "isPublished": false,
-      "statusLabel": {
-        "ar": "قيد التطوير",
-        "en": "In Development",
-        "tr": "Geliştirme Aşamasında"
-      },
-      "appStoreStatusLabel": {
-        "ar": "App Store: قيد التطوير",
-        "en": "App Store: In Development",
-        "tr": "App Store: Geliştirme Aşamasında"
-      },
-      "isDirectStoreListing": false,
       "verificationNote": {
         "ar": "الحالة الحالية: قيد التطوير (لم يُنشر بعد).",
         "en": "Current Status: In Development (not yet published).",
         "tr": "Mevcut Durum: Geliştirme Aşamasında (henüz yayınlanmadı)."
       },
       "iconPlaceholder": "LM",
-      "iconAssetPath": "/assets/applications/icons/lamma-icon.svg",
+      "iconAssetPath": "/assets/lamma_logo1.png",
       "screenshotPlaceholders": {
         "ar": [
           "شاشة إدارة المناسبات (عنصر نائب)",
@@ -122,6 +122,22 @@
         "en": "Lifestyle & Community",
         "tr": "Yaşam Tarzı ve Topluluk"
       },
+      "isPublished": true,
+      "appStoreStatusLabel": {
+        "ar": "App Store: قيد التطوير",
+        "en": "App Store: In Development",
+        "tr": "App Store: Geliştirme Aşamasında"
+      },
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "isDirectStoreListing": false,
+      "platforms": [
+        "Android (Google Play)"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase"
+      ],
       "supportedLanguages": {
         "ar": [
           "العربية"
@@ -133,14 +149,6 @@
           "Arapça"
         ]
       },
-      "platforms": [
-        "Android (Google Play)"
-      ],
-      "technologies": [
-        "Flutter",
-        "Dart",
-        "Firebase"
-      ],
       "features": {
         "ar": [
           "الأذكار اليومية مصنفة ومنسقة بخط واضح",
@@ -158,14 +166,6 @@
           "Ortak hedefler için topluluk zikir oturumları"
         ]
       },
-      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
-      "isPublished": true,
-      "appStoreStatusLabel": {
-        "ar": "App Store: قيد التطوير",
-        "en": "App Store: In Development",
-        "tr": "App Store: Geliştirme Aşamasında"
-      },
-      "isDirectStoreListing": false,
       "verificationNote": {
         "ar": "متاح عبر حساب المطور الرسمي Syrian Star على Google Play.",
         "en": "Available via the official Syrian Star Google Play developer profile.",
@@ -173,6 +173,11 @@
       },
       "iconPlaceholder": "MT",
       "iconAssetPath": "/assets/Majma Al-Thakireen.JPG",
+      "screenshots": [
+        "/assets/Thakireen1.JPG",
+        "/assets/Thakireen2.JPG",
+        "/assets/Thakireen3.JPG"
+      ],
       "screenshotPlaceholders": {
         "ar": [
           "قائمة الأذكار اليومية (عنصر نائب)",
@@ -214,6 +219,21 @@
         "en": "Finance & Utilities",
         "tr": "Finans ve Araçlar"
       },
+      "isPublished": true,
+      "appStoreStatusLabel": {
+        "ar": "App Store: قيد التطوير",
+        "en": "App Store: In Development",
+        "tr": "App Store: Geliştirme Aşamasında"
+      },
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "isDirectStoreListing": false,
+      "platforms": [
+        "Android (Google Play)"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart"
+      ],
       "supportedLanguages": {
         "ar": [
           "العربية",
@@ -228,13 +248,6 @@
           "İngilizce"
         ]
       },
-      "platforms": [
-        "Android (Google Play)"
-      ],
-      "technologies": [
-        "Flutter",
-        "Dart"
-      ],
       "features": {
         "ar": [
           "تحويل فوري ودقيق لقيم العملات",
@@ -252,14 +265,6 @@
           "Günlük kullanım için sade ve hızlı arayüz"
         ]
       },
-      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
-      "isPublished": true,
-      "appStoreStatusLabel": {
-        "ar": "App Store: قيد التطوير",
-        "en": "App Store: In Development",
-        "tr": "App Store: Geliştirme Aşamasında"
-      },
-      "isDirectStoreListing": false,
       "verificationNote": {
         "ar": "متاح عبر حساب المطور الرسمي Syrian Star على Google Play.",
         "en": "Available via the official Syrian Star Google Play developer profile.",
@@ -308,6 +313,22 @@
         "en": "Education & Family",
         "tr": "Eğitim ve Aile"
       },
+      "isPublished": true,
+      "appStoreStatusLabel": {
+        "ar": "App Store: قيد التطوير",
+        "en": "App Store: In Development",
+        "tr": "App Store: Geliştirme Aşamasında"
+      },
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "isDirectStoreListing": false,
+      "platforms": [
+        "Android (Google Play)"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Interactive Media"
+      ],
       "supportedLanguages": {
         "ar": [
           "العربية",
@@ -325,14 +346,6 @@
           "Çok Dilli"
         ]
       },
-      "platforms": [
-        "Android (Google Play)"
-      ],
-      "technologies": [
-        "Flutter",
-        "Dart",
-        "Interactive Media"
-      ],
       "features": {
         "ar": [
           "وحدات تعليمية متعددة اللغات للأطفال",
@@ -350,14 +363,6 @@
           "Çocuk dostu ve güvenli gezinme tasarımı"
         ]
       },
-      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
-      "isPublished": true,
-      "appStoreStatusLabel": {
-        "ar": "App Store: قيد التطوير",
-        "en": "App Store: In Development",
-        "tr": "App Store: Geliştirme Aşamasında"
-      },
-      "isDirectStoreListing": false,
       "verificationNote": {
         "ar": "متاح عبر حساب المطور الرسمي Syrian Star على Google Play.",
         "en": "Available via the official Syrian Star Google Play developer profile.",
@@ -406,6 +411,23 @@
         "en": "Business & Construction",
         "tr": "İş ve İnşaat Yönetimi"
       },
+      "isPublished": true,
+      "appStoreStatusLabel": {
+        "ar": "App Store: قيد التطوير",
+        "en": "App Store: In Development",
+        "tr": "App Store: Geliştirme Aşamasında"
+      },
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "isDirectStoreListing": false,
+      "platforms": [
+        "Android (Google Play)"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        ".NET",
+        "SQL Server"
+      ],
       "supportedLanguages": {
         "ar": [
           "العربية"
@@ -417,15 +439,6 @@
           "Arapça"
         ]
       },
-      "platforms": [
-        "Android (Google Play)"
-      ],
-      "technologies": [
-        "Flutter",
-        "Dart",
-        ".NET",
-        "SQL Server"
-      ],
       "features": {
         "ar": [
           "تنظيم وهيكلة المشاريع الإنشائية ومراحل العمل",
@@ -443,14 +456,6 @@
           "Sektörde aktif olarak kullanılan yayınlanmış üretim uygulaması"
         ]
       },
-      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
-      "isPublished": true,
-      "appStoreStatusLabel": {
-        "ar": "App Store: قيد التطوير",
-        "en": "App Store: In Development",
-        "tr": "App Store: Geliştirme Aşamasında"
-      },
-      "isDirectStoreListing": false,
       "verificationNote": {
         "ar": "تطبيق منشور وفعّال للمستخدمين عبر حساب المطور الرسمي Syrian Star على Google Play.",
         "en": "Published application with active users via the official Syrian Star Google Play developer profile.",
@@ -499,6 +504,23 @@
         "en": "Community & Social Impact",
         "tr": "Topluluk ve Sosyal Hizmetler"
       },
+      "isPublished": true,
+      "appStoreStatusLabel": {
+        "ar": "App Store: قيد التطوير",
+        "en": "App Store: In Development",
+        "tr": "App Store: Geliştirme Aşamasında"
+      },
+      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
+      "isDirectStoreListing": false,
+      "platforms": [
+        "Android (Google Play)"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "REST APIs"
+      ],
       "supportedLanguages": {
         "ar": [
           "العربية"
@@ -510,15 +532,6 @@
           "Arapça"
         ]
       },
-      "platforms": [
-        "Android (Google Play)"
-      ],
-      "technologies": [
-        "Flutter",
-        "Dart",
-        "Firebase",
-        "REST APIs"
-      ],
       "features": {
         "ar": [
           "ربط مباشر ومنظم بين طالبي المساعدة ومقدميها",
@@ -536,14 +549,6 @@
           "Aktif topluluk kullanıcılarına hizmet veren erişilebilir arayüz"
         ]
       },
-      "googlePlayUrl": "https://play.google.com/store/apps/developer?id=Syrian+Star&hl=en",
-      "isPublished": true,
-      "appStoreStatusLabel": {
-        "ar": "App Store: قيد التطوير",
-        "en": "App Store: In Development",
-        "tr": "App Store: Geliştirme Aşamasında"
-      },
-      "isDirectStoreListing": false,
       "verificationNote": {
         "ar": "تطبيق منشور وفعّال للمستخدمين عبر حساب المطور الرسمي Syrian Star على Google Play.",
         "en": "Published application with active users via the official Syrian Star Google Play developer profile.",
