@@ -20,12 +20,12 @@ export function BrandLogo({
     tr: "Yazılım Mühendisliği Stüdyosu",
   };
 
-  const boxDims = size === "large" ? "h-14 w-14" : "h-11 w-11";
+  const boxDims = size === "large" ? "h-14 w-14" : "h-9 w-9 sm:h-11 sm:w-11";
 
   return (
     <Link
       href={localizedHref("/")}
-      className={`group inline-flex items-center gap-3.5 focus:outline-none ${className}`}
+      className={`group inline-flex min-w-0 items-center gap-2 sm:gap-3.5 focus:outline-none ${className}`}
       aria-label="A4Programming Home"
     >
       <div
@@ -43,13 +43,21 @@ export function BrandLogo({
         />
       </div>
 
-      <div className="flex flex-col">
+      <div className="flex min-w-0 flex-col">
         <div className="flex items-center gap-1">
-          <span className="ltr-inline font-mono text-lg font-extrabold tracking-tight text-primary-token">
+          <span
+            className={`ltr-inline truncate font-mono font-extrabold tracking-tight text-primary-token ${
+              size === "large" ? "text-lg" : "text-sm sm:text-lg"
+            }`}
+          >
             A4<span className="text-gradient-electric">Programming</span>
           </span>
         </div>
-        <span className="text-[11px] font-medium tracking-wide text-secondary-token/80">
+        <span
+          className={`truncate text-[11px] font-medium tracking-wide text-secondary-token/80 ${
+            size === "large" ? "block" : "hidden sm:block"
+          }`}
+        >
           {subtitleMap[locale]}
         </span>
       </div>

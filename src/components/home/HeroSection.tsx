@@ -315,11 +315,11 @@ export function HeroSection() {
                 </motion.div>
 
                 {/* Bottom Technical Status Bar inside 3D Frame */}
-                <div className="absolute inset-x-5 bottom-4 z-20 flex items-center justify-between rounded-xl border border-white/10 bg-[#050914]/85 px-4 py-2.5 text-[11px] backdrop-blur-md">
-                  <span className="ltr-inline font-mono font-semibold text-[#DCE3EC]">
+                <div className="absolute inset-x-3 bottom-3 z-20 flex items-center justify-between gap-2 rounded-xl border border-white/10 bg-[#050914]/85 px-3 py-2 text-[10px] backdrop-blur-md sm:inset-x-5 sm:bottom-4 sm:px-4 sm:py-2.5 sm:text-[11px]">
+                  <span className="ltr-inline truncate font-mono font-semibold text-[#DCE3EC]">
                     SYS.CORE // ASP.NET CORE • FLUTTER • WEB
                   </span>
-                  <span className="inline-flex items-center gap-1.5 font-mono text-[#16D9FF]">
+                  <span className="inline-flex shrink-0 items-center gap-1.5 font-mono text-[#16D9FF]">
                     <span className="h-2 w-2 rounded-full bg-[#16D9FF] shadow-[0_0_8px_#16D9FF]" />
                     ACTIVE
                   </span>

@@ -46,7 +46,7 @@ Any future developer or AI assistant MUST respect these decisions:
 3. **Core Skills & Services:**
    - Must include **`ASP.NET Core`** and **Web Development (بناء وتطوير مواقع الويب)** alongside `C#`, `.NET`, `SQL Server`, `Flutter`, `Dart`, `Firebase`, `TypeScript`, and `Next.js`.
 4. **Project & Application Status Rules:**
-   - **LAMMA (لمّة):** Strictly **In Development (`قيد التطوير`)**, `isPublishedApp: false` / `isPublished: false`, NO Google Play download button.
+   - **LAMMA (لمّة):** Published on Google Play (`isPublishedApp: true` / `isPublished: true`) with direct store link: `https://play.google.com/store/apps/details?id=com.a4programming.lamma_app`.
    - **Apple App Store:** Marked as **`App Store: قيد التطوير` / `App Store: In Development`** for mobile applications (no fake App Store download links).
    - **MOQAWALATY (مقاولاتي)** & **TKKRAM (تكرم):** Published applications with active users (`isPublishedApp: true` / `isPublished: true`).
    - **BestRate / BeatRate:** Marked as a **Company Project** (`contributionType: "company"`, `companyName: "Salah Soft Company"`).

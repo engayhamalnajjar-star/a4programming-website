@@ -65,7 +65,7 @@ export function Navbar() {
           : "border-b border-transparent bg-transparent"
       }`}
     >
-      <div className="mx-auto flex h-22 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-2 px-3 sm:h-22 sm:px-6 lg:px-8">
         {/* Brand */}
         <BrandLogo />
 
@@ -100,12 +100,12 @@ export function Navbar() {
         </nav>
 
         {/* Controls: Language Switcher + Theme Switcher + Mobile Menu Trigger */}
-        <div className="flex items-center gap-2.5 sm:gap-3">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
           {/* Language Switcher Pill */}
           <div
             role="group"
             aria-label={dict.nav.languageLabel}
-            className="inline-flex items-center rounded-full border border-subtle-token bg-[var(--bg-secondary)]/85 p-1 backdrop-blur-md"
+            className="inline-flex items-center rounded-full border border-subtle-token bg-[var(--bg-secondary)]/85 p-0.5 sm:p-1 backdrop-blur-md"
           >
             <Globe
               className="mx-1.5 hidden h-3.5 w-3.5 text-[#16D9FF] sm:inline-block"
@@ -120,7 +120,7 @@ export function Navbar() {
                   onClick={() => setLocale(lang.code)}
                   title={lang.label}
                   aria-pressed={isSelected}
-                  className={`relative rounded-full px-2.5 py-1 text-[11px] font-bold tracking-wider transition-all ${
+                  className={`relative rounded-full px-2 py-1 text-[10px] font-bold tracking-wider transition-all sm:px-2.5 sm:text-[11px] ${
                     isSelected
                       ? "bg-[#087CFF] text-white shadow-[0_0_14px_rgba(8,124,255,0.65)]"
                       : "text-secondary-token hover:text-primary-token"
@@ -142,7 +142,7 @@ export function Navbar() {
             title={
               theme === "dark" ? dict.nav.themeToggleLight : dict.nav.themeToggleDark
             }
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-subtle-token bg-[var(--bg-secondary)]/85 text-secondary-token backdrop-blur-md transition-all hover:border-[#16D9FF]/50 hover:text-primary-token hover:shadow-[0_0_18px_-4px_rgba(22,217,255,0.4)]"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-subtle-token bg-[var(--bg-secondary)]/85 text-secondary-token backdrop-blur-md transition-all hover:border-[#16D9FF]/50 hover:text-primary-token hover:shadow-[0_0_18px_-4px_rgba(22,217,255,0.4)] sm:h-10 sm:w-10"
           >
             {theme === "dark" ? (
               <Sun className="h-4 w-4 text-[#16D9FF]" />
@@ -157,7 +157,7 @@ export function Navbar() {
             onClick={() => setMobileMenuOpen((prev) => !prev)}
             aria-expanded={mobileMenuOpen}
             aria-label={mobileMenuOpen ? dict.nav.closeMenu : dict.nav.openMenu}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-subtle-token bg-[var(--bg-secondary)]/85 text-secondary-token backdrop-blur-md lg:hidden"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-subtle-token bg-[var(--bg-secondary)]/85 text-secondary-token backdrop-blur-md sm:h-10 sm:w-10 lg:hidden"
           >
             {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>

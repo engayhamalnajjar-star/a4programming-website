@@ -23,20 +23,21 @@
         "en": "Events & Productivity",
         "tr": "Etkinlik ve Verimlilik"
       },
-      "isPublished": false,
+      "isPublished": true,
       "statusLabel": {
-        "ar": "قيد التطوير",
-        "en": "In Development",
-        "tr": "Geliştirme Aşamasında"
+        "ar": "منشور على Google Play",
+        "en": "Published on Google Play",
+        "tr": "Google Play'de Yayınlandı"
       },
       "appStoreStatusLabel": {
         "ar": "App Store: قيد التطوير",
         "en": "App Store: In Development",
         "tr": "App Store: Geliştirme Aşamasında"
       },
-      "isDirectStoreListing": false,
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.a4programming.lamma_app",
+      "isDirectStoreListing": true,
       "platforms": [
-        "Mobile Platform (In Development)"
+        "Android (Google Play)"
       ],
       "technologies": [
         "Flutter",
@@ -75,9 +76,9 @@
         ]
       },
       "verificationNote": {
-        "ar": "الحالة الحالية: قيد التطوير (لم يُنشر بعد).",
-        "en": "Current Status: In Development (not yet published).",
-        "tr": "Mevcut Durum: Geliştirme Aşamasında (henüz yayınlanmadı)."
+        "ar": "متاح للتحميل المباشر على Google Play.",
+        "en": "Available for direct download on Google Play.",
+        "tr": "Google Play üzerinden doğrudan indirilebilir."
       },
       "iconPlaceholder": "LM",
       "iconAssetPath": "/assets/lamma_logo1.png",

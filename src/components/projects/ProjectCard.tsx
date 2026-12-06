@@ -37,8 +37,8 @@ function ProjectArtCanvas({ project }: { project: ProjectItem }) {
 
   const hasCustomImage = Boolean(
     project.assetPath &&
-      !project.assetPath.includes("-placeholder.svg") &&
-      !imgFailed
+    !project.assetPath.includes("-placeholder.svg") &&
+    !imgFailed
   );
 
   // Domain-specific centerpiece icon & schematic code
@@ -169,7 +169,7 @@ function ProjectArtCanvas({ project }: { project: ProjectItem }) {
       </svg>
 
       {/* Top Telemetry Header inside Visual Stage */}
-      <div className="relative z-10 flex items-center justify-between px-5 pt-5">
+      <div className="relative z-10 flex flex-wrap items-center justify-between gap-2 px-4 pt-4 sm:px-5 sm:pt-5">
         <span className="ltr-inline rounded-full border border-white/15 bg-[#050914]/80 px-3 py-1 font-mono text-[11px] font-semibold tracking-wider text-[#16D9FF] backdrop-blur-md">
           {domain.code}
         </span>
@@ -303,14 +303,14 @@ export function ProjectCard({
 
                 <span
                   className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-bold ${project.isPublishedApp
-                      ? "border border-[#16D9FF]/40 bg-[#16D9FF]/10 text-[#16D9FF]"
-                      : "border border-[#DCE3EC]/25 bg-[#DCE3EC]/10 text-[#DCE3EC]"
+                    ? "border border-[#16D9FF]/40 bg-[#16D9FF]/10 text-[#16D9FF]"
+                    : "border border-[#DCE3EC]/25 bg-[#DCE3EC]/10 text-[#DCE3EC]"
                     }`}
                 >
                   <span
                     className={`h-1.5 w-1.5 rounded-full ${project.isPublishedApp
-                        ? "bg-[#16D9FF] shadow-[0_0_8px_#16D9FF]"
-                        : "bg-[#DCE3EC]"
+                      ? "bg-[#16D9FF] shadow-[0_0_8px_#16D9FF]"
+                      : "bg-[#DCE3EC]"
                       }`}
                   />
                   {project.isPublishedApp
@@ -327,12 +327,12 @@ export function ProjectCard({
                           ? `عمل ضمن شركة • ${project.companyName}`
                           : "مشاركة تطوير (مشروع شركة)"
                         : locale === "tr"
-                        ? project.companyName
-                          ? `Şirket Projesi • ${project.companyName}`
-                          : "Şirket Projesi (Katkı)"
-                        : project.companyName
-                        ? `Company Project • ${project.companyName}`
-                        : "Company Project (Contributed)"}
+                          ? project.companyName
+                            ? `Şirket Projesi • ${project.companyName}`
+                            : "Şirket Projesi (Katkı)"
+                          : project.companyName
+                            ? `Company Project • ${project.companyName}`
+                            : "Company Project (Contributed)"}
                     </span>
                   </span>
                 ) : project.contributionType === "personal" ? (
@@ -344,12 +344,12 @@ export function ProjectCard({
                           ? `مشروع خاص • ${project.companyName}`
                           : "منتج خاص • A4Programming"
                         : locale === "tr"
-                        ? project.companyName
-                          ? `Kişisel Proje • ${project.companyName}`
-                          : "Kişisel Ürün • A4Programming"
-                        : project.companyName
-                        ? `Personal Project • ${project.companyName}`
-                        : "Personal Product • A4Programming"}
+                          ? project.companyName
+                            ? `Kişisel Proje • ${project.companyName}`
+                            : "Kişisel Ürün • A4Programming"
+                          : project.companyName
+                            ? `Personal Project • ${project.companyName}`
+                            : "Personal Product • A4Programming"}
                     </span>
                   </span>
                 ) : null}
@@ -366,11 +366,10 @@ export function ProjectCard({
 
             {project.myRole?.[locale] && (
               <p
-                className={`mt-2.5 inline-flex items-center gap-2 rounded-xl border px-3.5 py-1.5 text-xs font-medium ${
-                  project.contributionType === "company"
+                className={`mt-2.5 inline-flex items-center gap-2 rounded-xl border px-3.5 py-1.5 text-xs font-medium ${project.contributionType === "company"
                     ? "border-violet-400/25 bg-violet-500/10 text-violet-200"
                     : "border-[#16D9FF]/25 bg-[#087CFF]/10 text-[#DCE3EC]"
-                }`}
+                  }`}
               >
                 {project.contributionType === "company" ? (
                   <Building2 className="h-3.5 w-3.5 shrink-0 text-violet-300" />

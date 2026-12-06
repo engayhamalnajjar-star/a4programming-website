@@ -173,22 +173,19 @@ export function Footer() {
           className="pointer-events-none mt-12 overflow-hidden border-t border-subtle-token pt-8 select-none"
           aria-hidden="true"
         >
-          <p className="ltr-inline text-center font-mono text-4xl font-black tracking-[0.22em] text-primary-token/[0.04] sm:text-6xl lg:text-8xl">
+          <p className="ltr-inline text-center font-mono text-2xl font-black tracking-[0.2em] text-primary-token/[0.04] sm:text-6xl sm:tracking-[0.22em] lg:text-8xl">
             A4PROGRAMMING
           </p>
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-6 flex flex-col items-center justify-between gap-4 text-xs text-muted-token sm:flex-row">
+        <div className="mt-6 flex items-center justify-center text-center text-xs text-muted-token">
           <p>
             © {currentYear}{" "}
             <span className="ltr-inline font-mono font-bold text-primary-token">
               {siteConfig.brandName}
             </span>
             . {dict.footer.rightsReserved}
-          </p>
-          <p className="text-center font-mono text-[11px] sm:text-end">
-            {dict.footer.staticExportReady}
           </p>
         </div>
       </div>

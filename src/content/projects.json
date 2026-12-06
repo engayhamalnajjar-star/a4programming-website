@@ -113,7 +113,7 @@
         "tr": "LAMMA, davetli yönetimini ve etkinlik girişlerini dijitalleştirerek organizasyon süreçlerini kolaylaştırır. Flutter ve Firebase altyapısıyla etkinlik oluşturma, kişiselleştirilmiş dijital davetiye gönderimi ve QR kod ile giriş doğrulama iş akışları sunar."
       },
       "category": "mobile",
-      "status": "development",
+      "status": "published",
       "contributionType": "personal",
       "companyName": "A4Programming",
       "myRole": {
@@ -122,12 +122,13 @@
         "tr": "Baş Yazılım Mühendisi — Uçtan Uca Mimari ve Tam Geliştirme"
       },
       "statusLabel": {
-        "ar": "قيد التطوير",
-        "en": "In Development",
-        "tr": "Geliştirme Aşamasında"
+        "ar": "تطبيق هاتف منشور على Google Play",
+        "en": "Published Mobile Application",
+        "tr": "Yayınlanmış Mobil Uygulama"
       },
-      "isPublishedApp": false,
+      "isPublishedApp": true,
       "featured": true,
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.a4programming.lamma_app",
       "technologies": [
         "Flutter",
         "Dart",
@@ -137,15 +138,15 @@
       ],
       "platforms": {
         "ar": [
-          "أندرويد (قيد التطوير)",
+          "أندرويد (Google Play)",
           "App Store (قيد التطوير)"
         ],
         "en": [
-          "Android (In Development)",
+          "Android (Google Play)",
           "App Store (In Development)"
         ],
         "tr": [
-          "Android (Geliştirme Aşamasında)",
+          "Android (Google Play)",
           "App Store (Geliştirme Aşamasında)"
         ]
       },
@@ -172,9 +173,9 @@
         "tr": "Durum senkronizasyonu, davetiye doğrulama ve hızlı QR tarama için Flutter ve Firebase servisleriyle tasarlandı."
       },
       "imagePlaceholderLabel": {
-        "ar": "معاينة واجهة تطبيق LAMMA (قيد التطوير)",
-        "en": "LAMMA App Interface Preview (In Development)",
-        "tr": "LAMMA Uygulama Arayüz Önizlemesi (Geliştirme Aşamasında)"
+        "ar": "معاينة واجهة تطبيق LAMMA",
+        "en": "LAMMA App Interface Preview",
+        "tr": "LAMMA Uygulama Arayüz Önizlemesi"
       },
       "assetPath": "/assets/lamma_logo.png"
     },
