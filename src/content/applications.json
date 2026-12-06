@@ -82,6 +82,12 @@
       },
       "iconPlaceholder": "LM",
       "iconAssetPath": "/assets/lamma_logo1.png",
+      "screenshots": [
+        "/assets/Screenshot_1796386279.png",
+        "/assets/Screenshot_1796386310.png",
+        "/assets/Screenshot_1796386319.png",
+        "/assets/Screenshot_1796386331.png"
+      ],
       "screenshotPlaceholders": {
         "ar": [
           "شاشة إدارة المناسبات (عنصر نائب)",
