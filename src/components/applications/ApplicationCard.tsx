@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect, useMemo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   ExternalLink,
@@ -11,9 +11,29 @@ import {
   Layers,
   Sparkles,
   Building2,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
 import { PublishedApplication } from "@/types";
 import { useLocale } from "@/i18n/LocaleContext";
+
+const screenSlideVariants = {
+  enter: (direction: number) => ({
+    x: direction >= 0 ? "18%" : "-18%",
+    opacity: 0,
+    scale: 0.96,
+  }),
+  center: {
+    x: "0%",
+    opacity: 1,
+    scale: 1,
+  },
+  exit: (direction: number) => ({
+    x: direction >= 0 ? "-18%" : "18%",
+    opacity: 0,
+    scale: 0.96,
+  }),
+};
 
 export function ApplicationCard({
   app,
@@ -23,15 +43,62 @@ export function ApplicationCard({
   compact?: boolean;
 }) {
   const { locale, dict } = useLocale();
-  const [activeScreenIdx, setActiveScreenIdx] = useState(0);
+  const [[activeScreenIdx, slideDirection], setScreenState] = useState<
+    [number, number]
+  >([0, 1]);
   const [iconFailed, setIconFailed] = useState(false);
+  const [loadedScreenshots, setLoadedScreenshots] = useState<
+    Record<string, boolean>
+  >({});
   const screens = app.screenshotPlaceholders[locale];
-  const uploadedScreenshots = (app.screenshots ?? []).filter(Boolean);
+  const uploadedScreenshots = useMemo(
+    () => (app.screenshots ?? []).filter(Boolean),
+    [app.screenshots]
+  );
   const hasRealScreenshots = uploadedScreenshots.length > 0;
   const totalScreens = hasRealScreenshots
     ? uploadedScreenshots.length
     : screens.length;
   const safeScreenIdx = Math.min(activeScreenIdx, Math.max(totalScreens - 1, 0));
+  const activeScreenshotSrc = hasRealScreenshots
+    ? uploadedScreenshots[safeScreenIdx]
+    : "";
+  const isCurrentScreenshotLoaded = Boolean(
+    activeScreenshotSrc && loadedScreenshots[activeScreenshotSrc]
+  );
+
+  useEffect(() => {
+    if (!hasRealScreenshots || typeof window === "undefined") return;
+    let cancelled = false;
+
+    uploadedScreenshots.forEach((src) => {
+      const img = new window.Image();
+      const markLoaded = () => {
+        if (!cancelled) {
+          setLoadedScreenshots((prev) =>
+            prev[src] ? prev : { ...prev, [src]: true }
+          );
+        }
+      };
+      img.onload = markLoaded;
+      img.src = src;
+      if (img.complete) {
+        markLoaded();
+      }
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [hasRealScreenshots, uploadedScreenshots]);
+
+  const selectScreen = (nextIdx: number, explicitDir?: number) => {
+    if (totalScreens <= 1) return;
+    const bounded = ((nextIdx % totalScreens) + totalScreens) % totalScreens;
+    if (bounded === safeScreenIdx) return;
+    const dir = explicitDir ?? (bounded > safeScreenIdx ? 1 : -1);
+    setScreenState([bounded, dir]);
+  };
   const hasRealIcon = Boolean(
     app.iconAssetPath &&
     !app.iconAssetPath.endsWith("-icon.svg") &&
@@ -261,19 +328,78 @@ export function ApplicationCard({
 
               {/* Screen Display Area */}
               {hasRealScreenshots ? (
-                <div className="relative w-full overflow-hidden rounded-[2.15rem] border border-white/10 bg-[#050914]">
-                  <AnimatePresence mode="wait">
+                <div
+                  dir="ltr"
+                  className="relative aspect-[9/19] w-full overflow-hidden rounded-[2.15rem] border border-white/10 bg-[#050914]"
+                >
+                  {/* Smooth shimmer placeholder while an uncached screenshot is loading */}
+                  {!isCurrentScreenshotLoaded && (
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center bg-gradient-to-br from-[#0a1428] via-[#050914] to-[#0d1c38]"
+                    >
+                      <div className="h-9 w-9 animate-spin rounded-full border-2 border-[#16D9FF]/25 border-t-[#16D9FF]" />
+                    </div>
+                  )}
+
+                  <AnimatePresence initial={false} custom={slideDirection}>
                     <motion.img
-                      key={uploadedScreenshots[safeScreenIdx]}
-                      src={uploadedScreenshots[safeScreenIdx]}
+                      key={activeScreenshotSrc}
+                      src={activeScreenshotSrc}
                       alt={`${app.name[locale]} screenshot ${safeScreenIdx + 1}`}
-                      initial={{ opacity: 0, scale: 1.01 }}
-                      animate={{ opacity: 1, scale: 1 }}
-                      exit={{ opacity: 0, scale: 0.99 }}
-                      transition={{ duration: 0.25 }}
-                      className="block h-auto max-h-[540px] w-full bg-[#050914] object-contain"
+                      custom={slideDirection}
+                      variants={screenSlideVariants}
+                      initial="enter"
+                      animate="center"
+                      exit="exit"
+                      transition={{
+                        x: { duration: 0.36, ease: [0.22, 1, 0.36, 1] },
+                        opacity: { duration: 0.28, ease: "easeOut" },
+                        scale: { duration: 0.36, ease: [0.22, 1, 0.36, 1] },
+                      }}
+                      drag={totalScreens > 1 ? "x" : false}
+                      dragConstraints={{ left: 0, right: 0 }}
+                      dragElastic={0.2}
+                      onDragEnd={(_, info) => {
+                        if (info.offset.x < -45 || info.velocity.x < -300) {
+                          selectScreen(safeScreenIdx + 1, 1);
+                        } else if (info.offset.x > 45 || info.velocity.x > 300) {
+                          selectScreen(safeScreenIdx - 1, -1);
+                        }
+                      }}
+                      onLoad={() =>
+                        setLoadedScreenshots((prev) =>
+                          prev[activeScreenshotSrc]
+                            ? prev
+                            : { ...prev, [activeScreenshotSrc]: true }
+                        )
+                      }
+                      className="absolute inset-0 h-full w-full cursor-grab select-none bg-[#050914] object-contain active:cursor-grabbing"
+                      draggable={false}
                     />
                   </AnimatePresence>
+
+                  {/* Subtle Prev / Next Overlay Controls */}
+                  {totalScreens > 1 && (
+                    <>
+                      <button
+                        type="button"
+                        onClick={() => selectScreen(safeScreenIdx - 1, -1)}
+                        aria-label="Previous screenshot"
+                        className="absolute start-2 top-1/2 z-20 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-[#050914]/70 text-[#DCE3EC] opacity-80 backdrop-blur-md transition-all hover:border-[#16D9FF]/60 hover:bg-[#087CFF]/30 hover:text-white hover:opacity-100"
+                      >
+                        <ChevronLeft className="h-4 w-4" />
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => selectScreen(safeScreenIdx + 1, 1)}
+                        aria-label="Next screenshot"
+                        className="absolute end-2 top-1/2 z-20 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-[#050914]/70 text-[#DCE3EC] opacity-80 backdrop-blur-md transition-all hover:border-[#16D9FF]/60 hover:bg-[#087CFF]/30 hover:text-white hover:opacity-100"
+                      >
+                        <ChevronRight className="h-4 w-4" />
+                      </button>
+                    </>
+                  )}
                 </div>
               ) : (
                 <div className="relative flex aspect-[9/19] w-full flex-col justify-between overflow-hidden rounded-[2.15rem] border border-white/10 bg-[#050914] p-4">
@@ -348,10 +474,10 @@ export function ApplicationCard({
                   <button
                     key={idx}
                     type="button"
-                    onClick={() => setActiveScreenIdx(idx)}
+                    onClick={() => selectScreen(idx)}
                     className={`min-w-[3.25rem] flex-1 rounded-lg py-1.5 font-mono text-[10px] font-bold transition-all ${
                       safeScreenIdx === idx
-                        ? "border border-[#16D9FF]/60 bg-[#087CFF]/25 text-[#16D9FF]"
+                        ? "border border-[#16D9FF]/60 bg-[#087CFF]/25 text-[#16D9FF] shadow-[0_0_16px_-4px_rgba(22,217,255,0.45)]"
                         : "border border-white/10 bg-white/5 text-muted-token hover:text-white"
                     }`}
                   >
