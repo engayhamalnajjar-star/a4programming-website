@@ -279,6 +279,11 @@
       },
       "iconPlaceholder": "SC",
       "iconAssetPath": "/assets/Syrian Currency Converter.JPG",
+      "screenshots": [
+        "/assets/Screenshot_1796805917.png",
+        "/assets/Screenshot_1796805923.png",
+        "/assets/Screenshot_1796805954.png"
+      ],
       "screenshotPlaceholders": {
         "ar": [
           "حاسبة تحويل العملات (عنصر نائب)",
