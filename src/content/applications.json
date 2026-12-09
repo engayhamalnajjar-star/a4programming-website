@@ -583,6 +583,13 @@
       },
       "iconPlaceholder": "TK",
       "iconAssetPath": "/assets/TKKRAM.JPG",
+      "screenshots": [
+        "/assets/Screenshot_1796808499.png",
+        "/assets/Screenshot_1796808641.png",
+        "/assets/Screenshot_1796808649.png",
+        "/assets/Screenshot_1796808654.png",
+        "/assets/Screenshot_1796808689.png"
+      ],
       "screenshotPlaceholders": {
         "ar": [
           "الشاشة الرئيسية لطلبات ومبادرات المساعدة (عنصر نائب)",
