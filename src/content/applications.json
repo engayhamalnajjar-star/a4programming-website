@@ -382,6 +382,14 @@
       },
       "iconPlaceholder": "LM",
       "iconAssetPath": "/assets/Learning With Mayyar.JPG",
+      "screenshots": [
+        "/assets/Screenshot_1796806289.png",
+        "/assets/Screenshot_1796806308.png",
+        "/assets/Screenshot_1796806315.png",
+        "/assets/Screenshot_1796806326.png",
+        "/assets/Screenshot_1796806344.png",
+        "/assets/Screenshot_1796806354.png"
+      ],
       "screenshotPlaceholders": {
         "ar": [
           "الشاشة الرئيسية للأقسام التعليمية (عنصر نائب)",
