@@ -483,6 +483,13 @@
       },
       "iconPlaceholder": "MQ",
       "iconAssetPath": "/assets/MOQAWALATY.JPG",
+      "screenshots": [
+        "/assets/Screenshot_1796806914.png",
+        "/assets/Screenshot_1796806959.png",
+        "/assets/Screenshot_1796807008.png",
+        "/assets/Screenshot_1796806994.png",
+        "/assets/Screenshot_1796806972.png"
+      ],
       "screenshotPlaceholders": {
         "ar": [
           "لوحة إدارة المشاريع الإنشائية (عنصر نائب)",
