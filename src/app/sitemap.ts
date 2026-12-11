@@ -17,10 +17,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/contact",
   ];
 
+  const now = new Date();
   const entries: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
-      lastModified: new Date("2026-11-16"),
+      lastModified: now,
       changeFrequency: "weekly",
       priority: 1.0,
     },
@@ -30,7 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const route of staticRoutes) {
       entries.push({
         url: `${baseUrl}/${locale}${route}`,
-        lastModified: new Date("2026-11-16"),
+        lastModified: now,
         changeFrequency: route === "" ? "weekly" : "monthly",
         priority: route === "" ? 1.0 : 0.8,
       });

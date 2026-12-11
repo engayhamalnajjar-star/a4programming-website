@@ -47,10 +47,16 @@ export function createPageMetadata({
   const cleanPath = path.startsWith("/") ? path : path ? `/${path}` : "";
   const canonicalUrl = `${siteConfig.siteUrl}/${locale}${cleanPath}`;
 
+  const ogImageUrl = `${siteConfig.siteUrl}/assets/brand/hero-3d-sculpture.jpg`;
+
   return {
     title,
     description,
     metadataBase: new URL(siteConfig.siteUrl),
+    robots: {
+      index: true,
+      follow: true,
+    },
     alternates: {
       canonical: canonicalUrl,
       languages: {
@@ -67,11 +73,20 @@ export function createPageMetadata({
       siteName: siteConfig.brandName,
       locale: ogLocaleMap[locale],
       type: "website",
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: siteConfig.brandName,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: [ogImageUrl],
     },
   };
 }

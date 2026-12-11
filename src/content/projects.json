@@ -39,7 +39,7 @@
       },
       "isPublishedApp": true,
       "featured": true,
-      "liveUrl": "https://qrstudiosite.a4programming-dev.workers.dev/",
+      "liveUrl": "https://qrstudio.a4programming.com",
       "technologies": [
         "Next.js",
         "TypeScript",

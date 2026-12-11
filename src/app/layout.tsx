@@ -7,6 +7,7 @@ import {
 import "./globals.css";
 import { ThemeProvider } from "@/components/layout/ThemeProvider";
 import { createPageMetadata } from "@/lib/seo";
+import { siteConfig } from "@/data/site";
 
 const ibmArabic = IBM_Plex_Sans_Arabic({
   variable: "--font-ibm-arabic",
@@ -39,6 +40,30 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const organizationJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        name: siteConfig.brandName,
+        url: siteConfig.siteUrl,
+        logo: `${siteConfig.siteUrl}${siteConfig.assetsGuide.logoPath}`,
+        email: siteConfig.contact.emailPlaceholder,
+        sameAs: [
+          siteConfig.contact.linkedinUrlPlaceholder,
+          siteConfig.googlePlayDeveloperUrl,
+          "https://qrstudio.a4programming.com",
+        ].filter(Boolean),
+      },
+      {
+        "@type": "WebSite",
+        name: siteConfig.brandName,
+        url: siteConfig.siteUrl,
+        inLanguage: ["ar", "en", "tr"],
+      },
+    ],
+  };
+
   return (
     <html
       lang="ar"
@@ -48,6 +73,10 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col" suppressHydrationWarning>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
         <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>
