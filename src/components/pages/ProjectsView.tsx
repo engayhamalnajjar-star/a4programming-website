@@ -15,6 +15,7 @@ export function ProjectsView() {
 
   const categoryTabs: { key: "all" | ProjectCategory; label: string }[] = [
     { key: "all", label: dict.projectsPage.filterAll },
+    { key: "web", label: dict.projectsPage.filterWeb },
     { key: "mobile", label: dict.projectsPage.filterMobile },
     { key: "business", label: dict.projectsPage.filterBusiness },
     { key: "desktop", label: dict.projectsPage.filterDesktop },

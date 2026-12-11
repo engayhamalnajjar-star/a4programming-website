@@ -17,11 +17,13 @@ import {
   BookOpen,
   Users,
   Compass,
+  Globe,
 } from "lucide-react";
 import { ProjectItem } from "@/types";
 import { useLocale } from "@/i18n/LocaleContext";
 
 const categoryIconMap = {
+  web: Globe,
   mobile: Smartphone,
   desktop: Monitor,
   business: Building2,
@@ -44,6 +46,13 @@ function ProjectArtCanvas({ project }: { project: ProjectItem }) {
   // Domain-specific centerpiece icon & schematic code
   const getDomainVisual = () => {
     switch (project.id) {
+      case "qrstudio":
+        return {
+          icon: QrCode,
+          code: "QR.STUDIO // EDGE-D1",
+          accent: "from-[#4F46E5] to-[#16D9FF]",
+          ringLabel: "DYNAMIC QR MANAGEMENT PLATFORM",
+        };
       case "bestrate-beatrate":
         return {
           icon: ShieldCheck,
@@ -427,17 +436,32 @@ export function ProjectCard({
               ))}
             </div>
 
-            {project.isPublishedApp && project.googlePlayUrl && (
-              <a
-                href={project.googlePlayUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-electric inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-xs font-bold"
-              >
-                <span>{dict.projectsPage.viewOnPlayStore}</span>
-                <ExternalLink className="h-3.5 w-3.5" />
-              </a>
-            )}
+            <div className="flex flex-wrap items-center gap-2.5">
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-electric inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-xs font-bold"
+                >
+                  <Globe className="h-3.5 w-3.5" />
+                  <span>{dict.projectsPage.visitWebsite}</span>
+                  <ExternalLink className="h-3.5 w-3.5" />
+                </a>
+              )}
+
+              {project.isPublishedApp && project.googlePlayUrl && (
+                <a
+                  href={project.googlePlayUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-electric inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-xs font-bold"
+                >
+                  <span>{dict.projectsPage.viewOnPlayStore}</span>
+                  <ExternalLink className="h-3.5 w-3.5" />
+                </a>
+              )}
+            </div>
           </div>
         </div>
       </div>

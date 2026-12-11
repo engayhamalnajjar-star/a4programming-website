@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="qrs-bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="qrs-accent" x1="36" y1="36" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A5F3FC" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded app tile -->
+  <rect width="64" height="64" rx="16" fill="url(#qrs-bg)" />
+
+  <!-- Top-left finder -->
+  <rect x="12" y="12" width="16" height="16" rx="4" stroke="#FFFFFF" stroke-width="3.2" />
+  <rect x="17.5" y="17.5" width="5" height="5" rx="1.5" fill="#FFFFFF" />
+
+  <!-- Top-right finder -->
+  <rect x="36" y="12" width="16" height="16" rx="4" stroke="#FFFFFF" stroke-width="3.2" />
+  <rect x="41.5" y="17.5" width="5" height="5" rx="1.5" fill="#FFFFFF" />
+
+  <!-- Bottom-left finder -->
+  <rect x="12" y="36" width="16" height="16" rx="4" stroke="#FFFFFF" stroke-width="3.2" />
+  <rect x="17.5" y="41.5" width="5" height="5" rx="1.5" fill="#FFFFFF" />
+
+  <!-- Bottom-right dynamic QR pattern + spark accent -->
+  <rect x="35" y="35" width="6" height="6" rx="1.8" fill="url(#qrs-accent)" />
+  <rect x="45" y="35" width="7" height="7" rx="2" fill="#FFFFFF" />
+  <rect x="35" y="45" width="7" height="7" rx="2" fill="#FFFFFF" />
+  <rect x="46" y="46" width="6" height="6" rx="1.8" fill="url(#qrs-accent)" />
+</svg>

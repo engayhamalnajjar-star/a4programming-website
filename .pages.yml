@@ -125,7 +125,7 @@ content:
             label: Category
             type: select
             options:
-              values: [mobile, desktop, business, experimental]
+              values: [web, mobile, desktop, business, experimental]
           - name: status
             label: Status
             type: select
@@ -154,6 +154,7 @@ content:
           - { name: isPublishedApp, label: Is Published App?, type: boolean }
           - { name: featured, label: Featured on Home?, type: boolean }
           - { name: googlePlayUrl, label: Google Play URL, type: string }
+          - { name: liveUrl, label: Live Website URL, type: string }
           - { name: technologies, label: Technologies, type: string, list: true }
           - name: platforms
             label: Platforms (AR / EN / TR)
@@ -255,6 +256,7 @@ content:
               - { name: en, label: English, type: string }
               - { name: tr, label: Turkish, type: string }
           - { name: googlePlayUrl, label: Google Play URL, type: string }
+          - { name: liveUrl, label: Live Website URL, type: string }
           - { name: isDirectStoreListing, label: Direct Store Listing?, type: boolean }
           - { name: platforms, label: Platforms, type: string, list: true }
           - { name: technologies, label: Technologies, type: string, list: true }

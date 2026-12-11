@@ -1,6 +1,103 @@
 {
   "items": [
     {
+      "id": "qrstudio",
+      "slug": "qrstudio-qr-management-platform",
+      "title": {
+        "ar": "QRStudio",
+        "en": "QRStudio",
+        "tr": "QRStudio"
+      },
+      "subtitle": {
+        "ar": "منصة متكاملة لإنشاء وإدارة رموز QR الثابتة والديناميكية",
+        "en": "Full-Stack Static & Dynamic QR Code Generator and Management Platform",
+        "tr": "Statik ve Dinamik QR Kod Oluşturma ve Yönetim Platformu"
+      },
+      "summary": {
+        "ar": "منصة ويب متكاملة مبنية بـ Next.js وCloudflare Workers وD1 لإنشاء رموز QR ثابتة وديناميكية، تخصيص الألوان والشعار، تتبع عمليات المسح بالوقت الفعلي، وإدارتها من لوحة تحكم مخصصة.",
+        "en": "A full-stack web platform built with Next.js, Cloudflare Workers, and D1 for generating static and dynamic QR codes with custom branding, real-time scan analytics, and a customer management dashboard.",
+        "tr": "Next.js, Cloudflare Workers ve D1 ile geliştirilen; özel marka tasarımlı statik/dinamik QR kod oluşturma, gerçek zamanlı tarama takibi ve müşteri yönetim paneli sunan web platformu."
+      },
+      "description": {
+        "ar": "منصة QRStudio من تطوير A4Programming تتيح للأفراد والشركات إنشاء رموز QR ثابتة (تعمل بدون إنترنت للأبد) أو ديناميكية عبر روابط مختصرة قابلة لتعديل الوجهة بعد الطباعة مع إيقاف/تفعيل مؤقت وتتبع فوري لعدد وسجلات المسح. تدعم المنصة 7 أنواع محتوى (روابط المواقع، النصوص، واتساب، الاتصال الهاتفي، البريد الإلكتروني، شبكات Wi-Fi، وبطاقات الاتصال vCard)، مع تخصيص كامل للألوان وإضافة شعار في المنتصف وتصدير عالي الدقة بصيغتي PNG وSVG.",
+        "en": "Developed by A4Programming, QRStudio empowers individuals and businesses to create static QR codes (working offline forever) and dynamic QR codes powered by short redirect links whose destinations can be updated after printing, paused or resumed anytime, and tracked with real-time scan logs. It supports 7 content types (Website URL, Plain Text, WhatsApp, Phone Call, Email, Wi-Fi Network, and vCard), custom color palettes, center logo embedding, HD PNG & Vector SVG export, and a full authenticated customer dashboard.",
+        "tr": "A4Programming tarafından geliştirilen QRStudio, bireylerin ve işletmelerin hem statik (çevrimdışı kalıcı) hem de baskı sonrasında hedefi güncellenebilen, duraklatılıp yeniden etkinleştirilebilen ve gerçek zamanlı tarama istatistikleri sunan dinamik QR kodlar oluşturmasını sağlar. 7 farklı içerik türünü (Web URL, Metin, WhatsApp, Telefon, E-posta, Wi-Fi, vCard), özel renk ve logo eklemeyi, HD PNG / Vektör SVG dışa aktarımını ve güvenli müşteri panelini destekler."
+      },
+      "category": "web",
+      "status": "published",
+      "contributionType": "personal",
+      "companyName": "A4Programming",
+      "myRole": {
+        "ar": "المطوّر الرئيسي — التصميم المعماري والتطوير الكامل للمنصة (Full-Stack & Edge)",
+        "en": "Lead Engineer — End-to-End Full-Stack & Edge Architecture",
+        "tr": "Baş Geliştirici — Uçtan Uca Full-Stack ve Edge Mimarisi"
+      },
+      "statusLabel": {
+        "ar": "منصة ويب منشورة ومباشرة",
+        "en": "Live Production Web Platform",
+        "tr": "Yayında Canlı Web Platformu"
+      },
+      "isPublishedApp": true,
+      "featured": true,
+      "liveUrl": "https://qrstudiosite.a4programming-dev.workers.dev/",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Prisma",
+        "Cloudflare Workers",
+        "Cloudflare D1"
+      ],
+      "platforms": {
+        "ar": [
+          "منصة ويب (Web Platform)",
+          "حسابات عملاء ولوحة تحكم",
+          "استضافة Edge على Cloudflare"
+        ],
+        "en": [
+          "Web Platform",
+          "Customer Dashboard",
+          "Cloudflare Edge Runtime"
+        ],
+        "tr": [
+          "Web Platformu",
+          "Müşteri Yönetim Paneli",
+          "Cloudflare Edge Altyapısı"
+        ]
+      },
+      "highlights": {
+        "ar": [
+          "إنشاء رموز QR ثابتة وديناميكية مع إمكانية تعديل الرابط وإيقاف/تفعيل الرمز بعد الطباعة",
+          "دعم 7 أنواع محتوى: روابط، نصوص، واتساب، اتصال، بريد، Wi-Fi، وبطاقات اتصال vCard",
+          "تخصيص الألوان وإضافة شعار في المنتصف مع تصدير فوري بصيغتي HD PNG وVector SVG",
+          "لوحة تحكم آمنة للعملاء (JWT HttpOnly) مع البحث والفلترة وتتبع سجلات المسح بالوقت الفعلي"
+        ],
+        "en": [
+          "Static & dynamic QR code generation with post-print destination editing and pause/resume controls",
+          "7 content types supported: URL, Plain Text, WhatsApp, Phone, Email, Wi-Fi, and vCard",
+          "Custom colors, presets, center logo upload (High error correction), and HD PNG / Vector SVG export",
+          "Secure customer dashboard (HttpOnly JWT auth) with search, filtering, and real-time scan activity logs"
+        ],
+        "tr": [
+          "Baskı sonrası hedef düzenleme ve duraklatma özellikli statik ve dinamik QR kod üretimi",
+          "7 içerik türü desteği: URL, Metin, WhatsApp, Telefon, E-posta, Wi-Fi ve vCard",
+          "Özel renkler, orta logo yükleme ve HD PNG / Vektör SVG dışa aktarım",
+          "Arama, filtreleme ve gerçek zamanlı tarama kayıtları sunan güvenli müşteri paneli"
+        ]
+      },
+      "architectureNotes": {
+        "ar": "مبنية باستخدام Next.js App Router وOpenNext على Cloudflare Workers مع قاعدة بيانات Cloudflare D1 عبر Prisma، ونظام مصادقة JWT آمن عبر ملفات تعريف HttpOnly وموجه سريع للروابط المختصرة (/r/[shortCode]).",
+        "en": "Built with Next.js App Router deployed via OpenNext on Cloudflare Workers, backed by Cloudflare D1 through Prisma ORM, HttpOnly JWT authentication, and low-latency edge redirect tracking (/r/[shortCode]).",
+        "tr": "Next.js App Router ve OpenNext ile Cloudflare Workers üzerinde çalışan, Prisma ORM üzerinden Cloudflare D1 veritabanına bağlı, HttpOnly JWT kimlik doğrulamalı ve düşük gecikmeli yönlendirme (/r/[shortCode]) mimarisi."
+      },
+      "imagePlaceholderLabel": {
+        "ar": "شعار وهوية منصة QRStudio",
+        "en": "QRStudio Platform Identity",
+        "tr": "QRStudio Platform Kimliği"
+      },
+      "assetPath": "/assets/qrstudio-logo.svg"
+    },
+    {
       "id": "bestrate-beatrate",
       "slug": "bestrate-financial-solution",
       "title": {

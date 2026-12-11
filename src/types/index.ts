@@ -13,6 +13,7 @@ export type LocalizedStringArray = {
 };
 
 export type ProjectCategory =
+  | "web"
   | "mobile"
   | "desktop"
   | "business"
@@ -42,6 +43,7 @@ export interface ProjectItem {
   architectureNotes: LocalizedString;
   featured: boolean;
   googlePlayUrl?: string;
+  liveUrl?: string;
   imagePlaceholderLabel: LocalizedString;
   assetPath?: string;
 }

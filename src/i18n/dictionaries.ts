@@ -139,6 +139,7 @@ export const dictionaries = {
       subtitle:
         "توثيق للمشاريع المنفذة عبر قطاعات متعددة، مع توضيح شفاف لحالة كل مشروع والتمييز بين التطبيقات المنشورة على المتجر ومشاريع الأنظمة والتطوير.",
       filterAll: "جميع المشاريع",
+      filterWeb: "مواقع وتطبيقات الويب",
       filterMobile: "تطبيقات الهواتف",
       filterDesktop: "برامج سطح المكتب",
       filterBusiness: "حلول الأعمال والأنظمة",
@@ -152,6 +153,7 @@ export const dictionaries = {
       highlightsLabel: "أبرز الخصائص",
       architectureLabel: "ملاحظات معمارية",
       viewOnPlayStore: "عرض عبر Google Play",
+      visitWebsite: "زيارة الموقع المباشر",
       transparencyNotice:
         "ملاحظة شفافية: يتم التمييز بوضوح بين التطبيقات المنشورة حالياً على متجر Google Play وبين مشاريع الأنظمة الخاصة أو المشاريع قيد التطوير. تُستخدم عناصر معاينة محايدة للمشاريع التي لم تُرفق لقطات شاشاتها الرسمية بعد.",
     },
@@ -401,6 +403,7 @@ export const dictionaries = {
       subtitle:
         "A curated portfolio of mobile applications and software solutions, clearly distinguishing between published Google Play applications and private or development systems.",
       filterAll: "All Projects",
+      filterWeb: "Web Platforms",
       filterMobile: "Mobile Applications",
       filterDesktop: "Desktop Software",
       filterBusiness: "Business Solutions",
@@ -414,6 +417,7 @@ export const dictionaries = {
       highlightsLabel: "Key Capabilities",
       architectureLabel: "Architecture Notes",
       viewOnPlayStore: "View via Google Play",
+      visitWebsite: "Visit Live Website",
       transparencyNotice:
         "Transparency Note: Published mobile applications are clearly distinguished from private enterprise systems and ongoing development projects. Neutral architectural placeholders are displayed where official screenshots have not yet been supplied.",
     },
@@ -663,6 +667,7 @@ export const dictionaries = {
       subtitle:
         "Google Play'de yayınlanan mobil uygulamalar ile özel iş sistemleri ve geliştirme projelerini şeffaf bir şekilde ayıran proje portföyü.",
       filterAll: "Tüm Projeler",
+      filterWeb: "Web Platformları",
       filterMobile: "Mobil Uygulamalar",
       filterDesktop: "Masaüstü Yazılımları",
       filterBusiness: "İş Çözümleri",
@@ -676,6 +681,7 @@ export const dictionaries = {
       highlightsLabel: "Öne Çıkan Özellikler",
       architectureLabel: "Mimari Notlar",
       viewOnPlayStore: "Google Play'de Görüntüle",
+      visitWebsite: "Canlı Siteyi Ziyaret Et",
       transparencyNotice:
         "Şeffaflık Notu: Google Play'de yayınlanmış uygulamalar ile özel kurumsal sistemler veya geliştirme aşamasındaki projeler açıkça ayrılmıştır. Resmi ekran görüntüleri henüz eklenmeyen projelerde nötr mimari önizlemeler kullanılmıştır.",
     },
