@@ -140,10 +140,14 @@ export interface SiteConfig {
   contact: {
     emailPlaceholder: string;
     isEmailConfigured: boolean;
+    phone?: string;
+    isPhoneConfigured?: boolean;
     githubUrlPlaceholder: string;
     isGithubConfigured: boolean;
     linkedinUrlPlaceholder: string;
     isLinkedinConfigured: boolean;
+    instagramUrl?: string;
+    isInstagramConfigured?: boolean;
     locationLabel: LocalizedString;
     availabilityLabel: LocalizedString;
   };

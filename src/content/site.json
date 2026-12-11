@@ -22,10 +22,14 @@
   "contact": {
     "emailPlaceholder": "a.04.programming@gmail.com",
     "isEmailConfigured": true,
+    "phone": "+905524293924",
+    "isPhoneConfigured": true,
     "githubUrlPlaceholder": "",
     "isGithubConfigured": false,
     "linkedinUrlPlaceholder": "https://www.linkedin.com/in/ayham-alnajjar-11731a102",
     "isLinkedinConfigured": true,
+    "instagramUrl": "https://www.instagram.com/a4programming",
+    "isInstagramConfigured": true,
     "locationLabel": {
       "ar": "العمل عن بُعد والتعاون التقني الدولي",
       "en": "Remote Engineering & Global Technical Collaboration",

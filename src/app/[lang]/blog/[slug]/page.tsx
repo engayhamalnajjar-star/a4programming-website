@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { isValidLocale } from "@/i18n/dictionaries";
 import { createPageMetadata } from "@/lib/seo";
 import { blogArticlesData } from "@/data/blog";
+import { siteConfig } from "@/data/site";
 import { BlogArticleView } from "@/components/pages/BlogArticleView";
 import { Locale } from "@/types";
 
@@ -37,6 +38,7 @@ export async function generateMetadata({
     path: `/blog/${article.slug}`,
     customTitle: `${article.title[locale]} | A4Programming`,
     customDescription: article.excerpt[locale],
+    customKeywords: article.seoKeywords[locale],
   });
 }
 
@@ -45,12 +47,41 @@ export default async function LocalizedBlogArticlePage({
 }: {
   params: Promise<{ lang: string; slug: string }>;
 }) {
-  const { slug } = await params;
+  const { lang, slug } = await params;
+  const locale: Locale = isValidLocale(lang) ? lang : "ar";
   const article = blogArticlesData.find((a) => a.slug === slug);
 
   if (!article) {
     notFound();
   }
 
-  return <BlogArticleView article={article} />;
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: article.title[locale],
+    description: article.excerpt[locale],
+    inLanguage: locale,
+    datePublished: article.publishedAt,
+    author: {
+      "@type": "Person",
+      name: "Ayham Alnajjar",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: siteConfig.brandName,
+      url: siteConfig.siteUrl,
+    },
+    mainEntityOfPage: `${siteConfig.siteUrl}/${locale}/blog/${article.slug}`,
+    keywords: article.seoKeywords[locale].join(", "),
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
+      <BlogArticleView article={article} />
+    </>
+  );
 }

@@ -49,8 +49,23 @@ export default function RootLayout({
         url: siteConfig.siteUrl,
         logo: `${siteConfig.siteUrl}${siteConfig.assetsGuide.logoPath}`,
         email: siteConfig.contact.emailPlaceholder,
+        telephone: siteConfig.contact.phone,
+        founder: {
+          "@type": "Person",
+          name: "Ayham Alnajjar",
+        },
+        contactPoint: [
+          {
+            "@type": "ContactPoint",
+            telephone: siteConfig.contact.phone,
+            email: siteConfig.contact.emailPlaceholder,
+            contactType: "customer service",
+            availableLanguage: ["Arabic", "English", "Turkish"],
+          },
+        ],
         sameAs: [
           siteConfig.contact.linkedinUrlPlaceholder,
+          siteConfig.contact.instagramUrl,
           siteConfig.googlePlayDeveloperUrl,
           "https://qrstudio.a4programming.com",
         ].filter(Boolean),

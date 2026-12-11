@@ -235,6 +235,8 @@ export const dictionaries = {
       configNote:
         "يتم التحكم بجميع روابط التواصل أدناه من ملف الإعدادات الموحد src/data/site.ts. تم وضع عناصر نائبة واضحة لحين إضافة بيانات الاتصال النهائية.",
       emailLabel: "البريد الإلكتروني المهني",
+      phoneLabel: "رقم الهاتف / واتساب",
+      instagramLabel: "حساب إنستغرام (Instagram)",
       githubLabel: "حساب GitHub",
       linkedinLabel: "حساب LinkedIn",
       googlePlayLabel: "حساب المطور على Google Play (رسمي ومفعل)",
@@ -499,6 +501,8 @@ export const dictionaries = {
       configNote:
         "All contact links and social profiles are centrally configured in src/data/site.ts. Unconfigured links are transparently marked as placeholders.",
       emailLabel: "Professional Email",
+      phoneLabel: "Phone / WhatsApp",
+      instagramLabel: "Instagram Profile",
       githubLabel: "GitHub Profile",
       linkedinLabel: "LinkedIn Profile",
       googlePlayLabel: "Google Play Developer Profile (Official)",
@@ -763,6 +767,8 @@ export const dictionaries = {
       configNote:
         "Tüm iletişim bağlantıları tek bir yapılandırma dosyasından (src/data/site.ts) yönetilmektedir. Henüz tanımlanmamış bağlantılar yer tutucu olarak işaretlenmiştir.",
       emailLabel: "Kurumsal E-posta",
+      phoneLabel: "Telefon / WhatsApp",
+      instagramLabel: "Instagram Profili",
       githubLabel: "GitHub Profili",
       linkedinLabel: "LinkedIn Profili",
       googlePlayLabel: "Google Play Geliştirici Profili (Resmi)",

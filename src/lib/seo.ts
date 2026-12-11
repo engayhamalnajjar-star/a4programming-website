@@ -9,12 +9,55 @@ const ogLocaleMap: Record<Locale, string> = {
   tr: "tr_TR",
 };
 
+const defaultKeywords: Record<Locale, string[]> = {
+  ar: [
+    "A4Programming",
+    "هندسة البرمجيات",
+    "تطوير مواقع الويب",
+    "تطوير تطبيقات الموبايل",
+    "تطوير تطبيقات Flutter",
+    "برمجة C# و .NET",
+    "ASP.NET Core",
+    "SQL Server",
+    "Next.js",
+    "QRStudio",
+    "أيهم النجار",
+    "شركة برمجة",
+  ],
+  en: [
+    "A4Programming",
+    "Software Engineering",
+    "Web Development",
+    "Mobile App Development",
+    "Flutter Developer",
+    "ASP.NET Core",
+    "C# .NET Developer",
+    "SQL Server",
+    "Next.js",
+    "QRStudio",
+    "Ayham Alnajjar",
+  ],
+  tr: [
+    "A4Programming",
+    "Yazılım Mühendisliği",
+    "Web Geliştirme",
+    "Mobil Uygulama Geliştirme",
+    "Flutter",
+    "ASP.NET Core",
+    "C# .NET",
+    "SQL Server",
+    "Next.js",
+    "QRStudio",
+  ],
+};
+
 export function createPageMetadata({
   locale,
   pageKey,
   path = "",
   customTitle,
   customDescription,
+  customKeywords,
 }: {
   locale: Locale;
   pageKey?:
@@ -28,6 +71,7 @@ export function createPageMetadata({
   path?: string;
   customTitle?: string;
   customDescription?: string;
+  customKeywords?: string[];
 }): Metadata {
   const dict = getDictionary(locale);
 
@@ -52,10 +96,20 @@ export function createPageMetadata({
   return {
     title,
     description,
+    keywords: customKeywords ?? defaultKeywords[locale],
+    authors: [{ name: "Ayham Alnajjar", url: siteConfig.siteUrl }],
+    creator: siteConfig.brandName,
+    publisher: siteConfig.brandName,
     metadataBase: new URL(siteConfig.siteUrl),
     robots: {
       index: true,
       follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
     },
     alternates: {
       canonical: canonicalUrl,
