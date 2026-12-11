@@ -190,18 +190,14 @@ function ProjectArtCanvas({ project }: { project: ProjectItem }) {
       {/* Centerpiece Domain Sculpture Emblem or Real Uploaded Image */}
       <div className="relative z-10 my-8 flex flex-col items-center justify-center px-6 text-center sm:my-10">
         {hasCustomImage ? (
-          <div
-            className={`flex h-28 w-28 items-center justify-center overflow-hidden rounded-3xl border border-[#16D9FF]/50 bg-gradient-to-br ${domain.accent} p-0.5 shadow-[0_0_55px_-6px_rgba(22,217,255,0.7)] transition-transform duration-500 group-hover:scale-110 sm:h-32 sm:w-32`}
-          >
-            <div className="flex h-full w-full items-center justify-center overflow-hidden rounded-[1.35rem] bg-[#050914]">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={project.assetPath}
-                alt={project.title.en}
-                onError={() => setImgFailed(true)}
-                className="h-full w-full object-cover"
-              />
-            </div>
+          <div className="relative h-28 w-28 overflow-hidden rounded-3xl border border-[#16D9FF]/50 bg-[#050914] shadow-[0_0_55px_-6px_rgba(22,217,255,0.7)] transition-transform duration-500 group-hover:scale-110 sm:h-32 sm:w-32">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={project.assetPath}
+              alt={project.title.en}
+              onError={() => setImgFailed(true)}
+              className="absolute inset-0 block h-full w-full scale-[1.04] object-cover"
+            />
           </div>
         ) : (
           <div
